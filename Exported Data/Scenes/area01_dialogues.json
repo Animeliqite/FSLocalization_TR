@@ -1,0 +1,79 @@
+[
+  {
+    "id": 1,
+    "opcode_offset": "0x9b5",
+    "text_offset": "0x9d8",
+    "original_length": 79,
+    "voice": "#999999",
+    "speaker": "Aisha's#Letter",
+    "speaker_translation": "Aisha'nın#Mektubu",
+    "original": "Please take the content of this box.\\nI'm sure it'll be useful in your travels.",
+    "translation": "Lütfen kutudaki eşyaları al.\\nYolculukların için işine yaracağından eminim."
+  },
+  {
+    "id": 2,
+    "opcode_offset": "0xb23",
+    "text_offset": "0xb46",
+    "original_length": 79,
+    "voice": "#999999",
+    "speaker": "Aisha's#Letter",
+    "speaker_translation": "Aisha'nın#Mektubu",
+    "original": "Please take the content of this box.\\nI'm sure it'll be useful in your travels.",
+    "translation": "Lütfen kutudaki eşyaları al.\\nYolculukların için işine yaracağından eminim."
+  },
+  {
+    "id": 3,
+    "opcode_offset": "0xc91",
+    "text_offset": "0xcb4",
+    "original_length": 79,
+    "voice": "#999999",
+    "speaker": "Aisha's#Letter",
+    "speaker_translation": "Aisha'nın#Mektubu",
+    "original": "Please take the content of this box.\\nI'm sure it'll be useful in your travels.",
+    "translation": "Lütfen kutudaki eşyaları al.\\nYolculukların için işine yaracağından eminim."
+  },
+  {
+    "id": 4,
+    "opcode_offset": "0xdff",
+    "text_offset": "0xe22",
+    "original_length": 79,
+    "voice": "#999999",
+    "speaker": "Aisha's#Letter",
+    "speaker_translation": "Aisha'nın#Mektubu",
+    "original": "Please take the content of this box.\\nI'm sure it'll be useful in your travels.",
+    "translation": "Lütfen kutudaki eşyaları al.\\nYolculukların için işine yaracağından eminim."
+  },
+  {
+    "id": 5,
+    "opcode_offset": "0xf57",
+    "text_offset": "0xf7a",
+    "original_length": 79,
+    "voice": "#999999",
+    "speaker": "Aisha's#Letter",
+    "speaker_translation": "Aisha'nın#Mektubu",
+    "original": "Please take the content of this box.\\nI'm sure it'll be useful in your travels.",
+    "translation": "Lütfen kutudaki eşyaları al.\\nYolculukların için işine yaracağından eminim."
+  },
+  {
+    "id": 6,
+    "opcode_offset": "0x10af",
+    "text_offset": "0x10d2",
+    "original_length": 79,
+    "voice": "#999999",
+    "speaker": "Aisha's#Letter",
+    "speaker_translation": "Aisha'nın#Mektubu",
+    "original": "Please take the content of this box.\\nI'm sure it'll be useful in your travels.",
+    "translation": "Lütfen kutudaki eşyaları al.\\nYolculukların için işine yaracağından eminim."
+  },
+  {
+    "id": 7,
+    "opcode_offset": "0x1207",
+    "text_offset": "0x122a",
+    "original_length": 79,
+    "voice": "#999999",
+    "speaker": "Aisha's#Letter",
+    "speaker_translation": "Aisha'nın#Mektubu",
+    "original": "Please take the content of this box.\\nI'm sure it'll be useful in your travels.",
+    "translation": "Lütfen kutudaki eşyaları al.\\nYolculukların için işine yaracağından eminim."
+  }
+]

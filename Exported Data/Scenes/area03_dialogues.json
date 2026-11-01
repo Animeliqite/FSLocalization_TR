@@ -1,0 +1,57 @@
+[
+  {
+    "id": 1,
+    "opcode_offset": "0x8e1",
+    "text_offset": "0x904",
+    "original_length": 70,
+    "voice": "#999999",
+    "speaker": "Elder's#Letter",
+    "speaker_translation": "Elder'ın#Mektubu",
+    "original": "Take what's in this treasure box.\\nIt should help you on your journey.",
+    "translation": "Sandıktaki eşyaları al.\\nYolculuğun sırasında işine yarayacaktır."
+  },
+  {
+    "id": 2,
+    "opcode_offset": "0xa15",
+    "text_offset": "0xa38",
+    "original_length": 70,
+    "voice": "#999999",
+    "speaker": "Elder's#Letter",
+    "speaker_translation": "Elder'ın#Mektubu",
+    "original": "Take what's in this treasure box.\\nIt should help you on your journey.",
+    "translation": "Sandıktaki eşyaları al.\\nYolculuğun sırasında işine yarayacaktır."
+  },
+  {
+    "id": 3,
+    "opcode_offset": "0xb49",
+    "text_offset": "0xb6c",
+    "original_length": 70,
+    "voice": "#999999",
+    "speaker": "Elder's#Letter",
+    "speaker_translation": "Elder'ın#Mektubu",
+    "original": "Take what's in this treasure box.\\nIt should help you on your journey.",
+    "translation": "Sandıktaki eşyaları al.\\nYolculuğun sırasında işine yarayacaktır."
+  },
+  {
+    "id": 4,
+    "opcode_offset": "0xc7d",
+    "text_offset": "0xca0",
+    "original_length": 70,
+    "voice": "#999999",
+    "speaker": "Elder's#Letter",
+    "speaker_translation": "Elder'ın#Mektubu",
+    "original": "Take what's in this treasure box.\\nIt should help you on your journey.",
+    "translation": "Sandıktaki eşyaları al.\\nYolculuğun sırasında işine yarayacaktır."
+  },
+  {
+    "id": 5,
+    "opcode_offset": "0xdb1",
+    "text_offset": "0xdd4",
+    "original_length": 70,
+    "voice": "#999999",
+    "speaker": "Elder's#Letter",
+    "speaker_translation": "Elder'ın#Mektubu",
+    "original": "Take what's in this treasure box.\\nIt should help you on your journey.",
+    "translation": "Sandıktaki eşyaları al.\\nYolculuğun sırasında işine yarayacaktır."
+  }
+]

@@ -1,0 +1,79 @@
+[
+  {
+    "id": 1,
+    "opcode_offset": "0x236",
+    "text_offset": "0x259",
+    "original_length": 29,
+    "voice": "#999999",
+    "speaker": "Heavenly-Voice",
+    "speaker_translation": "İlahi#Ses",
+    "original": "There's no such place. (W000)",
+    "translation": "Öyle bir yer yok. (W000)"
+  },
+  {
+    "id": 2,
+    "opcode_offset": "0x679",
+    "text_offset": "0x69c",
+    "original_length": 30,
+    "voice": "#999999",
+    "speaker": "Heavenly-Voice",
+    "speaker_translation": "İlahi#Ses",
+    "original": "It's probably Mountain Pass 2.",
+    "translation": "Dağ Geçidi 2 olmalı."
+  },
+  {
+    "id": 3,
+    "opcode_offset": "0x786",
+    "text_offset": "0x7a9",
+    "original_length": 30,
+    "voice": "#999999",
+    "speaker": "Heavenly-Voice",
+    "speaker_translation": "İlahi#Ses",
+    "original": "It's probably Mountain Pass 3.",
+    "translation": "Dağ Geçidi 3 olmalı."
+  },
+  {
+    "id": 4,
+    "opcode_offset": "0x9d7",
+    "text_offset": "0x9fa",
+    "original_length": 21,
+    "voice": "#999999",
+    "speaker": "Heavenly-Voice",
+    "speaker_translation": "İlahi#Ses",
+    "original": "It's probably Road 1.",
+    "translation": "Yol 1 olmalı."
+  },
+  {
+    "id": 5,
+    "opcode_offset": "0xa77",
+    "text_offset": "0xa9a",
+    "original_length": 36,
+    "voice": "#999999",
+    "speaker": "Heavenly-Voice",
+    "speaker_translation": "İlahi#Ses",
+    "original": "It's probably Forest with Cave Exit.",
+    "translation": "Mağara Çıkışı olan Orman olmalı."
+  },
+  {
+    "id": 6,
+    "opcode_offset": "0xb70",
+    "text_offset": "0xb93",
+    "original_length": 21,
+    "voice": "#999999",
+    "speaker": "Heavenly-Voice",
+    "speaker_translation": "İlahi#Ses",
+    "original": "It's probably Road 2.",
+    "translation": "Yol 2 olmalı."
+  },
+  {
+    "id": 7,
+    "opcode_offset": "0xc06",
+    "text_offset": "0xc29",
+    "original_length": 30,
+    "voice": "#999999",
+    "speaker": "Heavenly-Voice",
+    "speaker_translation": "İlahi#Ses",
+    "original": "It's probably Barheit Volcano.",
+    "translation": "Barheit Volkanı olmalı."
+  }
+]

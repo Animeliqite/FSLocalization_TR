@@ -1,0 +1,3 @@
+# Exclude files exceeding 100 MBs
+map.pac
+Graphics.pac

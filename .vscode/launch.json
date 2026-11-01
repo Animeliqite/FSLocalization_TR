@@ -1,0 +1,157 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Tools: fnttool dump",
+      "type": "node-terminal",
+      "request": "launch",
+      "command": "\"${workspaceFolder}\\Localization Tools\\fnttool\\dump.bat\""
+    },
+    {
+      "name": "Tools: fnttool encode",
+      "type": "node-terminal",
+      "request": "launch",
+      "command": "\"${workspaceFolder}\\Localization Tools\\fnttool\\encode.bat\""
+    },
+    {
+      "name": "Tools: fstool dump",
+      "type": "node-terminal",
+      "request": "launch",
+      "command": "\"${workspaceFolder}\\Localization Tools\\fstool\\dump.bat\" \"${input:fstoolDumpInput}\" \"${input:fstoolDumpOutput}\""
+    },
+    {
+      "name": "Tools: fstool encode",
+      "type": "node-terminal",
+      "request": "launch",
+      "command": "\"${workspaceFolder}\\Localization Tools\\fstool\\encode.bat\" \"${input:fstoolEncodeOriginal}\" \"${input:fstoolEncodeTranslated}\" \"${input:fstoolEncodeOutput}\""
+    },
+    {
+      "name": "Tools: pactool dump",
+      "type": "node-terminal",
+      "request": "launch",
+      "command": "\"${workspaceFolder}\\Localization Tools\\pactool\\dump.bat\" \"${input:pactoolDumpPac}\" \"${input:pactoolDumpMember}\" \"${input:pactoolDumpOutput}\""
+    },
+    {
+      "name": "Tools: pactool encode",
+      "type": "node-terminal",
+      "request": "launch",
+      "command": "\"${workspaceFolder}\\Localization Tools\\pactool\\encode.bat\" \"${input:pactoolEncodeInputPac}\" \"${input:pactoolEncodeOutputPac}\" \"${input:pactoolEncodeReplacement}\""
+    },
+    {
+      "name": "Tools: dattool dump (all)",
+      "type": "node-terminal",
+      "request": "launch",
+      "command": "\"${workspaceFolder}\\Localization Tools\\dattool\\dump.bat\""
+    },
+    {
+      "name": "Tools: dattool dump (single)",
+      "type": "node-terminal",
+      "request": "launch",
+      "command": "\"${workspaceFolder}\\Localization Tools\\dattool\\dump.bat\" \"${input:dattoolDumpInput}\" \"${input:dattoolDumpOutputDir}\""
+    },
+    {
+      "name": "Tools: dattool encode",
+      "type": "node-terminal",
+      "request": "launch",
+      "command": "\"${workspaceFolder}\\Localization Tools\\dattool\\encode.bat\" \"${input:dattoolEncodeInput}\" \"${input:dattoolEncodeTsv}\" \"${input:dattoolEncodeOutput}\""
+    }
+  ],
+  "inputs": [
+    {
+      "id": "fstoolDumpInput",
+      "type": "promptString",
+      "description": "SCR input file",
+      "default": "${workspaceFolder}\\Farland Symphony\\Script\\scene00.scr"
+    },
+    {
+      "id": "fstoolDumpOutput",
+      "type": "promptString",
+      "description": "Dump output TXT file",
+      "default": "${workspaceFolder}\\Exported Data\\Scenes\\scene00.txt"
+    },
+    {
+      "id": "fstoolEncodeOriginal",
+      "type": "promptString",
+      "description": "Original SCR file",
+      "default": "${workspaceFolder}\\Farland Symphony\\Script\\scene00.scr"
+    },
+    {
+      "id": "fstoolEncodeTranslated",
+      "type": "promptString",
+      "description": "Translated TXT file",
+      "default": "${workspaceFolder}\\Exported Data\\Scenes\\scene00.txt"
+    },
+    {
+      "id": "fstoolEncodeOutput",
+      "type": "promptString",
+      "description": "Encoded SCR output",
+      "default": "${workspaceFolder}\\Exported Data\\Scenes\\scene00.scr"
+    },
+    {
+      "id": "pactoolDumpPac",
+      "type": "promptString",
+      "description": "PAC input archive",
+      "default": "${workspaceFolder}\\Farland Symphony\\Graphics.pac"
+    },
+    {
+      "id": "pactoolDumpMember",
+      "type": "promptString",
+      "description": "Member filename to extract",
+      "default": "status.pdn"
+    },
+    {
+      "id": "pactoolDumpOutput",
+      "type": "promptString",
+      "description": "Output path for extracted member",
+      "default": "${workspaceFolder}\\Exported Data\\Textures\\status.pdn"
+    },
+    {
+      "id": "pactoolEncodeInputPac",
+      "type": "promptString",
+      "description": "Input PAC archive",
+      "default": "${workspaceFolder}\\Farland Symphony\\Graphics.pac"
+    },
+    {
+      "id": "pactoolEncodeOutputPac",
+      "type": "promptString",
+      "description": "Output PAC archive",
+      "default": "${workspaceFolder}\\Exported Data\\Textures\\Graphics.pac"
+    },
+    {
+      "id": "pactoolEncodeReplacement",
+      "type": "promptString",
+      "description": "Replacement file path (filename must match a PAC member)",
+      "default": "${workspaceFolder}\\Exported Data\\Textures\\status.pdn"
+    },
+    {
+      "id": "dattoolDumpInput",
+      "type": "promptString",
+      "description": "Input DAT file or directory",
+      "default": "${workspaceFolder}\\Farland Symphony\\Data\\item.dat"
+    },
+    {
+      "id": "dattoolDumpOutputDir",
+      "type": "promptString",
+      "description": "DAT dump output directory",
+      "default": "${workspaceFolder}\\Exported Data\\Dat"
+    },
+    {
+      "id": "dattoolEncodeInput",
+      "type": "promptString",
+      "description": "Input DAT file",
+      "default": "${workspaceFolder}\\Farland Symphony\\Data\\item.dat"
+    },
+    {
+      "id": "dattoolEncodeTsv",
+      "type": "promptString",
+      "description": "TSV generated by dattool dump",
+      "default": "${workspaceFolder}\\Exported Data\\Dat\\item.tsv"
+    },
+    {
+      "id": "dattoolEncodeOutput",
+      "type": "promptString",
+      "description": "Encoded DAT output",
+      "default": "${workspaceFolder}\\Exported Data\\Dat\\item.dat"
+    }
+  ]
+}

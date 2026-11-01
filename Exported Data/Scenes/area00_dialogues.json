@@ -1,0 +1,112 @@
+[
+  {
+    "id": 1,
+    "opcode_offset": "0x178",
+    "text_offset": "0x19b",
+    "original_length": 32,
+    "voice": "#999999",
+    "speaker": "Heavenly#Voice",
+    "speaker_translation": "İlahi#Ses",
+    "original": "There is no such option. (A0013)",
+    "translation": "Böyle bir seçenek yok. (A0013)"
+  },
+  {
+    "id": 2,
+    "opcode_offset": "0x318",
+    "text_offset": "0x32b",
+    "original_length": 18,
+    "voice": "#999999",
+    "speaker": "",
+    "speaker_translation": "",
+    "original": "Obtained Mog Book.",
+    "translation": "Mog Kitabını elde ettin."
+  },
+  {
+    "id": 3,
+    "opcode_offset": "0x3ff",
+    "text_offset": "0x412",
+    "original_length": 21,
+    "voice": "#999999",
+    "speaker": "",
+    "speaker_translation": "",
+    "original": "Obtained Dragon Drum.",
+    "translation": "Ejderha Davulunu elde ettin."
+  },
+  {
+    "id": 4,
+    "opcode_offset": "0x4bc",
+    "text_offset": "0x4cf",
+    "original_length": 28,
+    "voice": "#999999",
+    "speaker": "",
+    "speaker_translation": "",
+    "original": "Obtained Black Dragon Flute.",
+    "translation": "Siyah Ejderha Flütünü elde ettin."
+  },
+  {
+    "id": 5,
+    "opcode_offset": "0x1f67",
+    "text_offset": "0x1f7a",
+    "original_length": 50,
+    "voice": "#999999",
+    "speaker": "",
+    "speaker_translation": "",
+    "original": "Obtained Adi's weapon,\\nthe holy blade'Arc Sword!'",
+    "translation": "Adi'nin silahı olan\\nkutsal 'Arc Kılıcı'nı aldın!"
+  },
+  {
+    "id": 6,
+    "opcode_offset": "0x212a",
+    "text_offset": "0x213d",
+    "original_length": 56,
+    "voice": "#999999",
+    "speaker": "",
+    "speaker_translation": "",
+    "original": "Obtained Saia's weapon,\\nthe sacred staff'Holy Scepter!'",
+    "translation": "Saia'nın silahı olan\\nkutsal asa 'Kutsal Asa'yı aldın!"
+  },
+  {
+    "id": 7,
+    "opcode_offset": "0x2286",
+    "text_offset": "0x2299",
+    "original_length": 59,
+    "voice": "#999999",
+    "speaker": "",
+    "speaker_translation": "",
+    "original": "Obtained Firrus's weapon,\\nthe heavenly bow'Shooting Star!'",
+    "translation": "Firrus'un silahı olan\\nilahi yay 'Kayan Yıldız'ı aldın!"
+  },
+  {
+    "id": 8,
+    "opcode_offset": "0x23e5",
+    "text_offset": "0x23f8",
+    "original_length": 49,
+    "voice": "#999999",
+    "speaker": "",
+    "speaker_translation": "",
+    "original": "Obtained Shifa's weapon,\\nthe dragon spear'Avis!'",
+    "translation": "Shifa'nın silahı olan\\nejderha mızrağı 'Avis'i aldın!"
+  },
+  {
+    "id": 9,
+    "opcode_offset": "0x2555",
+    "text_offset": "0x2568",
+    "original_length": 55,
+    "voice": "#999999",
+    "speaker": "",
+    "speaker_translation": "",
+    "original": "Obtained Vanity's weapon,\\nthe divine sword'Laevatein!'",
+    "translation": "Vanity'in silahı olan\\nilahi kılıç 'Laevatein'i aldın!"
+  },
+  {
+    "id": 10,
+    "opcode_offset": "0x2840",
+    "text_offset": "0x2853",
+    "original_length": 26,
+    "voice": "#999999",
+    "speaker": "",
+    "speaker_translation": "",
+    "original": "Labi learns'Mogpon March.'",
+    "translation": "Labi 'Mogpon Marşı'nı öğreniyor."
+  }
+]
