@@ -1,0 +1,1042 @@
+[
+ {
+  "offset": 577572,
+  "maxBytes": 31,
+  "text": "Ateş Zırhı"
+ },
+ {
+  "offset": 577622,
+  "maxBytes": 31,
+  "text": "Yıkılmış Kader"
+ },
+ {
+  "offset": 577672,
+  "maxBytes": 31,
+  "text": "Üst Lazer (Soğuk)"
+ },
+ {
+  "offset": 577722,
+  "maxBytes": 31,
+  "text": "Çift Saldırı"
+ },
+ {
+  "offset": 577772,
+  "maxBytes": 31,
+  "text": "Çift Saldırı"
+ },
+ {
+  "offset": 577976,
+  "maxBytes": 15,
+  "text": "tech%03d.ass"
+ },
+ {
+  "offset": 577992,
+  "maxBytes": 11,
+  "text": "Ady16.wav"
+ },
+ {
+  "offset": 578004,
+  "maxBytes": 11,
+  "text": "Ady17.wav"
+ },
+ {
+  "offset": 578016,
+  "maxBytes": 11,
+  "text": "Ady18.wav"
+ },
+ {
+  "offset": 578028,
+  "maxBytes": 11,
+  "text": "Ady19.wav"
+ },
+ {
+  "offset": 578040,
+  "maxBytes": 11,
+  "text": "Ady21.wav"
+ },
+ {
+  "offset": 578052,
+  "maxBytes": 11,
+  "text": "Ady13.wav"
+ },
+ {
+  "offset": 578064,
+  "maxBytes": 11,
+  "text": "Ady14.wav"
+ },
+ {
+  "offset": 578160,
+  "maxBytes": 11,
+  "text": "Sea18.wav"
+ },
+ {
+  "offset": 578172,
+  "maxBytes": 11,
+  "text": "Sea19.wav"
+ },
+ {
+  "offset": 578184,
+  "maxBytes": 11,
+  "text": "Fil13.wav"
+ },
+ {
+  "offset": 578196,
+  "maxBytes": 11,
+  "text": "Fil14.wav"
+ },
+ {
+  "offset": 578208,
+  "maxBytes": 11,
+  "text": "Fil16.wav"
+ },
+ {
+  "offset": 578220,
+  "maxBytes": 11,
+  "text": "Lavi17.wav"
+ },
+ {
+  "offset": 578232,
+  "maxBytes": 11,
+  "text": "Lavi16.wav"
+ },
+ {
+  "offset": 578244,
+  "maxBytes": 11,
+  "text": "Lavi15.wav"
+ },
+ {
+  "offset": 578256,
+  "maxBytes": 11,
+  "text": "Lavi14.wav"
+ },
+ {
+  "offset": 578268,
+  "maxBytes": 11,
+  "text": "Lavi13.wav"
+ },
+ {
+  "offset": 578280,
+  "maxBytes": 11,
+  "text": "Lavi10.wav"
+ },
+ {
+  "offset": 578292,
+  "maxBytes": 11,
+  "text": "Lavi11.wav"
+ },
+ {
+  "offset": 578304,
+  "maxBytes": 31,
+  "text": "Ama artık daha fazla tutamazsın..."
+ },
+ {
+  "offset": 578336,
+  "maxBytes": 27,
+  "text": "Labi \"%s\" eşyasını çalıyor!!"
+ },
+ {
+  "offset": 578364,
+  "maxBytes": 11,
+  "text": "Lavi12.wav"
+ },
+ {
+  "offset": 578376,
+  "maxBytes": 11,
+  "text": "Vani15.wav"
+ },
+ {
+  "offset": 578388,
+  "maxBytes": 11,
+  "text": "Myuo08.wav"
+ },
+ {
+  "offset": 578400,
+  "maxBytes": 11,
+  "text": "Myuo10.wav"
+ },
+ {
+  "offset": 578412,
+  "maxBytes": 11,
+  "text": "Myuo11.wav"
+ },
+ {
+  "offset": 578424,
+  "maxBytes": 11,
+  "text": "Tia07.wav"
+ },
+ {
+  "offset": 578436,
+  "maxBytes": 11,
+  "text": "Luk19.wav"
+ },
+ {
+  "offset": 578512,
+  "maxBytes": 11,
+  "text": "title02.bmp"
+ },
+ {
+  "offset": 578524,
+  "maxBytes": 11,
+  "text": "title01.bmp"
+ },
+ {
+  "offset": 578536,
+  "maxBytes": 11,
+  "text": "kokuchi.bmp"
+ },
+ {
+  "offset": 578548,
+  "maxBytes": 15,
+  "text": "GAMEOVER.bmp"
+ },
+ {
+  "offset": 578564,
+  "maxBytes": 23,
+  "text": "%s bulunamıyor."
+ },
+ {
+  "offset": 578632,
+  "maxBytes": 15,
+  "text": "window.ass"
+ },
+ {
+  "offset": 578648,
+  "maxBytes": 31,
+  "text": "Silvaridae"
+ },
+ {
+  "offset": 578680,
+  "maxBytes": 31,
+  "text": "Selria"
+ },
+ {
+  "offset": 578712,
+  "maxBytes": 31,
+  "text": "Dağ Geçidi 1 "
+ },
+ {
+  "offset": 578744,
+  "maxBytes": 31,
+  "text": "Barnia"
+ },
+ {
+  "offset": 578776,
+  "maxBytes": 31,
+  "text": "Dağ Geçidi 2 "
+ },
+ {
+  "offset": 578808,
+  "maxBytes": 31,
+  "text": "Sarı Köy"
+ },
+ {
+  "offset": 578840,
+  "maxBytes": 31,
+  "text": "Dağ Geçidi 3 "
+ },
+ {
+  "offset": 578872,
+  "maxBytes": 31,
+  "text": "Cailun"
+ },
+ {
+  "offset": 578904,
+  "maxBytes": 31,
+  "text": "Mavi Köy"
+ },
+ {
+  "offset": 578936,
+  "maxBytes": 31,
+  "text": "Kaplıca"
+ },
+ {
+  "offset": 578968,
+  "maxBytes": 31,
+  "text": "Yol 1"
+ },
+ {
+  "offset": 579000,
+  "maxBytes": 31,
+  "text": "Kırmızı Köy "
+ },
+ {
+  "offset": 579032,
+  "maxBytes": 31,
+  "text": "Mağara Çıkışı Olan Orman "
+ },
+ {
+  "offset": 579064,
+  "maxBytes": 31,
+  "text": "Yol 2"
+ },
+ {
+  "offset": 579096,
+  "maxBytes": 31,
+  "text": "Barheit Volkano "
+ },
+ {
+  "offset": 579128,
+  "maxBytes": 31,
+  "text": "Silvaridae Ormanı "
+ },
+ {
+  "offset": 579168,
+  "maxBytes": 31,
+  "text": "Selria"
+ },
+ {
+  "offset": 579208,
+  "maxBytes": 31,
+  "text": "Dağ Geçidi 1 "
+ },
+ {
+  "offset": 579248,
+  "maxBytes": 31,
+  "text": "Barnia"
+ },
+ {
+  "offset": 579288,
+  "maxBytes": 31,
+  "text": "Dağ Geçidi 2 "
+ },
+ {
+  "offset": 579328,
+  "maxBytes": 31,
+  "text": "Sarı Köy"
+ },
+ {
+  "offset": 579368,
+  "maxBytes": 31,
+  "text": "Dağ Geçidi 3 "
+ },
+ {
+  "offset": 579408,
+  "maxBytes": 31,
+  "text": "Cailun Liman Şehri"
+ },
+ {
+  "offset": 579448,
+  "maxBytes": 31,
+  "text": "Mavi Köy"
+ },
+ {
+  "offset": 579488,
+  "maxBytes": 31,
+  "text": "Kaplıca"
+ },
+ {
+  "offset": 579528,
+  "maxBytes": 31,
+  "text": "Yol 1"
+ },
+ {
+  "offset": 579568,
+  "maxBytes": 31,
+  "text": "Kırmızı Köy "
+ },
+ {
+  "offset": 579608,
+  "maxBytes": 31,
+  "text": "Mağara Çıkışı Olan Orman "
+ },
+ {
+  "offset": 579648,
+  "maxBytes": 31,
+  "text": "Yol 2"
+ },
+ {
+  "offset": 579688,
+  "maxBytes": 31,
+  "text": "Barheit Volkanı "
+ },
+ {
+  "offset": 587352,
+  "maxBytes": 11,
+  "text": "worlda.bmp"
+ },
+ {
+  "offset": 587364,
+  "maxBytes": 15,
+  "text": "w_map%02d.bmp"
+ },
+ {
+  "offset": 587380,
+  "maxBytes": 11,
+  "text": "world00.ass"
+ },
+ {
+  "offset": 587396,
+  "maxBytes": 11,
+  "text": "yesno.ass"
+ },
+ {
+  "offset": 588228,
+  "maxBytes": 11,
+  "text": "gift.ass"
+ },
+ {
+  "offset": 588376,
+  "maxBytes": 19,
+  "text": "Farland Symphony"
+ },
+ {
+  "offset": 588412,
+  "maxBytes": 7,
+  "text": "Error"
+ },
+ {
+  "offset": 588420,
+  "maxBytes": 47,
+  "text": "LoadBmp: File (%s) cannot be found.\n"
+ },
+ {
+  "offset": 588468,
+  "maxBytes": 35,
+  "text": "Failed to allot DIB."
+ },
+ {
+  "offset": 588504,
+  "maxBytes": 9,
+  "text": "Warning"
+ },
+ {
+  "offset": 589168,
+  "maxBytes": 43,
+  "text": "File (%s:%s) cannot be found.\n"
+ },
+ {
+  "offset": 589268,
+  "maxBytes": 35,
+  "text": "DDWL_Create: Create Complete!!\n\n"
+ },
+ {
+  "offset": 589304,
+  "maxBytes": 39,
+  "text": "DDWL_Create: Error InitPixelFormat.\n"
+ },
+ {
+  "offset": 589344,
+  "maxBytes": 43,
+  "text": "DDWL_Create: DirectDrawObejct Create %x\n"
+ },
+ {
+  "offset": 589388,
+  "maxBytes": 51,
+  "text": "DDWL_Create: DirectDrawObejct Create Error.\n"
+ },
+ {
+  "offset": 589440,
+  "maxBytes": 71,
+  "text": "Pencere modu 16-bit renk modunu gerektiriyor.\nOyun tam ekran modunda calisacak."
+ },
+ {
+  "offset": 589520,
+  "maxBytes": 31,
+  "text": "DDWL_Create: No Init Error.\n"
+ },
+ {
+  "offset": 589552,
+  "maxBytes": 39,
+  "text": "DDWL_Create: Back Surface Created %x\n"
+ },
+ {
+  "offset": 589592,
+  "maxBytes": 35,
+  "text": "DDWL_Create: Clipper Created %x\n"
+ },
+ {
+  "offset": 589628,
+  "maxBytes": 47,
+  "text": "DDWL_Create: Primary Surface Created %x(%d:%x)\n"
+ },
+ {
+  "offset": 589676,
+  "maxBytes": 39,
+  "text": "DDWL_Create: SetCooperativeLevel OK\n"
+ },
+ {
+  "offset": 589716,
+  "maxBytes": 31,
+  "text": "Create BackSurf( %d, %d) %x\n"
+ },
+ {
+  "offset": 589748,
+  "maxBytes": 35,
+  "text": "Error IDirectDraw7_SetDisplayMode\n"
+ },
+ {
+  "offset": 589784,
+  "maxBytes": 287,
+  "text": "Error IDirectDraw7_SetCooperativeLevel\n"
+ },
+ {
+  "offset": 593920,
+  "maxBytes": 23,
+  "text": "No drawable area\n"
+ },
+ {
+  "offset": 593944,
+  "maxBytes": 271,
+  "text": "No image area\n"
+ },
+ {
+  "offset": 598064,
+  "maxBytes": 23,
+  "text": "movie playing....(%s)\n"
+ },
+ {
+  "offset": 598088,
+  "maxBytes": 19,
+  "text": "movie stop....(%s)\n"
+ },
+ {
+  "offset": 598108,
+  "maxBytes": 23,
+  "text": "movie close ..... (%s)\n"
+ },
+ {
+  "offset": 598132,
+  "maxBytes": 19,
+  "text": "movie open....(%s)\n"
+ },
+ {
+  "offset": 598480,
+  "maxBytes": 19,
+  "text": "Layer failed.\n"
+ },
+ {
+  "offset": 598508,
+  "maxBytes": 19,
+  "text": "No way!!\n"
+ },
+ {
+  "offset": 598528,
+  "maxBytes": 27,
+  "text": "Cannot find CMD_REPEAT.\n"
+ },
+ {
+  "offset": 598556,
+  "maxBytes": 19,
+  "text": "CMD_REPEAT:error!!\n"
+ },
+ {
+  "offset": 598576,
+  "maxBytes": 31,
+  "text": "Cannot find SPR_CMD_REGIST.\n"
+ },
+ {
+  "offset": 598608,
+  "maxBytes": 19,
+  "text": "Abnormal aniEnd\n"
+ },
+ {
+  "offset": 598656,
+  "maxBytes": 15,
+  "text": "Software\\%s\\%s"
+ },
+ {
+  "offset": 598680,
+  "maxBytes": 43,
+  "text": "SND_Play: Sound not loaded."
+ },
+ {
+  "offset": 598724,
+  "maxBytes": 43,
+  "text": "SND_Stop: Sound not loaded."
+ },
+ {
+  "offset": 598768,
+  "maxBytes": 7,
+  "text": "bgm\\%s"
+ },
+ {
+  "offset": 598776,
+  "maxBytes": 19,
+  "text": "play bgm.....%s\n"
+ },
+ {
+  "offset": 618496,
+  "maxBytes": 48,
+  "text": "Specification entry_no and obj_no do not match.\n"
+ },
+ {
+  "offset": 618545,
+  "maxBytes": 27,
+  "text": "Failed to initialize flag.\n"
+ },
+ {
+  "offset": 618573,
+  "maxBytes": 33,
+  "text": "Wrong argument (GAME_ChangeSeq).\n"
+ },
+ {
+  "offset": 618607,
+  "maxBytes": 33,
+  "text": "Abnormal argument (MSG_SetText).\n"
+ },
+ {
+  "offset": 618641,
+  "maxBytes": 20,
+  "text": "New registration OK."
+ },
+ {
+  "offset": 618662,
+  "maxBytes": 19,
+  "text": "Re-registration OK."
+ },
+ {
+  "offset": 618682,
+  "maxBytes": 32,
+  "text": "Failed to create movement course"
+ },
+ {
+  "offset": 618715,
+  "maxBytes": 21,
+  "text": "Action command error\n"
+ },
+ {
+  "offset": 618737,
+  "maxBytes": 11,
+  "text": "Store#Owner"
+ },
+ {
+  "offset": 618749,
+  "maxBytes": 14,
+  "text": "Battler#Banzai"
+ },
+ {
+  "offset": 618764,
+  "maxBytes": 7,
+  "text": "Shikata"
+ },
+ {
+  "offset": 618772,
+  "maxBytes": 17,
+  "text": "“Şimdi kuşanılsın mı?”"
+ },
+ {
+  "offset": 618790,
+  "maxBytes": 17,
+  "text": "“Uygun mudur?”"
+ },
+ {
+  "offset": 618808,
+  "maxBytes": 37,
+  "text": "“Görünüşe göre hiçbir şeyin yok.”"
+ },
+ {
+  "offset": 618846,
+  "maxBytes": 44,
+  "text": "“Görünüşe göre kuşanabileceğin hiçbir şey yok.”"
+ },
+ {
+  "offset": 618891,
+  "maxBytes": 24,
+  "text": "“Ne satacaksın?”"
+ },
+ {
+  "offset": 618916,
+  "maxBytes": 20,
+  "text": "“Ne alacaksın?”"
+ },
+ {
+  "offset": 618937,
+  "maxBytes": 43,
+  "text": "“Çok teşekkür ederim. Tekrar gelin lütfen.”"
+ },
+ {
+  "offset": 618981,
+  "maxBytes": 22,
+  "text": "“Tekrar gelin lütfen.”"
+ },
+ {
+  "offset": 619004,
+  "maxBytes": 13,
+  "text": "“Welcome～”"
+ },
+ {
+  "offset": 619018,
+  "maxBytes": 32,
+  "text": "“Başka bir şey satacak mısın?”"
+ },
+ {
+  "offset": 619051,
+  "maxBytes": 31,
+  "text": "“Başka bir şey satın alacak mısın?”"
+ },
+ {
+  "offset": 619083,
+  "maxBytes": 37,
+  "text": "“Teşekkürler. Şimdi kuşanmak istiyor musun?”"
+ },
+ {
+  "offset": 619121,
+  "maxBytes": 14,
+  "text": "“Teşekkürler.”"
+ },
+ {
+  "offset": 619136,
+  "maxBytes": 17,
+  "text": "“Uygun mudur?”"
+ },
+ {
+  "offset": 619154,
+  "maxBytes": 42,
+  "text": "“Görünüşe göre hiçbir şeyin yok.”"
+ },
+ {
+  "offset": 619197,
+  "maxBytes": 52,
+  "text": "“Görünüşe göre kuşanabileceğin hiçbir şey yok.”"
+ },
+ {
+  "offset": 619250,
+  "maxBytes": 22,
+  "text": "“Ne satacaksın?”"
+ },
+ {
+  "offset": 619273,
+  "maxBytes": 18,
+  "text": "“Ne alacaksın?”"
+ },
+ {
+  "offset": 619292,
+  "maxBytes": 24,
+  "text": "“Çok teşekkür ederim.”"
+ },
+ {
+  "offset": 619317,
+  "maxBytes": 26,
+  "text": "“Teşekkürler. Tekrar gelin lütfen.”"
+ },
+ {
+  "offset": 619344,
+  "maxBytes": 15,
+  "text": "“Tekrar gelin lütfen.”"
+ },
+ {
+  "offset": 619360,
+  "maxBytes": 12,
+  "text": "“Hoş geldiniz.”"
+ },
+ {
+  "offset": 619373,
+  "maxBytes": 21,
+  "text": "“Kuşanacak mısın-nyo?”"
+ },
+ {
+  "offset": 619395,
+  "maxBytes": 21,
+  "text": "“Uygun mudur-nyo?”"
+ },
+ {
+  "offset": 619417,
+  "maxBytes": 32,
+  "text": "“Hiçbir şeyin yok-nyo.”"
+ },
+ {
+  "offset": 619450,
+  "maxBytes": 45,
+  "text": "“Görünüşe göre satılabilir hiçbir şeyin yok-nyo.”"
+ },
+ {
+  "offset": 619496,
+  "maxBytes": 26,
+  "text": "“Ne satacaksın-nyo?”"
+ },
+ {
+  "offset": 619523,
+  "maxBytes": 22,
+  "text": "“Ne alacaksın-nyo?”"
+ },
+ {
+  "offset": 619546,
+  "maxBytes": 18,
+  "text": "“Teşekkürler-nyo.”"
+ },
+ {
+  "offset": 619565,
+  "maxBytes": 10,
+  "text": "“Adamın...”"
+ },
+ {
+  "offset": 619576,
+  "maxBytes": 17,
+  "text": "“Welcome-nyo～”"
+ },
+ {
+  "offset": 619594,
+  "maxBytes": 27,
+  "text": "“Şimdi kuşanmak ister misin?”"
+ },
+ {
+  "offset": 619622,
+  "maxBytes": 15,
+  "text": "“Nasıl?”"
+ },
+ {
+  "offset": 619638,
+  "maxBytes": 21,
+  "text": "“Hiçbir şeyin yok～”"
+ },
+ {
+  "offset": 619660,
+  "maxBytes": 29,
+  "text": "“Satacak hiçbir şeyin yok～”"
+ },
+ {
+  "offset": 619690,
+  "maxBytes": 22,
+  "text": "“Ne satacaksın?”"
+ },
+ {
+  "offset": 619713,
+  "maxBytes": 20,
+  "text": "“Ne alacaksın～?”"
+ },
+ {
+  "offset": 619734,
+  "maxBytes": 24,
+  "text": "“Teşekkürler! Tekrar gel lütfen～”"
+ },
+ {
+  "offset": 619759,
+  "maxBytes": 29,
+  "text": "”Bir dahakine bir şeyler al～”"
+ },
+ {
+  "offset": 619789,
+  "maxBytes": 10,
+  "text": "“Merhaba.”"
+ },
+ {
+  "offset": 619800,
+  "maxBytes": 63,
+  "text": "“Şimdi kuşanacak mısın?            (*çiğner* *çiğner*)”"
+ },
+ {
+  "offset": 619864,
+  "maxBytes": 62,
+  "text": "“Senin için uygun mudur?                    (*çiğner *çiğner*)”"
+ },
+ {
+  "offset": 619927,
+  "maxBytes": 63,
+  "text": "“Hiçbir şeyin yok.                 (*çiğner* *çiğner*)”"
+ },
+ {
+  "offset": 619991,
+  "maxBytes": 63,
+  "text": "“Satacak hiçbir şeyin yok.         (*çiğner* *çiğner*)”"
+ },
+ {
+  "offset": 620055,
+  "maxBytes": 63,
+  "text": "“Ne satacaksın?          (*çiğner* *çiğner*)”"
+ },
+ {
+  "offset": 620119,
+  "maxBytes": 63,
+  "text": "“Ne alacaksın?                   (*çiğner* *çiğner*)”"
+ },
+ {
+  "offset": 620183,
+  "maxBytes": 23,
+  "text": "“(*Kıtır* *Kıtır*)”"
+ },
+ {
+  "offset": 620207,
+  "maxBytes": 21,
+  "text": "“(*Çıtır* *Çıtır*)”"
+ },
+ {
+  "offset": 620229,
+  "maxBytes": 30,
+  "text": "“Şimdi kuşanacak mısın... ?”"
+ },
+ {
+  "offset": 620260,
+  "maxBytes": 21,
+  "text": "“Bu uygun mu... ?”"
+ },
+ {
+  "offset": 620282,
+  "maxBytes": 39,
+  "text": "“Hiçbir şeyin yok gibi görünüyor...”"
+ },
+ {
+  "offset": 620322,
+  "maxBytes": 43,
+  "text": "“Satılacak gibi görünen hiçbir şeyin yok...”"
+ },
+ {
+  "offset": 620366,
+  "maxBytes": 28,
+  "text": "“Ne satacaksın... ?”"
+ },
+ {
+  "offset": 620395,
+  "maxBytes": 24,
+  "text": "“Ne alacaksın... ?”"
+ },
+ {
+  "offset": 620420,
+  "maxBytes": 14,
+  "text": "“Teşekkürler!”"
+ },
+ {
+  "offset": 620435,
+  "maxBytes": 18,
+  "text": "“Görüşürüz!”"
+ },
+ {
+  "offset": 620454,
+  "maxBytes": 12,
+  "text": "“Hoş geldiniz!”"
+ },
+ {
+  "offset": 620467,
+  "maxBytes": 17,
+  "text": "“Şimdi kuşanacak mısın?”"
+ },
+ {
+  "offset": 620485,
+  "maxBytes": 17,
+  "text": "“Bu uygun mu?”"
+ },
+ {
+  "offset": 620503,
+  "maxBytes": 42,
+  "text": "“Görünüşe göre hiçbir şeyin yok.”"
+ },
+ {
+  "offset": 620546,
+  "maxBytes": 29,
+  "text": "“Satacak hiçbir şeyin yok.”"
+ },
+ {
+  "offset": 620576,
+  "maxBytes": 22,
+  "text": "“Ne satacaksın?”"
+ },
+ {
+  "offset": 620599,
+  "maxBytes": 18,
+  "text": "“Ne alacaksın?”"
+ },
+ {
+  "offset": 620618,
+  "maxBytes": 11,
+  "text": "“Hımph...”"
+ },
+ {
+  "offset": 620630,
+  "maxBytes": 12,
+  "text": "“Hoş geldin.”"
+ },
+ {
+  "offset": 620643,
+  "maxBytes": 14,
+  "text": "“Kuşanacak mısın... ?”"
+ },
+ {
+  "offset": 620658,
+  "maxBytes": 21,
+  "text": "“Bu uygun mu... ?”"
+ },
+ {
+  "offset": 620680,
+  "maxBytes": 14,
+  "text": "“Hiçbir şey yok...”"
+ },
+ {
+  "offset": 620695,
+  "maxBytes": 22,
+  "text": "“Satacak hiçbir şey yok...”"
+ },
+ {
+  "offset": 620718,
+  "maxBytes": 18,
+  "text": "“Teşekkürler-nyo.”"
+ },
+ {
+  "offset": 620737,
+  "maxBytes": 23,
+  "text": "“Hangisini satacaksın... ?”"
+ },
+ {
+  "offset": 620761,
+  "maxBytes": 11,
+  "text": "“Teşekkürler!”"
+ },
+ {
+  "offset": 620773,
+  "maxBytes": 63,
+  "text": "“Çok teşekkürler.                      (*Çıtır* *Çıtır*)”"
+ },
+ {
+  "offset": 620837,
+  "maxBytes": 18,
+  "text": "“Hangisi... ?”"
+ },
+ {
+  "offset": 620856,
+  "maxBytes": 19,
+  "text": "“Çok teşekkürler.”"
+ },
+ {
+  "offset": 620876,
+  "maxBytes": 17,
+  "text": "“Çok teşekkürler.”"
+ },
+ {
+  "offset": 620894,
+  "maxBytes": 17,
+  "text": "“Bir müşteri...”"
+ },
+ {
+  "offset": 620920,
+  "maxBytes": 12,
+  "text": "Kuşanma"
+ },
+ {
+  "offset": 620933,
+  "maxBytes": 29,
+  "text": "Abnormal argument (TECH_Use)\n"
+ },
+ {
+  "offset": 620963,
+  "maxBytes": 44,
+  "text": "Farland Symphony"
+ },
+ {
+  "offset": 621008,
+  "maxBytes": 30,
+  "text": "Failed to create surface (%x)\n"
+ },
+ {
+  "offset": 621039,
+  "maxBytes": 11,
+  "text": "Information"
+ },
+ {
+  "offset": 621051,
+  "maxBytes": 23,
+  "text": "Failed to create render"
+ },
+ {
+  "offset": 621075,
+  "maxBytes": 24,
+  "text": "Failed to create surface"
+ },
+ {
+  "offset": 621100,
+  "maxBytes": 29,
+  "text": "Unregistered font (%c%c:0x%x)"
+ },
+ {
+  "offset": 621130,
+  "maxBytes": 1461,
+  "text": "Unregistered font (0x%x)"
+ }
+]
