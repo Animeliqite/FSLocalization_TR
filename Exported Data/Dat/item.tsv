@@ -1,0 +1,622 @@
+offset	length	original	translation
+0	4	None	None
+416	4	Herb	Herb
+576	55	An ordinary herb.                           Heals 20HP.	An ordinary herb.                           Heals 20HP.
+832	12	Pumpkin Seed	Pumpkin Seed
+992	55	Crunchy and nutritious.                     Heals 40HP.	Crunchy and nutritious.                     Heals 40HP.
+1248	14	Healing Potion	Healing Potion
+1408	56	Condensed herb extract.                     Heals 100HP.	Condensed herb extract.                     Heals 100HP.
+1664	14	Godly Medicine	Godly Medicine
+1824	57	Condensed herb sprout extract.              Heals all HP.	Condensed herb sprout extract.              Heals all HP.
+2080	12	Fairy Powder	Fairy Powder
+2240	109	Medicine made from dust on a fairy's      wings.                                      Heals 60HP to everyone.	Medicine made from dust on a fairy's      wings.                                      Heals 60HP to everyone.
+2496	11	Fairy Tears	Fairy Tears
+2656	110	Special medicine made from a fairy's      tears.                                      Heals 100HP to everyone.	Special medicine made from a fairy's      tears.                                      Heals 100HP to everyone.
+2912	13	Forest Breath	Forest Breath
+3072	112	Medicine made from sacred tree that has   the divine protection of Silvaridae.        Heals all HP for everyone.	Medicine made from sacred tree that has   the divine protection of Silvaridae.        Heals all HP for everyone.
+3328	8	Antidote	Antidote
+3488	57	Neutralizes poison, but very bitter...      Cures Poison.	Neutralizes poison, but very bitter...      Cures Poison.
+3744	19	Chili Pepper Flakes	Chili Pepper Flakes
+3904	99	Causes the body to become raging hot when eaten, thawing a frozen body instantly.     Cures Frozen.	Causes the body to become raging hot when eaten, thawing a frozen body instantly.     Cures Frozen.
+4160	4	Aloe	Aloe
+4320	97	A great herb that can heal burns          instantly.                                  Cures Burn.	A great herb that can heal burns          instantly.                                  Cures Burn.
+4576	9	Paper Fan	Paper Fan
+4736	60	Confusion goes away when hit by this.       Cures Confusion.	Confusion goes away when hit by this.       Cures Confusion.
+4992	9	Megaphone	Megaphone
+5152	100	Shouting cannot be resisted while holding this.                                       Cures Silence.	Shouting cannot be resisted while holding this.                                       Cures Silence.
+5408	14	Wake Up Powder	Wake Up Powder
+5568	56	Powder that wakes anybody up.               Cures Sleep.	Powder that wakes anybody up.               Cures Sleep.
+5824	16	Anti-Curse Charm	Anti-Curse Charm
+5984	100	A charm with a spell to cure petrificationwritten on it.                              Cures Petrify.	A charm with a spell to cure petrificationwritten on it.                              Cures Petrify.
+6240	7	Reserve	Reserve
+6656	12	Saint Flower	Saint Flower
+6816	126	A flower that heals all HP and cures any  status ailments.                            Cures all status ailments: heals all HP.	A flower that heals all HP and cures any  status ailments.                            Cures all status ailments: heals all HP.
+7072	14	Healing Flower	Healing Flower
+7232	112	Extracts all toxins when the petals are   boiled and drank.                           Cures all status ailments.	Extracts all toxins when the petals are   boiled and drank.                           Cures all status ailments.
+7488	11	Restorative	Restorative
+7648	118	Medicine that mainly consists of purified ammonia.                                    Cures unconsciousness with 1 HP.	Medicine that mainly consists of purified ammonia.                                    Cures unconsciousness with 1 HP.
+7904	10	Angel Wing	Angel Wing
+8064	81	Feathers that fell from an angel's wing.  Cures unconsciousness and heals all HP.	Feathers that fell from an angel's wing.  Cures unconsciousness and heals all HP.
+8320	7	Reserve	Reserve
+8736	7	Reserve	Reserve
+9152	7	Reserve	Reserve
+9568	7	Reserve	Reserve
+9984	7	Reserve	Reserve
+10400	7	Reserve	Reserve
+10816	7	Reserve	Reserve
+11232	7	Reserve	Reserve
+11648	7	Reserve	Reserve
+12064	7	Reserve	Reserve
+12480	7	Reserve	Reserve
+12896	5	Flask	Flask
+13056	60	A wooden flask to keep water in.            Gain 10 blue EP.	A wooden flask to keep water in.            Gain 10 blue EP.
+13312	16	Molotov Cocktail	Molotov Cocktail
+13472	59	A wooden bottle with oil in it.             Gain 10 Red EP.	A wooden bottle with oil in it.             Gain 10 Red EP.
+13728	12	Sand Whistle	Sand Whistle
+13888	104	A whistle made of sand that breaks after  one blow.                                   Gain 10 Yellow EP.	A whistle made of sand that breaks after  one blow.                                   Gain 10 Yellow EP.
+14144	8	Parasite	Parasite
+14304	61	A parasite that dwells in a sacred tree.    Gain 10 Green EP.	A parasite that dwells in a sacred tree.    Gain 10 Green EP.
+14560	19	World Fragment (RE)	World Fragment (RE)
+14720	59	A jewel with red essence.                   Gain 30 Red EP.	A jewel with red essence.                   Gain 30 Red EP.
+14976	19	World Fragment (BL)	World Fragment (BL)
+15136	60	A jewel with blue essence.                  Gain 30 Blue EP.	A jewel with blue essence.                  Gain 30 Blue EP.
+15392	19	World Fragment (YE)	World Fragment (YE)
+15552	62	A jewel with yellow essence.                Gain 30 Yellow EP.	A jewel with yellow essence.                Gain 30 Yellow EP.
+15808	19	World Fragment (GR)	World Fragment (GR)
+15968	61	A jewel with green essence.                 Gain 30 Green EP.	A jewel with green essence.                 Gain 30 Green EP.
+16224	19	World Fragment (WH)	World Fragment (WH)
+16384	72	A jewel with all essences.                  Gain 30 EP for all essences.	A jewel with all essences.                  Gain 30 EP for all essences.
+16640	7	Reserve	Reserve
+17056	7	Reserve	Reserve
+17472	7	Reserve	Reserve
+17888	7	Reserve	Reserve
+18304	7	Reserve	Reserve
+18720	7	Reserve	Reserve
+19136	7	Reserve	Reserve
+19552	7	Reserve	Reserve
+19968	7	Reserve	Reserve
+20384	7	Reserve	Reserve
+20800	7	Reserve	Reserve
+21216	13	Strength Seed	Strength Seed
+21632	17	Constitution Seed	Constitution Seed
+22048	14	Dexterity Seed	Dexterity Seed
+22464	11	Sage's Book	Sage's Book
+22880	14	Destiny's Book	Destiny's Book
+23296	10	Speed Seed	Speed Seed
+23712	8	Mushroom	Mushroom
+24128	7	Reserve	Reserve
+24544	7	Reserve	Reserve
+24960	7	Reserve	Reserve
+25376	9	Longsword	Longsword
+25536	33	An orthodox one-handed longsword.	An orthodox one-handed longsword.
+25792	13	Walloon Sword	Walloon Sword
+25952	33	Slightly longer than a longsword.	Slightly longer than a longsword.
+26208	11	Light Sword	Light Sword
+26368	33	An easy-to-use lightweight sword.	An easy-to-use lightweight sword.
+26624	6	Rapier	Rapier
+26784	35	A slender sword made for thrusting.	A slender sword made for thrusting.
+27040	8	Sinclair	Sinclair
+27200	17	A straight saber.	A straight saber.
+27456	13	Bastard Sword	Bastard Sword
+27616	84	Can be wielded one or two-handed. A sword preferred by soldiers for its ease of use.	Can be wielded one or two-handed. A sword preferred by soldiers for its ease of use.
+27872	12	Knight Sword	Knight Sword
+28032	31	Said to be proof of knighthood.	Said to be proof of knighthood.
+28288	8	Flambard	Flambard
+28448	33	A sword with a wave-shaped blade.	A sword with a wave-shaped blade.
+28704	14	Lightning Edge	Lightning Edge
+28864	63	Engraved with lightning patterns. A sword that increases speed.	Engraved with lightning patterns. A sword that increases speed.
+29120	10	Wing Sword	Wing Sword
+29280	57	A sword with a wing ornament on it. Gives increased move.	A sword with a wing ornament on it. Gives increased move.
+29536	11	Brave Sword	Brave Sword
+29696	60	A sword created from quality steel. Gives increased defense.	A sword created from quality steel. Gives increased defense.
+29952	9	Frostburn	Frostburn
+30112	36	A sword with a blue, ice-like blade.	A sword with a blue, ice-like blade.
+30368	9	Nightclaw	Nightclaw
+30528	66	A legendary soldier is said to have owned this black-bladed sword.	A legendary soldier is said to have owned this black-bladed sword.
+30784	12	Crystal Edge	Crystal Edge
+30944	58	A mysterious sword that possesses a blade made of crystal.	A mysterious sword that possesses a blade made of crystal.
+31200	13	Dragon's Lair	Dragon's Lair
+31360	77	A golden sword rumored to have been found in a dragon's lair. Increases luck.	A golden sword rumored to have been found in a dragon's lair. Increases luck.
+31616	15	Dimension Sword	Dimension Sword
+31776	36	A legendary sword that splits space.	A legendary sword that splits space.
+32032	12	Doom Tempest	Doom Tempest
+32192	92	A cursed sword which brings ruin to those who possess it. Raises attack and reduces defense.	A cursed sword which brings ruin to those who possess it. Raises attack and reduces defense.
+32448	9	Arc Sword	Arc Sword
+32608	78	The crystallization of all Essences aside from black produced this holy sword.	The crystallization of all Essences aside from black produced this holy sword.
+32864	7	Reserve	Reserve
+33280	7	Reserve	Reserve
+33696	10	Wood Staff	Wood Staff
+33856	28	Given as a sign of maturity.	Given as a sign of maturity.
+34112	10	Mage Staff	Mage Staff
+34272	56	Contains green essence and enhances green magic effects.	Contains green essence and enhances green magic effects.
+34528	9	Oak Staff	Oak Staff
+34688	27	A staff made from hard oak.	A staff made from hard oak.
+34944	11	Ebony Staff	Ebony Staff
+35104	42	Uses heavy ebony to increase attack power.	Uses heavy ebony to increase attack power.
+35360	10	Whitebirch	Whitebirch
+35520	36	A crooked staff made of white birch.	A crooked staff made of white birch.
+35776	11	Cedar Staff	Cedar Staff
+35936	35	A staff carved out of a cedar tree.	A staff carved out of a cedar tree.
+36192	11	Druid Staff	Druid Staff
+36352	34	Can make plants grow a bit faster.	Can make plants grow a bit faster.
+36608	12	Poison Staff	Poison Staff
+36768	31	A staff with poison on the tip.	A staff with poison on the tip.
+37024	13	Grenade Staff	Grenade Staff
+37184	52	Can be wielded as a mace due to its hard, heavy tip.	Can be wielded as a mace due to its hard, heavy tip.
+37440	13	Fissure Staff	Fissure Staff
+37600	66	Has high attack power. A staff said to be able to split the earth.	Has high attack power. A staff said to be able to split the earth.
+37856	11	Dream Staff	Dream Staff
+38016	26	Tempts the enemy to sleep.	Tempts the enemy to sleep.
+38272	13	Crystal Staff	Crystal Staff
+38432	31	A mystic staff made of crystal.	A mystic staff made of crystal.
+38688	10	Rune Staff	Rune Staff
+38848	60	Ancient letters are carved into it. Gives increased defense.	Ancient letters are carved into it. Gives increased defense.
+39104	10	Wise Staff	Wise Staff
+39264	57	A sage's staff. Increases the magic power of the wielder.	A sage's staff. Increases the magic power of the wielder.
+39520	12	Holy Scepter	Holy Scepter
+39680	122	Made from Silvaridae's sacred tree. Gives the user increased resistance against all essences plus increases magical power.	Made from Silvaridae's sacred tree. Gives the user increased resistance against all essences plus increases magical power.
+39936	7	Reserve	Reserve
+40352	7	Reserve	Reserve
+40768	7	Reserve	Reserve
+41184	7	Reserve	Reserve
+41600	7	Reserve	Reserve
+42016	7	Hatchet	Hatchet
+42176	36	Used to cut down weeds and branches.	Used to cut down weeds and branches.
+42432	8	Hand Axe	Hand Axe
+42592	36	A one-handed axe suited for hunting.	A one-handed axe suited for hunting.
+42848	10	Double Axe	Double Axe
+43008	34	A well-balanced, double-edged axe.	A well-balanced, double-edged axe.
+43264	8	Bardiche	Bardiche
+43424	35	An axe with a slightly long handle.	An axe with a slightly long handle.
+43680	9	Broad Axe	Broad Axe
+43840	25	An axe made for fighting.	An axe made for fighting.
+44096	9	Sonic Axe	Sonic Axe
+44256	42	Said to generate blades of air when swung.	Said to generate blades of air when swung.
+44512	9	Large Axe	Large Axe
+44672	24	A strong, but heavy axe.	A strong, but heavy axe.
+44928	7	War Axe	War Axe
+45088	71	Easy to handle even during a melee. Has a long handle. Increases speed.	Easy to handle even during a melee. Has a long handle. Increases speed.
+45344	9	Earth Axe	Earth Axe
+45504	84	An axe with the power of the earth. Gives a small increase in yellow EB and defense.	An axe with the power of the earth. Gives a small increase in yellow EB and defense.
+45760	8	Pole Axe	Pole Axe
+45920	34	An axe with extremely long handle.	An axe with extremely long handle.
+46176	7	Halbert	Halbert
+46336	51	A functional pole axe complete with spear and claw.	A functional pole axe complete with spear and claw.
+46592	11	Brainbuster	Brainbuster
+46752	61	An axe powerful enough to crush the skull even with a helmet.	An axe powerful enough to crush the skull even with a helmet.
+47008	9	Whirlwind	Whirlwind
+47168	68	Able to be swung around like a whirlwind. Blessed by the god Terrae.	Able to be swung around like a whirlwind. Blessed by the god Terrae.
+47424	12	Crescent Axe	Crescent Axe
+47584	42	An axe that has a slender, crescent blade.	An axe that has a slender, crescent blade.
+47840	11	Double Moon	Double Moon
+48000	57	An axe that has a unique blade that looks like two moons.	An axe that has a unique blade that looks like two moons.
+48256	8	Dark Sun	Dark Sun
+48416	80	An evil axe which was sealed due to being too powerful. Used by Mo when younger.	An evil axe which was sealed due to being too powerful. Used by Mo when younger.
+48672	7	Reserve	Reserve
+49088	7	Reserve	Reserve
+49504	7	Reserve	Reserve
+49920	7	Reserve	Reserve
+50336	8	Cat Hand	Cat Hand
+50496	35	A special wand Aisha made for Labi.	A special wand Aisha made for Labi.
+50752	11	Yellow Wand	Yellow Wand
+50912	68	A wand which is presented to novice magi. Blessed by the god Terrae.	A wand which is presented to novice magi. Blessed by the god Terrae.
+51168	11	Rabbit Hand	Rabbit Hand
+51328	57	A wand affixed with a rabbit's paw. Gives increased luck.	A wand affixed with a rabbit's paw. Gives increased luck.
+51584	9	Blue Wand	Blue Wand
+51744	67	A wand which is presented to novice magi. Blessed by the god Aquae.	A wand which is presented to novice magi. Blessed by the god Aquae.
+52000	10	Green Wand	Green Wand
+52160	72	A wand which is presented to novice magi. Blessed by the god Silvaridae.	A wand which is presented to novice magi. Blessed by the god Silvaridae.
+52416	12	Panther Hand	Panther Hand
+52576	58	A wand attached to a panther's paw. Gives increased speed.	A wand attached to a panther's paw. Gives increased speed.
+52832	8	Red Wand	Red Wand
+52992	66	A wand that is presented to average magi. Blessed by the god Igni.	A wand that is presented to average magi. Blessed by the god Igni.
+53248	10	Tiger Hand	Tiger Hand
+53408	58	A wand with an affixed tiger's paw. Gives increased speed.	A wand with an affixed tiger's paw. Gives increased speed.
+53664	11	Orange Wand	Orange Wand
+53824	83	A wand that is bestowed to advanced magi. Blessed by both the gods Igni and Terrae.	A wand that is bestowed to advanced magi. Blessed by both the gods Igni and Terrae.
+54080	9	Gray Wand	Gray Wand
+54240	79	A wand that is bestowed to advanced magi. Increases magical power, luck and EP.	A wand that is bestowed to advanced magi. Increases magical power, luck and EP.
+54496	12	Chimera Hand	Chimera Hand
+54656	66	A wand attached to a chimera's paw. Gives increased magical power.	A wand attached to a chimera's paw. Gives increased magical power.
+54912	12	Rainbow Wand	Rainbow Wand
+55072	66	A wand which is presented to expert magi. Blessed by all the gods.	A wand which is presented to expert magi. Blessed by all the gods.
+55328	11	Dragon Hand	Dragon Hand
+55488	80	A wand attached to a dragon's claw. Power of the dragon gives increased defense.	A wand attached to a dragon's claw. Power of the dragon gives increased defense.
+55744	7	Reserve	Reserve
+56160	7	Reserve	Reserve
+56576	7	Reserve	Reserve
+56992	7	Reserve	Reserve
+57408	7	Reserve	Reserve
+57824	7	Reserve	Reserve
+58240	7	Reserve	Reserve
+58656	9	Short Bow	Short Bow
+58816	29	An easy to handle, short bow.	An easy to handle, short bow.
+59072	10	Middle Bow	Middle Bow
+59232	23	An average hunting bow.	An average hunting bow.
+59488	8	Long Bow	Long Bow
+59648	51	A long bow made for shooting over a great distance.	A long bow made for shooting over a great distance.
+59904	10	Falcon Bow	Falcon Bow
+60064	33	A middle bow made for rapid-fire.	A middle bow made for rapid-fire.
+60320	13	Composite Bow	Composite Bow
+60480	34	A bow created from many materials.	A bow created from many materials.
+60736	10	Blood Leaf	Blood Leaf
+60896	61	Blessed by the god Igni. A bow that has a deep crimson color.	Blessed by the god Igni. A bow that has a deep crimson color.
+61152	12	Wisteria Bow	Wisteria Bow
+61312	36	A stone bow that has great accuracy.	A stone bow that has great accuracy.
+61568	11	Crimson Sky	Crimson Sky
+61728	82	Blessed by both the gods Terrae and Igni. Said to shoot arrows shrouded in flames.	Blessed by both the gods Terrae and Igni. Said to shoot arrows shrouded in flames.
+61984	11	Deadly Bill	Deadly Bill
+62144	36	Shoots arrows that turn like screws.	Shoots arrows that turn like screws.
+62400	10	Eagle Hunt	Eagle Hunt
+62560	99	An accurate bow that is produced in small volume in the yellow village. An eagle is carved into it.	An accurate bow that is produced in small volume in the yellow village. An eagle is carved into it.
+62816	16	Piercing Tornado	Piercing Tornado
+62976	67	Arrows shot from this bow cannot be seen, leaving a tornado behind.	Arrows shot from this bow cannot be seen, leaving a tornado behind.
+63232	8	Arc Moon	Arc Moon
+63392	102	A elegant bow shaped like a cresent moon. In contrast to being elegant, it contains devastating power.	A elegant bow shaped like a cresent moon. In contrast to being elegant, it contains devastating power.
+63648	9	Over Gene	Over Gene
+63808	103	A bow that is said was once used by Gene, the legendary archer. Has the blessing of the god Silvaridae.	A bow that is said was once used by Gene, the legendary archer. Has the blessing of the god Silvaridae.
+64064	13	Shooting Star	Shooting Star
+64224	65	Shoots arrows veiled in holy light. A bow said to repel all evil.	Shoots arrows veiled in holy light. A bow said to repel all evil.
+64480	7	Reserve	Reserve
+64896	7	Reserve	Reserve
+65312	7	Reserve	Reserve
+65728	7	Reserve	Reserve
+66144	7	Reserve	Reserve
+66560	7	Reserve	Reserve
+66976	7	Trident	Trident
+67136	57	A typical three-pronged spear found among the blue tribe.	A typical three-pronged spear found among the blue tribe.
+67392	11	Brandistock	Brandistock
+67552	36	A spear that prioritizes on defense.	A spear that prioritizes on defense.
+67808	9	Longspear	Longspear
+67968	50	Has a long shaft. Suitable for long-range attacks.	Has a long shaft. Suitable for long-range attacks.
+68224	8	Speculum	Speculum
+68384	27	A spear with a thick shaft.	A spear with a thick shaft.
+68640	4	Pike	Pike
+68800	31	A spear with a very long shaft.	A spear with a very long shaft.
+69056	5	Lance	Lance
+69216	79	A heavy, metallic spear knights use while on horseback. Comes with hand guards.	A heavy, metallic spear knights use while on horseback. Comes with hand guards.
+69472	8	FlameTan	FlameTan
+69632	81	A magical spear. Its tip imitates a flame that flickers. Blessed by the god Igni.	A magical spear. Its tip imitates a flame that flickers. Blessed by the god Igni.
+69888	7	Halberd	Halberd
+70048	70	Mainly used for mowing down foes. A spear forged in a distant country.	Mainly used for mowing down foes. A spear forged in a distant country.
+70304	10	Grand Pike	Grand Pike
+70464	119	Gives the user the ability to stand their ground using the power of the earth. This pike was blessed by the god Terrae.	Gives the user the ability to stand their ground using the power of the earth. This pike was blessed by the god Terrae.
+70720	11	Sea Crimson	Sea Crimson
+70880	106	An evil spear that is said to cause havoc to all who relate to it. Born from malice drifting in the ocean.	An evil spear that is said to cause havoc to all who relate to it. Born from malice drifting in the ocean.
+71136	14	Princess Grave	Princess Grave
+71296	70	A gorgeous, exclusive spear that is quite popular in the Blue Village.	A gorgeous, exclusive spear that is quite popular in the Blue Village.
+71552	11	Spiral Fang	Spiral Fang
+71712	66	A sturdy spear which can even smash rocks like a raging whirlpool.	A sturdy spear which can even smash rocks like a raging whirlpool.
+71968	9	Blue Rise	Blue Rise
+72128	84	Possesses a spearhead made from the fangs of various marine animals and sea dragons.	Possesses a spearhead made from the fangs of various marine animals and sea dragons.
+72384	11	Sea Stinger	Sea Stinger
+72544	67	Can carry out strikes in a flash. A spear blessed by the god Aquae.	Can carry out strikes in a flash. A spear blessed by the god Aquae.
+72800	4	Avis	Avis
+72960	97	A holy spear that was made from the fangs of a dragon god. Received the blessing of all the gods.	A holy spear that was made from the fangs of a dragon god. Received the blessing of all the gods.
+73216	7	Reserve	Reserve
+73632	7	Reserve	Reserve
+74048	7	Reserve	Reserve
+74464	7	Reserve	Reserve
+74880	7	Reserve	Reserve
+75296	7	Descent	Descent
+75456	70	Calls forth danger to those who own it. A very powerful cursed dagger.	Calls forth danger to those who own it. A very powerful cursed dagger.
+75712	14	Shinobi Dagger	Shinobi Dagger
+75872	76	A very light and easy to use dagger which assassins from a foreign land use.	A very light and easy to use dagger which assassins from a foreign land use.
+76128	4	Kris	Kris
+76288	66	A dagger made from enchanted steel. Gives increased magical power.	A dagger made from enchanted steel. Gives increased magical power.
+76544	14	Dancing Dagger	Dancing Dagger
+76704	78	The tip has a red jewel that leaves dance-like traces behind. Increases speed.	The tip has a red jewel that leaves dance-like traces behind. Increases speed.
+76960	10	Fire River	Fire River
+77120	94	A beautiful crimson dagger that was given the blessing of the god Igni. Strengthens all stats.	A beautiful crimson dagger that was given the blessing of the god Igni. Strengthens all stats.
+77376	9	Laevatein	Laevatein
+77536	62	A dagger made of godly steel forged using the god Igni's fire.	A dagger made of godly steel forged using the god Igni's fire.
+77792	7	Reserve	Reserve
+78208	7	Reserve	Reserve
+78624	7	Reserve	Reserve
+79040	7	Reserve	Reserve
+79456	10	Zweihander	Zweihander
+79616	48	Normal people cannot even lift this giant sword.	Normal people cannot even lift this giant sword.
+79872	10	Soulbuster	Soulbuster
+80032	55	Even souls can be destroyed by this evil, cursed sword.	Even souls can be destroyed by this evil, cursed sword.
+80288	10	Shineblade	Shineblade
+80448	53	A renowned sword that was used by a famed iai master.	A renowned sword that was used by a famed iai master.
+80704	16	Killing Punisher	Killing Punisher
+80864	59	A scythe that makes a ghastly shriek-like sound when swung.	A scythe that makes a ghastly shriek-like sound when swung.
+81120	10	Abyss Moon	Abyss Moon
+81280	63	A tin staff that was blessed by the devil to obtain dark power.	A tin staff that was blessed by the devil to obtain dark power.
+81536	7	Reserve	Reserve
+81952	7	Reserve	Reserve
+82368	7	Reserve	Reserve
+82784	7	Reserve	Reserve
+83200	7	Reserve	Reserve
+83616	11	Quilt Shirt	Quilt Shirt
+83776	19	A quilt-made shirt.	A quilt-made shirt.
+84032	9	Mog Quilt	Mog Quilt
+84192	30	Made of quilt and mogpon hair.	Made of quilt and mogpon hair.
+84448	11	Cloth Armor	Cloth Armor
+84608	35	Armor made of thickly padded cloth.	Armor made of thickly padded cloth.
+84864	9	Bear Hide	Bear Hide
+85024	40	Very hot and stuffy. Made from bear fur.	Very hot and stuffy. Made from bear fur.
+85280	13	Leather Armor	Leather Armor
+85440	31	Flexible armor made of leather.	Flexible armor made of leather.
+85696	12	Hard Leather	Hard Leather
+85856	33	Armor made with hardened leather.	Armor made with hardened leather.
+86112	15	Studded Leather	Studded Leather
+86272	59	Hard leather armor containing studs which increase defense.	Hard leather armor containing studs which increase defense.
+86528	14	Bandit Leather	Bandit Leather
+86688	65	Armor that was created from leather which is prefered by bandits.	Armor that was created from leather which is prefered by bandits.
+86944	15	Phantom Leather	Phantom Leather
+87104	68	Armor which was created from whitish-gray leather of unknown origin.	Armor which was created from whitish-gray leather of unknown origin.
+87360	15	Chimera Leather	Chimera Leather
+87520	66	Made from the skin of a chimera. An armor which is light and hard.	Made from the skin of a chimera. An armor which is light and hard.
+87776	13	Angel's Armor	Angel's Armor
+87936	41	Holy armor which angels are said to wear.	Holy armor which angels are said to wear.
+88192	14	Shoulder Armor	Shoulder Armor
+88352	24	Spaulders made of metal.	Spaulders made of metal.
+88608	18	Leader's Spaulders	Leader's Spaulders
+88768	59	Fills up fighting spirit when worn. Gives increased attack.	Fills up fighting spirit when worn. Gives increased attack.
+89024	18	Archer's Spaulders	Archer's Spaulders
+89184	95	Made in a way which does not hinder using bow and arrows. Increases the accuracy of the wearer.	Made in a way which does not hinder using bow and arrows. Increases the accuracy of the wearer.
+89440	13	Sylphid Armor	Sylphid Armor
+89600	35	Blessed by the wind spirit Sylphid.	Blessed by the wind spirit Sylphid.
+89856	21	Shrine Maiden Leotard	Shrine Maiden Leotard
+90016	72	Blessed by the god Aquae. A leotard which shrine maiden princesses wear.	Blessed by the god Aquae. A leotard which shrine maiden princesses wear.
+90272	16	Dancer's Clothes	Dancer's Clothes
+90432	80	Worn by dancers. The wearer gains a speed increase due to being easy to move in.	Worn by dancers. The wearer gains a speed increase due to being easy to move in.
+90688	13	Mermaid Armor	Mermaid Armor
+90848	31	Armor worn by mermaid warriors.	Armor worn by mermaid warriors.
+91104	5	Cloak	Cloak
+91264	14	Made of cloth.	Made of cloth.
+91520	10	Silk Cloak	Silk Cloak
+91680	31	A luxurious cloak made of silk.	A luxurious cloak made of silk.
+91936	9	Holy Robe	Holy Robe
+92096	24	A robe with holy powers.	A robe with holy powers.
+92352	10	Wind Cloak	Wind Cloak
+92512	41	A cloak that lets you move like the wind.	A cloak that lets you move like the wind.
+92768	11	Fairy Cloak	Fairy Cloak
+92928	69	A cloak that weighs as light as the wings of a fairy. Increases move.	A cloak that weighs as light as the wings of a fairy. Increases move.
+93184	15	Displaced Cloak	Displaced Cloak
+93344	68	A cloak which makes the wearer seem a bit sideways. Increases dodge.	A cloak which makes the wearer seem a bit sideways. Increases dodge.
+93600	10	Mage Cloak	Mage Cloak
+93760	66	A cloak made specifically for mages which increases magical power.	A cloak made specifically for mages which increases magical power.
+94016	10	Abyss Robe	Abyss Robe
+94176	33	A dark robe blessed by the devil.	A dark robe blessed by the devil.
+94432	16	Pure White Dress	Pure White Dress
+94592	49	A pure white wedding dress that all girls admire.	A pure white wedding dress that all girls admire.
+94848	16	Kunoichi Costume	Kunoichi Costume
+95008	94	Combat attire worn by shinobi which exist in a distant foreign country. Raises move and dodge.	Combat attire worn by shinobi which exist in a distant foreign country. Raises move and dodge.
+95264	11	Breastplate	Breastplate
+95424	30	Steel armor worn on the chest.	Steel armor worn on the chest.
+95680	9	Chainmail	Chainmail
+95840	33	Armor made of joint steel chains.	Armor made of joint steel chains.
+96096	8	Ringmail	Ringmail
+96256	48	Armor constructed using a series of metal rings.	Armor constructed using a series of metal rings.
+96512	9	Scalemail	Scalemail
+96672	42	Armor that has affixed scale-shaped steel.	Armor that has affixed scale-shaped steel.
+96928	12	Knight Armor	Knight Armor
+97088	66	Armor granted during official knighthood. Lighter than it appears.	Armor granted during official knighthood. Lighter than it appears.
+97344	12	Dragon Armor	Dragon Armor
+97504	28	Armor made of dragon scales.	Armor made of dragon scales.
+97760	12	Terror Armor	Terror Armor
+97920	57	Armor possessed due to the splashed blood of its enemies.	Armor possessed due to the splashed blood of its enemies.
+98176	10	Brigandine	Brigandine
+98336	68	Armor which was forged from special steel and has very high defense.	Armor which was forged from special steel and has very high defense.
+98592	17	Holy Knight Armor	Holy Knight Armor
+98752	68	Blessed by all the gods. Holy armor which increases magical defense.	Blessed by all the gods. Holy armor which increases magical defense.
+99008	9	Fullplate	Fullplate
+99168	41	Steel armor that conceals the whole body.	Steel armor that conceals the whole body.
+99424	10	Fieldplate	Fieldplate
+99584	61	Full body armor built with mobility taken into consideration.	Full body armor built with mobility taken into consideration.
+99840	14	Complete Armor	Complete Armor
+100000	23	The ultimate platemail.	The ultimate platemail.
+100256	11	Minos Armor	Minos Armor
+100416	68	Armor said to have been worn by the giant warrior Minos. Very heavy.	Armor said to have been worn by the giant warrior Minos. Very heavy.
+100672	7	Reserve	Reserve
+101088	7	Reserve	Reserve
+101504	7	Reserve	Reserve
+101920	7	Reserve	Reserve
+102336	7	Reserve	Reserve
+102752	7	Reserve	Reserve
+103168	7	Reserve	Reserve
+103584	7	Reserve	Reserve
+104000	7	Reserve	Reserve
+104416	7	Reserve	Reserve
+104832	7	Reserve	Reserve
+105248	7	Reserve	Reserve
+105664	7	Reserve	Reserve
+106080	5	Beret	Beret
+106240	28	A hat often worn by artists.	A hat often worn by artists.
+106496	9	Red Beret	Red Beret
+106656	31	A beret worn by a special army.	A beret worn by a special army.
+106912	12	Triangle Hat	Triangle Hat
+107072	24	A typical hat for mages.	A typical hat for mages.
+107328	11	Leather Hat	Leather Hat
+107488	22	A hat made of leather.	A hat made of leather.
+107744	6	Sallet	Sallet
+107904	59	A steel helmet with exposure to the lower half of the face.	A steel helmet with exposure to the lower half of the face.
+108160	4	Helm	Helm
+108320	41	A steel helmet shielding the entire head.	A steel helmet shielding the entire head.
+108576	10	Angel Helm	Angel Helm
+108736	29	A helmet blessed by an angel.	A helmet blessed by an angel.
+108992	11	Winged Helm	Winged Helm
+109152	30	A helmet with a wing ornament.	A helmet with a wing ornament.
+109408	16	Holy King Helmet	Holy King Helmet
+109568	35	Once used by a legendary holy king.	Once used by a legendary holy king.
+109824	19	Fire Dragon Circlet	Fire Dragon Circlet
+109984	32	Contains a fire dragon ornament.	Contains a fire dragon ornament.
+110240	15	Serpent Circlet	Serpent Circlet
+110400	34	A circlet with a serpent ornament.	A circlet with a serpent ornament.
+110656	5	Crown	Crown
+110816	63	A gorgeous crown that is covered in mixed jewels. Only for men.	A gorgeous crown that is covered in mixed jewels. Only for men.
+111072	8	Bandanna	Bandanna
+111232	68	A headband containing a steel plate sewed onto the forehead section.	A headband containing a steel plate sewed onto the forehead section.
+111488	16	Dark Green Tiara	Dark Green Tiara
+111648	36	A small crown studded with emeralds.	A small crown studded with emeralds.
+111904	12	Holy Circlet	Holy Circlet
+112064	33	A circlet used by shrine maidens.	A circlet used by shrine maidens.
+112320	8	Earrings	Earrings
+112480	18	Ordinary earrings.	Ordinary earrings.
+112736	13	Sage Earrings	Sage Earrings
+112896	23	Earrings worn by sages.	Earrings worn by sages.
+113152	11	Hannya Mask	Hannya Mask
+113312	104	A devil mask from a distant foreign land. Dramatically increases attack in exchange for religious piety.	A devil mask from a distant foreign land. Dramatically increases attack in exchange for religious piety.
+113568	10	Cheekplate	Cheekplate
+113728	28	A cheek guard made of steel.	A cheek guard made of steel.
+113984	12	Ruby Pendant	Ruby Pendant
+114144	58	A pendant granted divine protection given by the god Igni.	A pendant granted divine protection given by the god Igni.
+114400	11	Garnet Ring	Garnet Ring
+114560	77	A pendant granted divine protection given by the god Terrae, increasing move.	A pendant granted divine protection given by the god Terrae, increasing move.
+114816	6	Locket	Locket
+114976	59	The wearer gets a surge of courage. Gives increased attack.	The wearer gets a surge of courage. Gives increased attack.
+115232	14	Pearl Necklace	Pearl Necklace
+115392	26	A necklace made of pearls.	A necklace made of pearls.
+115648	6	Amulet	Amulet
+115808	36	A holy charm. Raises all attributes.	A holy charm. Raises all attributes.
+116064	7	Misanga	Misanga
+116224	34	A good-luck charm. Increases luck.	A good-luck charm. Increases luck.
+116480	15	Mirage bracelet	Mirage bracelet
+116640	58	Produces an illusion of the wearer. Gives increased dodge.	Produces an illusion of the wearer. Gives increased dodge.
+116896	6	Mantle	Mantle
+117056	19	An ordinary mantle.	An ordinary mantle.
+117312	11	Gray Mantle	Gray Mantle
+117472	30	A gray mantle. Increases luck.	A gray mantle. Increases luck.
+117728	7	Surcoat	Surcoat
+117888	67	A coat made for protecting from the blaze of the sun. Only for men.	A coat made for protecting from the blaze of the sun. Only for men.
+118144	8	Labiwing	Labiwing
+118304	23	Labi can fly with this.	Labi can fly with this.
+118560	5	Glove	Glove
+118720	35	Gloves without the finger sections.	Gloves without the finger sections.
+118976	10	Ruby Glove	Ruby Glove
+119136	31	Gloves with rubies on the back.	Gloves with rubies on the back.
+119392	8	Vambrace	Vambrace
+119552	29	Protection for the lower arm.	Protection for the lower arm.
+119808	8	Gauntlet	Gauntlet
+119968	17	A steel gauntlet.	A steel gauntlet.
+120224	16	Emerald Gauntlet	Emerald Gauntlet
+120384	36	Gauntlets with emeralds on the back.	Gauntlets with emeralds on the back.
+120640	18	Holy King Gauntlet	Holy King Gauntlet
+120800	35	Once used by a legendary holy king.	Once used by a legendary holy king.
+121056	6	Anklet	Anklet
+121216	23	A ring worn on the leg.	A ring worn on the leg.
+121472	5	Boots	Boots
+121632	22	Boots made of leather.	Boots made of leather.
+121888	13	Shinobi Shoes	Shinobi Shoes
+122048	41	Shoes favored by shinobi. Increases move.	Shoes favored by shinobi. Increases move.
+122304	10	Wing Boots	Wing Boots
+122464	58	Boots that have wings on them which allow faster movement.	Boots that have wings on them which allow faster movement.
+122720	18	Red Guardian Stone	Red Guardian Stone
+122880	57	A stone that was blessed by the god Igni. Increases EPBR.	A stone that was blessed by the god Igni. Increases EPBR.
+123136	19	Blue Guardian Stone	Blue Guardian Stone
+123296	41	Blessed by the god Aquae. Increases EPBB.	Blessed by the god Aquae. Increases EPBB.
+123552	21	Yellow Guardian Stone	Yellow Guardian Stone
+123712	57	Blessed by the god Terrae. The user gains increased EPBY.	Blessed by the god Terrae. The user gains increased EPBY.
+123968	20	Green Guardian Stone	Green Guardian Stone
+124128	57	Blessed by the god Silvaridae. This stone increases EPBG.	Blessed by the god Silvaridae. This stone increases EPBG.
+124384	18	Purification Stone	Purification Stone
+124544	49	Just carrying it purifies the body. Nulls poison.	Just carrying it purifies the body. Nulls poison.
+124800	5	Charm	Charm
+124960	52	Gives protection against paralysis. Nulls paralysis.	Gives protection against paralysis. Nulls paralysis.
+125216	12	Silver Scarf	Silver Scarf
+125376	50	A scarf weaved with silver threads. Nulls silence.	A scarf weaved with silver threads. Nulls silence.
+125632	19	Permafrost Bracelet	Permafrost Bracelet
+125792	77	A bracelet that sends forth a chill which protects against burns. Nulls burn.	A bracelet that sends forth a chill which protects against burns. Nulls burn.
+126048	16	Piko-Piko Hammer	Piko-Piko Hammer
+126208	30	A toy hammer. Nulls confusion.	A toy hammer. Nulls confusion.
+126464	11	Mom's Anger	Mom's Anger
+126624	61	Drowsiness is blown away with Mom's angry voice. Nulls sleep.	Drowsiness is blown away with Mom's angry voice. Nulls sleep.
+126880	15	Exorcism Mirror	Exorcism Mirror
+127040	42	A mirror which repels curses. Nulls stone.	A mirror which repels curses. Nulls stone.
+127296	8	Heat Bag	Heat Bag
+127456	48	Becomes warm after crumpling. Nulls       freeze	Becomes warm after crumpling. Nulls       freeze
+127712	14	Scapegoat Doll	Scapegoat Doll
+127872	58	Takes an unreasonable blow for you. Nulls unconsciousness.	Takes an unreasonable blow for you. Nulls unconsciousness.
+128128	16	White Holy Stone	White Holy Stone
+128288	56	A jewel which contains holy powers. Nulls status change.	A jewel which contains holy powers. Nulls status change.
+128544	12	Holy Perfume	Holy Perfume
+128704	57	Perfume that is made of holy water. Stops random battles.	Perfume that is made of holy water. Stops random battles.
+128960	11	Black Flute	Black Flute
+129120	67	A monster-summoning flute that will cause a random battle to occur.	A monster-summoning flute that will cause a random battle to occur.
+129376	7	Reserve	Reserve
+129792	7	Reserve	Reserve
+130208	7	Reserve	Reserve
+130624	7	Reserve	Reserve
+131040	7	Reserve	Reserve
+131456	7	Reserve	Reserve
+131872	7	Reserve	Reserve
+132288	7	Reserve	Reserve
+132704	17	Stuffed Black Cat	Stuffed Black Cat
+132864	15	It really is...	It really is...
+133120	8	Old Doll	Old Doll
+133280	40	An old, wooden doll without any clothes.	An old, wooden doll without any clothes.
+133536	7	Ocarina	Ocarina
+133696	115	A typical instrument in the Yellow        Village.                                  Even the tone-deaf can play it.	A typical instrument in the Yellow        Village.                                  Even the tone-deaf can play it.
+133952	9	Minitotem	Minitotem
+134112	92	A Yellow Village souvenir.                But, there are no totem poles in the      village.	A Yellow Village souvenir.                But, there are no totem poles in the      village.
+134368	5	Coral	Coral
+134528	63	A typical accessory in the Blue Village.  There are many forms.	A typical accessory in the Blue Village.  There are many forms.
+134784	14	Silver Tumbler	Silver Tumbler
+134944	106	Used in the Blue Village.                 Each one is hand-made,                    showing craftsmanship.	Used in the Blue Village.                 Each one is hand-made,                    showing craftsmanship.
+135200	10	Wall Clock	Wall Clock
+135360	40	A wall clock that looks like an antique.	A wall clock that looks like an antique.
+135616	6	Wreath	Wreath
+135776	30	It seems to be Saia's taste...	It seems to be Saia's taste...
+136032	17	Boar Wood Carving	Boar Wood Carving
+136192	28	Silvaridae's No. 1 souvenir.	Silvaridae's No. 1 souvenir.
+136448	13	Pearl Hairpin	Pearl Hairpin
+136608	65	A rare accessory within Cailun.           Stabbing is prohibited.	A rare accessory within Cailun.           Stabbing is prohibited.
+136864	8	Sea Flag	Sea Flag
+137024	56	Cailun fishermen pray for safety and a bigcatch on this.	Cailun fishermen pray for safety and a bigcatch on this.
+137280	17	Fish-Shaped Plate	Fish-Shaped Plate
+137440	62	A large plate shaped like a fish made out of light, hard wood.	A large plate shaped like a fish made out of light, hard wood.
+137696	3	Pot	Pot
+137856	14	A ceramic pot.	A ceramic pot.
+138112	14	Stuffed Mogpon	Stuffed Mogpon
+138272	49	A stuffed animal toy of Barnia's symbol,  Mogpon.	A stuffed animal toy of Barnia's symbol,  Mogpon.
+138528	16	Fountain Diorama	Fountain Diorama
+138688	121	A miniature of Selria's water fountain    plaza.                                    An elaborate item, but breaks easily.	A miniature of Selria's water fountain    plaza.                                    An elaborate item, but breaks easily.
+138944	18	Black Wooden Sword	Black Wooden Sword
+139104	24	Selria's major souvenir.	Selria's major souvenir.
+139360	7	Pennant	Pennant
+139520	34	A small, triangle-shaped tapestry.	A small, triangle-shaped tapestry.
+139776	12	Rabbit Plate	Rabbit Plate
+139936	71	A plate possessed by a legendary rabbit   that lives at the hot spring.	A plate possessed by a legendary rabbit   that lives at the hot spring.
+140192	9	Oiso Doll	Oiso Doll
+140352	83	A doll of the store owner.                It is actually a doll to take your place.	A doll of the store owner.                It is actually a doll to take your place.
+140608	5	Box X	Box X
+140768	125	A black box with a cheap-looking jewel in the center.                               It seems to have come from another world.	A black box with a cheap-looking jewel in the center.                               It seems to have come from another world.
+141024	12	Grenade Pine	Grenade Pine
+141184	7	Bonsai.	Bonsai.
+141440	14	Mermaid Statue	Mermaid Statue
+141600	52	A glass statue of Shifa.                  1.5x size.	A glass statue of Shifa.                  1.5x size.
+141856	10	Gantz Doll	Gantz Doll
+142016	40	A stone golem doll that Lady Aisha made.	A stone golem doll that Lady Aisha made.
+142272	11	Victor Doll	Victor Doll
+142432	38	A mud golem doll that Lady Aisha made.	A mud golem doll that Lady Aisha made.
+142688	12	Clemens Doll	Clemens Doll
+142848	39	A wood golem doll that Lady Aisha made.	A wood golem doll that Lady Aisha made.
+143104	11	Alfred Doll	Alfred Doll
+143264	39	A lava golem doll that Lady Aisha made.	A lava golem doll that Lady Aisha made.
+143520	12	Shikata Doll	Shikata Doll
+143680	60	The owner of the First Manpukudou Store.  A doll of Shikata.	The owner of the First Manpukudou Store.  A doll of Shikata.
+143936	19	Battler Banzai Doll	Battler Banzai Doll
+144096	67	The owner of the Second Manpukudou Store. A doll of Battler Banzai.	The owner of the Second Manpukudou Store. A doll of Battler Banzai.
+144352	13	Takanobu Doll	Takanobu Doll
+144512	61	The owner of the Third Manpukudou Store.  A doll of Takanobu.	The owner of the Third Manpukudou Store.  A doll of Takanobu.
+144768	8	Dom Doll	Dom Doll
+144928	56	The owner of the Fourth Manpukudou Store. A doll of Dom.	The owner of the Fourth Manpukudou Store. A doll of Dom.
+145184	11	Afros Dolls	Afros Dolls
+145344	61	The clerks of the Fifth Manpukudou Store. Dolls of the Afros.	The clerks of the Fifth Manpukudou Store. Dolls of the Afros.
+145600	7	Reserve	Reserve
+146016	7	Reserve	Reserve
+146432	7	Reserve	Reserve
+146848	7	Reserve	Reserve
+147264	7	Reserve	Reserve
+147680	7	Reserve	Reserve
+148096	7	Reserve	Reserve
+148512	7	Reserve	Reserve
+149344	18	Black Dragon Flute	Black Dragon Flute
+149760	14	Aisha's Letter	Aisha's Letter
+150176	11	Dragon Drum	Dragon Drum
+150592	14	Aisha's Letter	Aisha's Letter
+151008	8	Mog Book	Mog Book
+151424	10	Invitation	Invitation

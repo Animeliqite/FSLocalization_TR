@@ -1,0 +1,105 @@
+{
+ "hp": {
+  "addr": 8567906,
+  "width": 2,
+  "freeze": 99
+ },
+ "maxhp": {
+  "addr": 8567908,
+  "width": 2,
+  "freeze": 99
+ },
+ "str": {
+  "addr": 8567918,
+  "width": 2
+ },
+ "con": {
+  "addr": 8567920,
+  "width": 2
+ },
+ "dex": {
+  "addr": 8567922,
+  "width": 2
+ },
+ "int": {
+  "addr": 8567924,
+  "width": 2
+ },
+ "luk": {
+  "addr": 8567926,
+  "width": 2
+ },
+ "hp_b": {
+  "addr": 8567962,
+  "width": 2,
+  "freeze": 99
+ },
+ "lv": {
+  "addr": 8567904,
+  "width": 2,
+  "freeze": 5
+ },
+ "ep": {
+  "addr": 8567910,
+  "width": 4
+ },
+ "adi_lv": {
+  "addr": 8566672,
+  "width": 2,
+  "freeze": 5
+ },
+ "adi_hp": {
+  "addr": 8566674,
+  "width": 2,
+  "freeze": 99
+ },
+ "adi_maxhp": {
+  "addr": 8566676,
+  "width": 2,
+  "freeze": 99
+ },
+ "adi_hp_b": {
+  "addr": 8566730,
+  "width": 2,
+  "freeze": 99
+ },
+ "saia_lv_h": {
+  "addr": 249817788,
+  "width": 2
+ },
+ "saia_hp_h": {
+  "addr": 249817790,
+  "width": 2
+ },
+ "saia_maxhp_h": {
+  "addr": 249817792,
+  "width": 2
+ },
+ "adi_lv_h": {
+  "addr": 249737898,
+  "width": 2
+ },
+ "adi_hp_h": {
+  "addr": 249737900,
+  "width": 2
+ },
+ "adi_maxhp_h": {
+  "addr": 249737902,
+  "width": 2
+ },
+ "adi_lv_r": {
+  "addr": 138276108,
+  "width": 2,
+  "freeze": 5
+ },
+ "adi_hp_r": {
+  "addr": 138276110,
+  "width": 2,
+  "freeze": 99
+ },
+ "adi_maxhp_r": {
+  "addr": 138276112,
+  "width": 2,
+  "freeze": 99
+ }
+}

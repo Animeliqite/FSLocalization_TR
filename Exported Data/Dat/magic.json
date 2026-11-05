@@ -1,0 +1,835 @@
+[
+  {
+    "id": 1,
+    "offset": 0,
+    "max_length": 4,
+    "original": "Erda",
+    "translation": ""
+  },
+  {
+    "id": 2,
+    "offset": 44,
+    "max_length": 26,
+    "original": "Attack an enemy with fire.",
+    "translation": "Ateşle bir düşmana saldır."
+  },
+  {
+    "id": 3,
+    "offset": 300,
+    "max_length": 5,
+    "original": "Erdat",
+    "translation": ""
+  },
+  {
+    "id": 4,
+    "offset": 344,
+    "max_length": 25,
+    "original": "Attack an area with fire.",
+    "translation": "Ateşle bir bölgeye saldır."
+  },
+  {
+    "id": 5,
+    "offset": 600,
+    "max_length": 7,
+    "original": "Erdaris",
+    "translation": ""
+  },
+  {
+    "id": 6,
+    "offset": 644,
+    "max_length": 34,
+    "original": "Attack the whole screen with fire.",
+    "translation": "Tüm ekrana ateşle saldır."
+  },
+  {
+    "id": 7,
+    "offset": 900,
+    "max_length": 4,
+    "original": "Erfa",
+    "translation": ""
+  },
+  {
+    "id": 8,
+    "offset": 944,
+    "max_length": 57,
+    "original": "A straight attack with fire.                Effect: Burn.",
+    "translation": "Ateşle yapılan düz bir saldırı.                Etki: Yanma."
+  },
+  {
+    "id": 9,
+    "offset": 1200,
+    "max_length": 5,
+    "original": "Erfad",
+    "translation": ""
+  },
+  {
+    "id": 10,
+    "offset": 1244,
+    "max_length": 57,
+    "original": "A piercing fan attack with fire.            Effect: Burn.",
+    "translation": "Ateşle yapılan dönmeli deşme saldırısı.            Etki: Yanma"
+  },
+  {
+    "id": 11,
+    "offset": 1500,
+    "max_length": 7,
+    "original": "Erfaris",
+    "translation": ""
+  },
+  {
+    "id": 12,
+    "offset": 1544,
+    "max_length": 57,
+    "original": "A piercing straight attack with fire.       Effect: Burn.",
+    "translation": "Ateşle yapılan düz deşme saldırısı.       Etki: Yanma"
+  },
+  {
+    "id": 13,
+    "offset": 1800,
+    "max_length": 5,
+    "original": "Elios",
+    "translation": ""
+  },
+  {
+    "id": 14,
+    "offset": 1844,
+    "max_length": 31,
+    "original": "Increase the attack of an ally.",
+    "translation": "Bir yoldaşın saldırısını yükselt."
+  },
+  {
+    "id": 15,
+    "offset": 2100,
+    "max_length": 5,
+    "original": "Eldam",
+    "translation": ""
+  },
+  {
+    "id": 16,
+    "offset": 2144,
+    "max_length": 33,
+    "original": "Decrease the defense of an enemy.",
+    "translation": "Bir düşmanın savunmasını düşür."
+  },
+  {
+    "id": 17,
+    "offset": 2400,
+    "max_length": 8,
+    "original": "Eldarion",
+    "translation": ""
+  },
+  {
+    "id": 18,
+    "offset": 2444,
+    "max_length": 28,
+    "original": "Heal HP of an ally per turn.",
+    "translation": "Bir yoldaşın CAN'ını her sıra için yükselt."
+  },
+  {
+    "id": 19,
+    "offset": 2700,
+    "max_length": 8,
+    "original": "Eldarios",
+    "translation": ""
+  },
+  {
+    "id": 20,
+    "offset": 2744,
+    "max_length": 38,
+    "original": "Heal HP of allies in an area per turn.",
+    "translation": "Bölgedeki yoldaşların tümünün CAN'ını her sıra için yükselt."
+  },
+  {
+    "id": 21,
+    "offset": 3000,
+    "max_length": 5,
+    "original": "Belze",
+    "translation": ""
+  },
+  {
+    "id": 22,
+    "offset": 3044,
+    "max_length": 59,
+    "original": "Attack an enemy with ice.                   Effect: Freeze.",
+    "translation": "Buzla bir düşmana saldır.                Etki: Donma"
+  },
+  {
+    "id": 23,
+    "offset": 3300,
+    "max_length": 6,
+    "original": "Belzad",
+    "translation": ""
+  },
+  {
+    "id": 24,
+    "offset": 3344,
+    "max_length": 59,
+    "original": "Attack an area with ice.                    Effect: Freeze.",
+    "translation": "Buzla bir bölgeye saldır.                Etki: Donma"
+  },
+  {
+    "id": 25,
+    "offset": 3600,
+    "max_length": 8,
+    "original": "Belzaris",
+    "translation": ""
+  },
+  {
+    "id": 26,
+    "offset": 3644,
+    "max_length": 59,
+    "original": "Attack the whole screen with ice.           Effect: Freeze.",
+    "translation": "Tüm ekrana buzla saldır.                 Etki: Donma"
+  },
+  {
+    "id": 27,
+    "offset": 3900,
+    "max_length": 5,
+    "original": "Navil",
+    "translation": ""
+  },
+  {
+    "id": 28,
+    "offset": 3944,
+    "max_length": 35,
+    "original": "Attack an enemy with a water spear.",
+    "translation": "Su mızrağıyla bir düşmana saldır."
+  },
+  {
+    "id": 29,
+    "offset": 4200,
+    "max_length": 9,
+    "original": "Navilzard",
+    "translation": ""
+  },
+  {
+    "id": 30,
+    "offset": 4244,
+    "max_length": 33,
+    "original": "Attack an area with water spears.",
+    "translation": "Su mızrağıyla bir bölgeye saldır."
+  },
+  {
+    "id": 31,
+    "offset": 4500,
+    "max_length": 7,
+    "original": "Navilis",
+    "translation": ""
+  },
+  {
+    "id": 32,
+    "offset": 4544,
+    "max_length": 42,
+    "original": "Attack at maximum range with water spears.",
+    "translation": "Su mızraklarıyla maksimum alana doğru saldır."
+  },
+  {
+    "id": 33,
+    "offset": 4800,
+    "max_length": 6,
+    "original": "Belzam",
+    "translation": ""
+  },
+  {
+    "id": 34,
+    "offset": 4844,
+    "max_length": 31,
+    "original": "Decrease the speed of an enemy.",
+    "translation": "Bir düşmanın hızını düşür."
+  },
+  {
+    "id": 35,
+    "offset": 5100,
+    "max_length": 11,
+    "original": "Abolished 1",
+    "translation": ""
+  },
+  {
+    "id": 36,
+    "offset": 5400,
+    "max_length": 11,
+    "original": "Abolished 2",
+    "translation": ""
+  },
+  {
+    "id": 37,
+    "offset": 5700,
+    "max_length": 6,
+    "original": "Navius",
+    "translation": ""
+  },
+  {
+    "id": 38,
+    "offset": 5744,
+    "max_length": 16,
+    "original": "Poison an enemy.",
+    "translation": "Bir düşmanı zehirle."
+  },
+  {
+    "id": 39,
+    "offset": 6000,
+    "max_length": 7,
+    "original": "Naviasm",
+    "translation": ""
+  },
+  {
+    "id": 40,
+    "offset": 6044,
+    "max_length": 26,
+    "original": "Poison enemies in an area.",
+    "translation": "Bir bölgedeki düşmanları zehirle."
+  },
+  {
+    "id": 41,
+    "offset": 6300,
+    "max_length": 5,
+    "original": "Nuvis",
+    "translation": ""
+  },
+  {
+    "id": 42,
+    "offset": 6344,
+    "max_length": 13,
+    "original": "Heal an ally.",
+    "translation": "Yoldaşının mevcut canını yükselt."
+  },
+  {
+    "id": 43,
+    "offset": 6600,
+    "max_length": 6,
+    "original": "Nuviad",
+    "translation": ""
+  },
+  {
+    "id": 44,
+    "offset": 6644,
+    "max_length": 23,
+    "original": "Heal allies in an area.",
+    "translation": "Bir bölgedeki yoldaşların mevcut canını yükselt."
+  },
+  {
+    "id": 45,
+    "offset": 6900,
+    "max_length": 4,
+    "original": "Wilm",
+    "translation": ""
+  },
+  {
+    "id": 46,
+    "offset": 6944,
+    "max_length": 33,
+    "original": "Attack an enemy with a whirlwind.",
+    "translation": "Bir düşmana hortumla saldır."
+  },
+  {
+    "id": 47,
+    "offset": 7200,
+    "max_length": 6,
+    "original": "Wilard",
+    "translation": ""
+  },
+  {
+    "id": 48,
+    "offset": 7244,
+    "max_length": 31,
+    "original": "Attack an area with whirlwinds.",
+    "translation": "Bir bölgeye hortumla saldır."
+  },
+  {
+    "id": 49,
+    "offset": 7500,
+    "max_length": 8,
+    "original": "Wildaris",
+    "translation": ""
+  },
+  {
+    "id": 50,
+    "offset": 7544,
+    "max_length": 40,
+    "original": "Attack the whole screen with whirlwinds.",
+    "translation": "Tüm ekrana hortumla saldır."
+  },
+  {
+    "id": 51,
+    "offset": 7800,
+    "max_length": 5,
+    "original": "Balum",
+    "translation": ""
+  },
+  {
+    "id": 52,
+    "offset": 7844,
+    "max_length": 36,
+    "original": "Attack an enemy with a stone pillar.",
+    "translation": "Bir düşmana taş sütunuyla saldır."
+  },
+  {
+    "id": 53,
+    "offset": 8100,
+    "max_length": 6,
+    "original": "Balerd",
+    "translation": ""
+  },
+  {
+    "id": 54,
+    "offset": 8144,
+    "max_length": 32,
+    "original": "Attack an area with stone fangs.",
+    "translation": "Bir bölgeye taş dişleriyle saldır."
+  },
+  {
+    "id": 55,
+    "offset": 8400,
+    "max_length": 8,
+    "original": "Baldaris",
+    "translation": ""
+  },
+  {
+    "id": 56,
+    "offset": 8444,
+    "max_length": 42,
+    "original": "Attack the whole screen with land spirits.",
+    "translation": "Tüm ekrana yer ruhlarıyla saldır."
+  },
+  {
+    "id": 57,
+    "offset": 8700,
+    "max_length": 5,
+    "original": "Wilos",
+    "translation": ""
+  },
+  {
+    "id": 58,
+    "offset": 8744,
+    "max_length": 30,
+    "original": "Increase the speed of an ally.",
+    "translation": "Bir yoldaşın hızını yükselt."
+  },
+  {
+    "id": 59,
+    "offset": 9000,
+    "max_length": 6,
+    "original": "Barius",
+    "translation": ""
+  },
+  {
+    "id": 60,
+    "offset": 9044,
+    "max_length": 32,
+    "original": "Increase the defense of an ally.",
+    "translation": "Bir yoldaşın savunmasını yükselt."
+  },
+  {
+    "id": 61,
+    "offset": 9300,
+    "max_length": 11,
+    "original": "Abolished 3",
+    "translation": ""
+  },
+  {
+    "id": 62,
+    "offset": 9600,
+    "max_length": 11,
+    "original": "Abolished 4",
+    "translation": ""
+  },
+  {
+    "id": 63,
+    "offset": 9900,
+    "max_length": 5,
+    "original": "Wilus",
+    "translation": ""
+  },
+  {
+    "id": 64,
+    "offset": 9944,
+    "max_length": 27,
+    "original": "Seal the magic of an enemy.",
+    "translation": "Düşmanın büyüsünü mühürle."
+  },
+  {
+    "id": 65,
+    "offset": 10200,
+    "max_length": 6,
+    "original": "Wilasm",
+    "translation": ""
+  },
+  {
+    "id": 66,
+    "offset": 10244,
+    "max_length": 37,
+    "original": "Seal the magic of enemies in an area.",
+    "translation": "Bir bölgedeki düşmanların büyüsünü mühürle."
+  },
+  {
+    "id": 67,
+    "offset": 10500,
+    "max_length": 3,
+    "original": "Ard",
+    "translation": ""
+  },
+  {
+    "id": 68,
+    "offset": 10544,
+    "max_length": 29,
+    "original": "Attack an enemy with thunder.",
+    "translation": "Bir düşmana yıldırım ile saldır."
+  },
+  {
+    "id": 69,
+    "offset": 10800,
+    "max_length": 6,
+    "original": "Ardard",
+    "translation": ""
+  },
+  {
+    "id": 70,
+    "offset": 10844,
+    "max_length": 28,
+    "original": "Attack an area with thunder.",
+    "translation": "Bir bölgeye yıldırım ile saldır."
+  },
+  {
+    "id": 71,
+    "offset": 11100,
+    "max_length": 7,
+    "original": "Ardalis",
+    "translation": ""
+  },
+  {
+    "id": 72,
+    "offset": 11144,
+    "max_length": 37,
+    "original": "Attack the whole screen with thunder.",
+    "translation": "Tüm ekrana yıldırım ile saldır."
+  },
+  {
+    "id": 73,
+    "offset": 11400,
+    "max_length": 5,
+    "original": "Silis",
+    "translation": ""
+  },
+  {
+    "id": 74,
+    "offset": 11444,
+    "max_length": 13,
+    "original": "Heal an ally.",
+    "translation": "Bir yoldaşın mevcut canını yükselt."
+  },
+  {
+    "id": 75,
+    "offset": 11700,
+    "max_length": 7,
+    "original": "Silvard",
+    "translation": ""
+  },
+  {
+    "id": 76,
+    "offset": 11744,
+    "max_length": 23,
+    "original": "Heal allies in an area.",
+    "translation": "Bir bölgedeki yoldaşların mevcut canını yükselt."
+  },
+  {
+    "id": 77,
+    "offset": 12000,
+    "max_length": 8,
+    "original": "Silvaris",
+    "translation": ""
+  },
+  {
+    "id": 78,
+    "offset": 12044,
+    "max_length": 23,
+    "original": "Heal allies in an area.",
+    "translation": "Bir bölgedeki yoldaşların mevcut canını yükselt."
+  },
+  {
+    "id": 79,
+    "offset": 12300,
+    "max_length": 8,
+    "original": "Silvious",
+    "translation": ""
+  },
+  {
+    "id": 80,
+    "offset": 12344,
+    "max_length": 38,
+    "original": "Increase the magic defense of an ally.",
+    "translation": "Bir yoldaşın büyü savunmasını yükselt."
+  },
+  {
+    "id": 81,
+    "offset": 12600,
+    "max_length": 8,
+    "original": "Silvirus",
+    "translation": ""
+  },
+  {
+    "id": 82,
+    "offset": 12644,
+    "max_length": 47,
+    "original": "Increase the magic defense of allies in anarea.",
+    "translation": "Bir bölgedeki yoldaşların büyü savunmasını yükselt."
+  },
+  {
+    "id": 83,
+    "offset": 12900,
+    "max_length": 6,
+    "original": "Silvis",
+    "translation": ""
+  },
+  {
+    "id": 84,
+    "offset": 12944,
+    "max_length": 39,
+    "original": "Cure the statuses of allies in an area.",
+    "translation": "Bir bölgedeki yoldaşların negatif durumlarını iyileştir."
+  },
+  {
+    "id": 85,
+    "offset": 13200,
+    "max_length": 6,
+    "original": "Silvas",
+    "translation": ""
+  },
+  {
+    "id": 86,
+    "offset": 13244,
+    "max_length": 25,
+    "original": "Cure an unconscious ally.",
+    "translation": "Bayılmış bir yoldaşı iyileştir."
+  },
+  {
+    "id": 87,
+    "offset": 13500,
+    "max_length": 9,
+    "original": "Silvarion",
+    "translation": ""
+  },
+  {
+    "id": 88,
+    "offset": 13544,
+    "max_length": 50,
+    "original": "Cure an unconscious ally and restore to   full HP.",
+    "translation": "Bayılmış bir yoldaşı iyileştir ve canını maks. seviyeye yükselt."
+  },
+  {
+    "id": 89,
+    "offset": 13800,
+    "max_length": 5,
+    "original": "Ardas",
+    "translation": ""
+  },
+  {
+    "id": 90,
+    "offset": 13844,
+    "max_length": 17,
+    "original": "Confuse an enemy.",
+    "translation": "Bir düşmanın kafasını karıştır."
+  },
+  {
+    "id": 91,
+    "offset": 14100,
+    "max_length": 6,
+    "original": "Ardasm",
+    "translation": ""
+  },
+  {
+    "id": 92,
+    "offset": 14144,
+    "max_length": 27,
+    "original": "Confuse enemies in an area.",
+    "translation": "Bir bölgedeki düşmanların kafasını karıştır."
+  },
+  {
+    "id": 93,
+    "offset": 14400,
+    "max_length": 5,
+    "original": "Ardos",
+    "translation": ""
+  },
+  {
+    "id": 94,
+    "offset": 14444,
+    "max_length": 32,
+    "original": "Decrease the attack of an enemy.",
+    "translation": "Bir düşmanın saldırısını düşür."
+  },
+  {
+    "id": 95,
+    "offset": 14700,
+    "max_length": 6,
+    "original": "Ardzum",
+    "translation": ""
+  },
+  {
+    "id": 96,
+    "offset": 14744,
+    "max_length": 42,
+    "original": "Decrease the attack of enemies in an area.",
+    "translation": "Bir bölgedeki düşmanların saldırısını düşür."
+  },
+  {
+    "id": 97,
+    "offset": 15000,
+    "max_length": 5,
+    "original": "Darca",
+    "translation": ""
+  },
+  {
+    "id": 98,
+    "offset": 15044,
+    "max_length": 31,
+    "original": "Attack an enemy with a monster.",
+    "translation": "Bir düşmana bir canavarla saldır."
+  },
+  {
+    "id": 99,
+    "offset": 15300,
+    "max_length": 7,
+    "original": "Darcard",
+    "translation": ""
+  },
+  {
+    "id": 100,
+    "offset": 15344,
+    "max_length": 54,
+    "original": "Attack enemies in an area with            guillotines.",
+    "translation": "Bir bölgedeki düşmanlara guyotinlerle saldır."
+  },
+  {
+    "id": 101,
+    "offset": 15600,
+    "max_length": 8,
+    "original": "Darcaris",
+    "translation": ""
+  },
+  {
+    "id": 102,
+    "offset": 15644,
+    "max_length": 37,
+    "original": "Attack the whole screen with meteors.",
+    "translation": "Tüm ekrana meteorlarla saldır."
+  },
+  {
+    "id": 103,
+    "offset": 15900,
+    "max_length": 6,
+    "original": "Darcus",
+    "translation": ""
+  },
+  {
+    "id": 104,
+    "offset": 15944,
+    "max_length": 50,
+    "original": "Decrease the magic defense of enemies in  an area.",
+    "translation": "Bir bölgedeki düşmanların büyü savunmasını azalt."
+  },
+  {
+    "id": 105,
+    "offset": 16200,
+    "max_length": 11,
+    "original": "Abolished 5",
+    "translation": ""
+  },
+  {
+    "id": 106,
+    "offset": 16500,
+    "max_length": 9,
+    "original": "Darcarius",
+    "translation": ""
+  },
+  {
+    "id": 107,
+    "offset": 16544,
+    "max_length": 23,
+    "original": "Drain EP from an enemy.",
+    "translation": "Bir düşmanın EP seviyesini azalt."
+  },
+  {
+    "id": 108,
+    "offset": 16800,
+    "max_length": 9,
+    "original": "Dargurius",
+    "translation": ""
+  },
+  {
+    "id": 109,
+    "offset": 16844,
+    "max_length": 47,
+    "original": "Give status disorders to enemies in an    area.",
+    "translation": "Bir bölgedeki düşmanlara negatif durumlar uygula."
+  },
+  {
+    "id": 110,
+    "offset": 17100,
+    "max_length": 4,
+    "original": "Hait",
+    "translation": ""
+  },
+  {
+    "id": 111,
+    "offset": 17144,
+    "max_length": 24,
+    "original": "Nullify magic. Adi only.",
+    "translation": "Büyüyü etkisiz hale getir. Sadece Adi yapabilir."
+  },
+  {
+    "id": 112,
+    "offset": 17400,
+    "max_length": 5,
+    "original": "Haius",
+    "translation": ""
+  },
+  {
+    "id": 113,
+    "offset": 17444,
+    "max_length": 29,
+    "original": "Give EP to allies in an area.",
+    "translation": "Bir bölgedeki yoldaşların EP seviyesini yükselt."
+  },
+  {
+    "id": 114,
+    "offset": 17700,
+    "max_length": 6,
+    "original": "Hairus",
+    "translation": ""
+  },
+  {
+    "id": 115,
+    "offset": 17744,
+    "max_length": 39,
+    "original": "Cure the statuses of allies in an area.",
+    "translation": "Bir bölgedeki yoldaşların negatif durumlarını iyileştir."
+  },
+  {
+    "id": 116,
+    "offset": 18000,
+    "max_length": 9,
+    "original": "En Terius",
+    "translation": ""
+  },
+  {
+    "id": 117,
+    "offset": 18044,
+    "max_length": 37,
+    "original": "Cure unconsciousness and heal all HP.",
+    "translation": "Tüm bayılanları iyileştir ve canlarını maks. seviyeye getir."
+  },
+  {
+    "id": 118,
+    "offset": 18300,
+    "max_length": 12,
+    "original": "Mogpon March",
+    "translation": "Mogpon Marşı"
+  },
+  {
+    "id": 119,
+    "offset": 18344,
+    "max_length": 37,
+    "original": "Round up the enemy with Mogpon March!",
+    "translation": "Mogpon Marşı ile düşmanı çevrele!"
+  }
+]

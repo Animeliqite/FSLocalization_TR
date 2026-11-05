@@ -382,47 +382,47 @@
  {
   "offset": 588412,
   "maxBytes": 7,
-  "text": "Error"
+  "text": "Hata"
  },
  {
   "offset": 588420,
   "maxBytes": 47,
-  "text": "LoadBmp: File (%s) cannot be found.\n"
+  "text": "LoadBmp: (%s) dosyasi bulunamiyor.\n"
  },
  {
   "offset": 588468,
   "maxBytes": 35,
-  "text": "Failed to allot DIB."
+  "text": "DIB tahsis edilemedi."
  },
  {
   "offset": 588504,
   "maxBytes": 9,
-  "text": "Warning"
+  "text": "Uyarı"
  },
  {
   "offset": 589168,
   "maxBytes": 43,
-  "text": "File (%s:%s) cannot be found.\n"
+  "text": "(%s:%s) dosyasi bulunamiyor.\n"
  },
  {
   "offset": 589268,
   "maxBytes": 35,
-  "text": "DDWL_Create: Create Complete!!\n\n"
+  "text": "DDWL_Create: Olusturma Tamamlandi!!\n\n"
  },
  {
   "offset": 589304,
   "maxBytes": 39,
-  "text": "DDWL_Create: Error InitPixelFormat.\n"
+  "text": "DDWL_Create: InitPixelFormat Hatasi.\n"
  },
  {
   "offset": 589344,
   "maxBytes": 43,
-  "text": "DDWL_Create: DirectDrawObejct Create %x\n"
+  "text": "DDWL_Create: DirectDrawObejct Olusturuldu %x\n"
  },
  {
   "offset": 589388,
   "maxBytes": 51,
-  "text": "DDWL_Create: DirectDrawObejct Create Error.\n"
+  "text": "DDWL_Create: DirectDrawObejct Olusturma Hatasi.\n"
  },
  {
   "offset": 589440,
@@ -432,102 +432,102 @@
  {
   "offset": 589520,
   "maxBytes": 31,
-  "text": "DDWL_Create: No Init Error.\n"
+  "text": "DDWL_Create: No Init Hatasi.\n"
  },
  {
   "offset": 589552,
   "maxBytes": 39,
-  "text": "DDWL_Create: Back Surface Created %x\n"
+  "text": "DDWL_Create: Arka Yuzey Olusturuldu %x\n"
  },
  {
   "offset": 589592,
   "maxBytes": 35,
-  "text": "DDWL_Create: Clipper Created %x\n"
+  "text": "DDWL_Create: Clipper Olusturuldu %x\n"
  },
  {
   "offset": 589628,
   "maxBytes": 47,
-  "text": "DDWL_Create: Primary Surface Created %x(%d:%x)\n"
+  "text": "DDWL_Create: Ana Yuzey Olusturuldu %x(%d:%x)\n"
  },
  {
   "offset": 589676,
   "maxBytes": 39,
-  "text": "DDWL_Create: SetCooperativeLevel OK\n"
+  "text": "DDWL_Create: SetCooperativeLevel TAMAM\n"
  },
  {
   "offset": 589716,
   "maxBytes": 31,
-  "text": "Create BackSurf( %d, %d) %x\n"
+  "text": "Arka Yuzey Olustur( %d, %d) %x\n"
  },
  {
   "offset": 589748,
   "maxBytes": 35,
-  "text": "Error IDirectDraw7_SetDisplayMode\n"
+  "text": "IDirectDraw7_SetDisplayMode Hatasi\n"
  },
  {
   "offset": 589784,
   "maxBytes": 287,
-  "text": "Error IDirectDraw7_SetCooperativeLevel\n"
+  "text": "IDirectDraw7_SetCooperativeLevel Hatasi\n"
  },
  {
   "offset": 593920,
   "maxBytes": 23,
-  "text": "No drawable area\n"
+  "text": "Cizilecek yer yok\n"
  },
  {
   "offset": 593944,
   "maxBytes": 271,
-  "text": "No image area\n"
+  "text": "Gorsel alan yok\n"
  },
  {
   "offset": 598064,
   "maxBytes": 23,
-  "text": "movie playing....(%s)\n"
+  "text": "film basliyor....(%s)\n"
  },
  {
   "offset": 598088,
   "maxBytes": 19,
-  "text": "movie stop....(%s)\n"
+  "text": "film durdu....(%s)\n"
  },
  {
   "offset": 598108,
   "maxBytes": 23,
-  "text": "movie close ..... (%s)\n"
+  "text": "film kapandi ..... (%s)\n"
  },
  {
   "offset": 598132,
   "maxBytes": 19,
-  "text": "movie open....(%s)\n"
+  "text": "film acildi....(%s)\n"
  },
  {
   "offset": 598480,
   "maxBytes": 19,
-  "text": "Layer failed.\n"
+  "text": "Katman basarisiz oldu.\n"
  },
  {
   "offset": 598508,
   "maxBytes": 19,
-  "text": "No way!!\n"
+  "text": "Olmaz!!\n"
  },
  {
   "offset": 598528,
   "maxBytes": 27,
-  "text": "Cannot find CMD_REPEAT.\n"
+  "text": "CMD_REPEAT bulunamadi.\n"
  },
  {
   "offset": 598556,
   "maxBytes": 19,
-  "text": "CMD_REPEAT:error!!\n"
+  "text": "CMD_REPEAT: hata!!\n"
  },
  {
   "offset": 598576,
   "maxBytes": 31,
-  "text": "Cannot find SPR_CMD_REGIST.\n"
+  "text": "SPR_CMD_REGIST bulunamadi.\n"
  },
  {
   "offset": 598608,
   "maxBytes": 19,
-  "text": "Abnormal aniEnd\n"
+  "text": "Anormal aniEnd\n"
  },
  {
   "offset": 598656,
@@ -537,12 +537,12 @@
  {
   "offset": 598680,
   "maxBytes": 43,
-  "text": "SND_Play: Sound not loaded."
+  "text": "SND_Play: Ses yuklenmedi."
  },
  {
   "offset": 598724,
   "maxBytes": 43,
-  "text": "SND_Stop: Sound not loaded."
+  "text": "SND_Stop: Ses yuklenmedi."
  },
  {
   "offset": 598768,
@@ -552,47 +552,47 @@
  {
   "offset": 598776,
   "maxBytes": 19,
-  "text": "play bgm.....%s\n"
+  "text": "bgm oynatiliyor.....%s\n"
  },
  {
   "offset": 618496,
   "maxBytes": 48,
-  "text": "Specification entry_no and obj_no do not match.\n"
+  "text": "Spesifikasyon entry_no ve obj_no uyusmuyor.\n"
  },
  {
   "offset": 618545,
   "maxBytes": 27,
-  "text": "Failed to initialize flag.\n"
+  "text": "Flag baslatilamadi.\n"
  },
  {
   "offset": 618573,
   "maxBytes": 33,
-  "text": "Wrong argument (GAME_ChangeSeq).\n"
+  "text": "Yanlis arguman (GAME_ChangeSeq).\n"
  },
  {
   "offset": 618607,
   "maxBytes": 33,
-  "text": "Abnormal argument (MSG_SetText).\n"
+  "text": "Anormal arguman (MSG_SetText).\n"
  },
  {
   "offset": 618641,
   "maxBytes": 20,
-  "text": "New registration OK."
+  "text": "Yeni kayit TAMAM."
  },
  {
   "offset": 618662,
   "maxBytes": 19,
-  "text": "Re-registration OK."
+  "text": "Tekrar kayit TAMAM."
  },
  {
   "offset": 618682,
   "maxBytes": 32,
-  "text": "Failed to create movement course"
+  "text": "Hareket rotasi olusturulamadi"
  },
  {
   "offset": 618715,
   "maxBytes": 21,
-  "text": "Action command error\n"
+  "text": "Eylem komutu hatasi\n"
  },
  {
   "offset": 618737,
@@ -1002,7 +1002,7 @@
  {
   "offset": 620933,
   "maxBytes": 29,
-  "text": "Abnormal argument (TECH_Use)\n"
+  "text": "Anormal arguman (TECH_Use)\n"
  },
  {
   "offset": 620963,
@@ -1012,31 +1012,31 @@
  {
   "offset": 621008,
   "maxBytes": 30,
-  "text": "Failed to create surface (%x)\n"
+  "text": "Yuzey olusturulamadi(%x)\n"
  },
  {
   "offset": 621039,
   "maxBytes": 11,
-  "text": "Information"
+  "text": "Bilgi"
  },
  {
   "offset": 621051,
   "maxBytes": 23,
-  "text": "Failed to create render"
+  "text": "Render olusturulamadi"
  },
  {
   "offset": 621075,
   "maxBytes": 24,
-  "text": "Failed to create surface"
+  "text": "Yuzey olusturulamadi"
  },
  {
   "offset": 621100,
   "maxBytes": 29,
-  "text": "Unregistered font (%c%c:0x%x)"
+  "text": "Kaydedilmeyen yazi tipi (%c%c:0x%x)"
  },
  {
   "offset": 621130,
   "maxBytes": 1461,
-  "text": "Unregistered font (0x%x)"
+  "text": "Kaydedilmeyen yazi tipi (0x%x)"
  }
 ]

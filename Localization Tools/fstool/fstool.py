@@ -169,7 +169,8 @@ def rebuild_scr(original_scr_path, json_path, output_scr_path, encoding="cp932")
 
             target_text = entry.get("translation", "")
             if target_text.strip():
-                target_text = target_text.replace("\\n", "\n")
+                target_text = target_text.replace("\r\n", "\\n").replace("\n", "\\n")
+                # The engine's newline is the literal two-byte sequence "\n"; a real LF renders as "*".
                 new_payload = (header_part + b"\x81\x67"
                                + encode_game_text(target_text, encoding) + payload[end_quote:])
             else:

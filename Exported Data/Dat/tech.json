@@ -1,0 +1,506 @@
+[
+  {
+    "id": 1,
+    "offset": 0,
+    "max_length": 31,
+    "original": "A magic sword with red essence.",
+    "translation": "Kırmızı özlü sihirli bir kılıç."
+  },
+  {
+    "id": 2,
+    "offset": 260,
+    "max_length": 32,
+    "original": "A magic sword with blue essence.",
+    "translation": "Mavi özlü sihirli bir kılıç."
+  },
+  {
+    "id": 3,
+    "offset": 520,
+    "max_length": 34,
+    "original": "A magic sword with yellow essence.",
+    "translation": "Sarı özlü sihirli bir kılıç."
+  },
+  {
+    "id": 4,
+    "offset": 780,
+    "max_length": 33,
+    "original": "A magic sword with green essence.",
+    "translation": "Yeşil özlü sihirli bir kılıç."
+  },
+  {
+    "id": 5,
+    "offset": 1040,
+    "max_length": 32,
+    "original": "A magic sword with all essences.",
+    "translation": "Tüm özlere sahip sihirli bir kılıç."
+  },
+  {
+    "id": 6,
+    "offset": 1300,
+    "max_length": 38,
+    "original": "Attack three times to cause 2x damage.",
+    "translation": "2x saldırı için üç kez saldır."
+  },
+  {
+    "id": 7,
+    "offset": 1560,
+    "max_length": 50,
+    "original": "Guard and counterattack from enemy        attacks.",
+    "translation": "Düşman saldırılarına karşı korun ve karşı saldırı yap."
+  },
+  {
+    "id": 8,
+    "offset": 1820,
+    "max_length": 37,
+    "original": "Increase defense until the next turn.",
+    "translation": "Sonraki sıraya kadar savunmayı yükselt."
+  },
+  {
+    "id": 9,
+    "offset": 2080,
+    "max_length": 37,
+    "original": "Move again in exchange for some life.",
+    "translation": "Biraz can karşılığında tekrardan hareket et."
+  },
+  {
+    "id": 10,
+    "offset": 2340,
+    "max_length": 27,
+    "original": "Attack surrounding enemies.",
+    "translation": "Yakınındaki düşmanlara saldır."
+  },
+  {
+    "id": 11,
+    "offset": 2600,
+    "max_length": 34,
+    "original": "Increase attack for the next turn.",
+    "translation": "Sonraki sıra için saldırıyı yükselt."
+  },
+  {
+    "id": 12,
+    "offset": 2860,
+    "max_length": 38,
+    "original": "Attack three times to cause 2x damage.",
+    "translation": "2x saldırı için üç kez saldır."
+  },
+  {
+    "id": 13,
+    "offset": 3120,
+    "max_length": 36,
+    "original": "Decrease defense to increase attack.",
+    "translation": "Saldırıyı yükseltmek için savunmayı düşür."
+  },
+  {
+    "id": 14,
+    "offset": 3380,
+    "max_length": 52,
+    "original": "Decrease the defense of an enemy while    attacking.",
+    "translation": "Saldırı yaparken düşmanın savunmasını azalt."
+  },
+  {
+    "id": 15,
+    "offset": 3900,
+    "max_length": 38,
+    "original": "Attack three times to cause 2x damage.",
+    "translation": "2x saldırı için üç kez saldır."
+  },
+  {
+    "id": 16,
+    "offset": 4160,
+    "max_length": 40,
+    "original": "Pierce through all enemies within range.",
+    "translation": "Çevrendeki tüm düşmanlara deşme saldırısı yap."
+  },
+  {
+    "id": 17,
+    "offset": 4420,
+    "max_length": 38,
+    "original": "Attack three times to cause 2x damage.",
+    "translation": "2x saldırı için üç kez saldır."
+  },
+  {
+    "id": 18,
+    "offset": 4680,
+    "max_length": 37,
+    "original": "Pierce an enemy with numerous arrows.",
+    "translation": "Çok sayıda oklarla bir düşmana deşme saldırısı yap."
+  },
+  {
+    "id": 19,
+    "offset": 4940,
+    "max_length": 55,
+    "original": "Pierce all enemies in a straight line     within range.",
+    "translation": "Çevrendeki tüm düşmanlara düz bir çizgide deşme saldırısı yap."
+  },
+  {
+    "id": 20,
+    "offset": 5200,
+    "max_length": 49,
+    "original": "Immobilize an enemy by shooting its       shadow.",
+    "translation": "Düşmanın gölgesine atış yaparak düşmanı felç et."
+  },
+  {
+    "id": 21,
+    "offset": 5460,
+    "max_length": 29,
+    "original": "Summon Gantz the stone golem.",
+    "translation": "Taş golemi Gantz'ı çağır."
+  },
+  {
+    "id": 22,
+    "offset": 5720,
+    "max_length": 28,
+    "original": "Summon Victor the mud golem.",
+    "translation": "Çamur golemi Victor'u çağır."
+  },
+  {
+    "id": 23,
+    "offset": 5980,
+    "max_length": 30,
+    "original": "Summon Clemens the wood golem.",
+    "translation": "Odun golemi Clemens'ı çağır."
+  },
+  {
+    "id": 24,
+    "offset": 6240,
+    "max_length": 29,
+    "original": "Summon Alfred the lava golem.",
+    "translation": "Lav golemi Alfred'i çağır."
+  },
+  {
+    "id": 25,
+    "offset": 6500,
+    "max_length": 42,
+    "original": "Attack by scratching the face of an enemy.",
+    "translation": "Düşmanın yüzünü çizerek saldır."
+  },
+  {
+    "id": 26,
+    "offset": 6760,
+    "max_length": 42,
+    "original": "Surprise and immobilize an adjacent enemy.",
+    "translation": "Bitişikteki düşmana bir sürpriz yap ve felç et."
+  },
+  {
+    "id": 27,
+    "offset": 7020,
+    "max_length": 28,
+    "original": "Steal an item from an enemy.",
+    "translation": "Düşmandan bir eşya çal."
+  },
+  {
+    "id": 28,
+    "offset": 7280,
+    "max_length": 10,
+    "original": "Abolished.",
+    "translation": "Yok edildi."
+  },
+  {
+    "id": 29,
+    "offset": 7540,
+    "max_length": 10,
+    "original": "Abolished.",
+    "translation": "Yok edildi."
+  },
+  {
+    "id": 30,
+    "offset": 7800,
+    "max_length": 32,
+    "original": "Make a clone to cause 2x damage.",
+    "translation": "2x saldırı için bir klon oluştur."
+  },
+  {
+    "id": 31,
+    "offset": 8060,
+    "max_length": 38,
+    "original": "Attack three times to cause 2x damage.",
+    "translation": "2x saldırı için üç kez saldır."
+  },
+  {
+    "id": 32,
+    "offset": 8580,
+    "max_length": 32,
+    "original": "Create waves of fire around you.",
+    "translation": "Etrafına bir ateş dalgası oluştur."
+  },
+  {
+    "id": 33,
+    "offset": 8840,
+    "max_length": 50,
+    "original": "Clad yourself in fire and burn attacking  enemies.",
+    "translation": "Kendini ateşe ver ve düşmanlara saldırırken yan."
+  },
+  {
+    "id": 34,
+    "offset": 9100,
+    "max_length": 25,
+    "original": "Cause 2x damage with iai.",
+    "translation": "iai ile 2x hasar sağla."
+  },
+  {
+    "id": 35,
+    "offset": 9360,
+    "max_length": 26,
+    "original": "Attack in a straight line.",
+    "translation": "Düz bir çizgide saldır."
+  },
+  {
+    "id": 36,
+    "offset": 9620,
+    "max_length": 54,
+    "original": "Cause 2x damage with an attack filled withblack power.",
+    "translation": "Karanlık güçle dolu bir saldırıyla 2x hasar sağla."
+  },
+  {
+    "id": 37,
+    "offset": 9880,
+    "max_length": 40,
+    "original": "A sickle attack. Unconsciousness effect.",
+    "translation": "Orak saldırısı. Bayıltma etkisine sahip."
+  },
+  {
+    "id": 38,
+    "offset": 10400,
+    "max_length": 34,
+    "original": "Turn an adjacent enemy into stone.",
+    "translation": "Bitişikteki bir düşmanı taşa çevir."
+  },
+  {
+    "id": 39,
+    "offset": 10660,
+    "max_length": 34,
+    "original": "Harden an adjacent enemy with mud.",
+    "translation": "Bitişikteki bir düşmanı çamur ile sertleştir."
+  },
+  {
+    "id": 40,
+    "offset": 10920,
+    "max_length": 23,
+    "original": "Heal allies around you.",
+    "translation": "Etrafındaki yoldaşların mevcut canını yükselt."
+  },
+  {
+    "id": 41,
+    "offset": 11180,
+    "max_length": 29,
+    "original": "Aim at an enemy within range.",
+    "translation": "Bir menzil içindeki bir düşmanı hedef al."
+  },
+  {
+    "id": 42,
+    "offset": 11440,
+    "max_length": 34,
+    "original": "Turn an adjacent enemy into stone.",
+    "translation": "Bitişikteki bir düşmanı taşa çevir."
+  },
+  {
+    "id": 43,
+    "offset": 11700,
+    "max_length": 34,
+    "original": "Harden an adjacent enemy with mud.",
+    "translation": "Bitişikteki bir düşmanı çamur ile sertleştir."
+  },
+  {
+    "id": 44,
+    "offset": 11960,
+    "max_length": 23,
+    "original": "Heal allies around you.",
+    "translation": "Etrafındaki yoldaşların mevcut canını yükselt."
+  },
+  {
+    "id": 45,
+    "offset": 12220,
+    "max_length": 29,
+    "original": "Aim at an enemy within range.",
+    "translation": "Bir menzil içindeki bir düşmanı hedef al."
+  },
+  {
+    "id": 46,
+    "offset": 12480,
+    "max_length": 41,
+    "original": "Ignore enemy ZOC and move 4 spaces ahead.",
+    "translation": "Düşman ZOC'unu yok say ve 4 kare ileriye adım at."
+  },
+  {
+    "id": 47,
+    "offset": 12740,
+    "max_length": 41,
+    "original": "Ignore enemy ZOC and move 4 spaces ahead.",
+    "translation": "Düşman ZOC'unu yok say ve 4 kare ileriye adım at."
+  },
+  {
+    "id": 48,
+    "offset": 13000,
+    "max_length": 37,
+    "original": "Increase defense until the next turn.",
+    "translation": "Sonraki sıraya kadar savunmayı yükselt."
+  },
+  {
+    "id": 49,
+    "offset": 13260,
+    "max_length": 26,
+    "original": "Attack twice. 1.5x damage.",
+    "translation": "İki kez saldır. 1.5x hasar."
+  },
+  {
+    "id": 50,
+    "offset": 13520,
+    "max_length": 26,
+    "original": "Attack twice. 1.5x damage.",
+    "translation": "İki kez saldır. 1.5x hasar."
+  },
+  {
+    "id": 51,
+    "offset": 13780,
+    "max_length": 26,
+    "original": "Attack twice. 1.5x damage.",
+    "translation": "İki kez saldır. 1.5x hasar."
+  },
+  {
+    "id": 52,
+    "offset": 14040,
+    "max_length": 26,
+    "original": "Attack twice. 1.5x damage.",
+    "translation": "İki kez saldır. 1.5x hasar."
+  },
+  {
+    "id": 53,
+    "offset": 14300,
+    "max_length": 30,
+    "original": "Attack three times. 2x damage.",
+    "translation": "İki kez saldır. 1.5x hasar."
+  },
+  {
+    "id": 54,
+    "offset": 14560,
+    "max_length": 31,
+    "original": "A breath attack (No attribute).",
+    "translation": "Nefes saldırısı (Öznitelik yok)."
+  },
+  {
+    "id": 55,
+    "offset": 14820,
+    "max_length": 34,
+    "original": "A breath attack (Green attribute).",
+    "translation": "Nefes saldırısı (Yeşil öznitelik)."
+  },
+  {
+    "id": 56,
+    "offset": 15080,
+    "max_length": 35,
+    "original": "A breath attack (Yellow attribute).",
+    "translation": "Nefes saldırısı (Sarı öznitelik)."
+  },
+  {
+    "id": 57,
+    "offset": 15340,
+    "max_length": 33,
+    "original": "A breath attack (Blue attribute).",
+    "translation": "Nefes saldırısı (Mavi öznitelik)."
+  },
+  {
+    "id": 58,
+    "offset": 15600,
+    "max_length": 32,
+    "original": "A breath attack (Red attribute).",
+    "translation": "Nefes saldırısı (Kırmızı öznitelik)."
+  },
+  {
+    "id": 59,
+    "offset": 15860,
+    "max_length": 29,
+    "original": "Summon Gantz the stone golem.",
+    "translation": "Taş golemi Gantz'ı çağır."
+  },
+  {
+    "id": 60,
+    "offset": 16120,
+    "max_length": 28,
+    "original": "Summon Victor the mud golem.",
+    "translation": "Çamur golemi Victor'u çağır."
+  },
+  {
+    "id": 61,
+    "offset": 16380,
+    "max_length": 30,
+    "original": "Summon Clemens the wood golem.",
+    "translation": "Odun golemi Clemens'ı çağır."
+  },
+  {
+    "id": 62,
+    "offset": 16640,
+    "max_length": 29,
+    "original": "Summon Alfred the lava golem.",
+    "translation": "Lav golemi Alfred'i çağır."
+  },
+  {
+    "id": 63,
+    "offset": 16900,
+    "max_length": 42,
+    "original": "Attack by scratching the face of an enemy.",
+    "translation": "Düşmanın yüzünü çizerek saldır."
+  },
+  {
+    "id": 64,
+    "offset": 17160,
+    "max_length": 42,
+    "original": "Surprise and immobilize an adjacent enemy.",
+    "translation": "Bitişikteki düşmana bir sürpriz yap ve felç et."
+  },
+  {
+    "id": 65,
+    "offset": 17420,
+    "max_length": 28,
+    "original": "Steal an item from an enemy.",
+    "translation": "Düşmandan bir eşya çal."
+  },
+  {
+    "id": 66,
+    "offset": 17680,
+    "max_length": 38,
+    "original": "Attack three times to cause 2x damage.",
+    "translation": "2x saldırı için üç kez saldır."
+  },
+  {
+    "id": 67,
+    "offset": 17940,
+    "max_length": 32,
+    "original": "Create waves of fire around you.",
+    "translation": "Etrafına bir ateş dalgası oluştur."
+  },
+  {
+    "id": 68,
+    "offset": 18200,
+    "max_length": 50,
+    "original": "Clad yourself in fire and burn attacking  enemies.",
+    "translation": "Kendini ateşe ver ve düşmanlara saldırırken yan."
+  },
+  {
+    "id": 69,
+    "offset": 18460,
+    "max_length": 40,
+    "original": "A sickle attack. Unconsciousness effect.",
+    "translation": "Orak saldırısı. Bayıltma etkisine sahip."
+  },
+  {
+    "id": 70,
+    "offset": 18720,
+    "max_length": 35,
+    "original": "A laser. Erase enemy support magic.",
+    "translation": "Bir lazer. Düşmanın yardımcı büyüsünü yok eder."
+  },
+  {
+    "id": 71,
+    "offset": 18980,
+    "max_length": 26,
+    "original": "Attack twice. 1.5x damage.",
+    "translation": "İki kez saldır. 1.5x hasar."
+  },
+  {
+    "id": 72,
+    "offset": 19240,
+    "max_length": 26,
+    "original": "Attack twice. 1.5x damage.",
+    "translation": "İki kez saldır. 1.5x hasar."
+  }
+]

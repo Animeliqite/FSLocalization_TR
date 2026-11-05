@@ -1,0 +1,4349 @@
+[
+  {
+    "id": 1,
+    "offset": 0,
+    "max_length": 4,
+    "original": "None",
+    "translation": "Hiçbiri"
+  },
+  {
+    "id": 2,
+    "offset": 416,
+    "max_length": 4,
+    "original": "Herb",
+    "translation": "Bitki"
+  },
+  {
+    "id": 3,
+    "offset": 576,
+    "max_length": 55,
+    "original": "An ordinary herb.                           Heals 20HP.",
+    "translation": "Sıradan bir bitki.                       20CN yeniler."
+  },
+  {
+    "id": 4,
+    "offset": 832,
+    "max_length": 12,
+    "original": "Pumpkin Seed",
+    "translation": "Balkabağı Tohumu"
+  },
+  {
+    "id": 5,
+    "offset": 992,
+    "max_length": 55,
+    "original": "Crunchy and nutritious.                     Heals 40HP.",
+    "translation": "Kıtır kıtır ve besleyici.                40CN yeniler."
+  },
+  {
+    "id": 6,
+    "offset": 1248,
+    "max_length": 14,
+    "original": "Healing Potion",
+    "translation": "İyileştirme İksiri"
+  },
+  {
+    "id": 7,
+    "offset": 1408,
+    "max_length": 56,
+    "original": "Condensed herb extract.                     Heals 100HP.",
+    "translation": "Yoğunlaştırılmış bitki özü.              100CN yeniler."
+  },
+  {
+    "id": 8,
+    "offset": 1664,
+    "max_length": 14,
+    "original": "Godly Medicine",
+    "translation": "Tanrısal İlaç"
+  },
+  {
+    "id": 9,
+    "offset": 1824,
+    "max_length": 57,
+    "original": "Condensed herb sprout extract.              Heals all HP.",
+    "translation": "Yoğunlaştırılmış bitki filizi özü.       Tüm CANı yeniler."
+  },
+  {
+    "id": 10,
+    "offset": 2080,
+    "max_length": 12,
+    "original": "Fairy Powder",
+    "translation": "Peri Tozu"
+  },
+  {
+    "id": 11,
+    "offset": 2240,
+    "max_length": 109,
+    "original": "Medicine made from dust on a fairy's      wings.                                      Heals 60HP to everyone.",
+    "translation": "Bir perinin kanatlarındaki tozdan yapılan bir ilaç."
+  },
+  {
+    "id": 12,
+    "offset": 2496,
+    "max_length": 11,
+    "original": "Fairy Tears",
+    "translation": "Peri Gözyaşı"
+  },
+  {
+    "id": 13,
+    "offset": 2656,
+    "max_length": 110,
+    "original": "Special medicine made from a fairy's      tears.                                      Heals 100HP to everyone.",
+    "translation": "Bir perinin gözyaşlarından yapılan bir ilaç."
+  },
+  {
+    "id": 14,
+    "offset": 2912,
+    "max_length": 13,
+    "original": "Forest Breath",
+    "translation": "Orman Nefesi"
+  },
+  {
+    "id": 15,
+    "offset": 3072,
+    "max_length": 112,
+    "original": "Medicine made from sacred tree that has   the divine protection of Silvaridae.        Heals all HP for everyone.",
+    "translation": "Silvaridae tarafından ilahi korumaya sahip kutsal ağaçtan yapılan bir ilaç."
+  },
+  {
+    "id": 16,
+    "offset": 3328,
+    "max_length": 8,
+    "original": "Antidote",
+    "translation": "Panzehir"
+  },
+  {
+    "id": 17,
+    "offset": 3488,
+    "max_length": 57,
+    "original": "Neutralizes poison, but very bitter...      Cures Poison.",
+    "translation": "Zehri yok eder, fakat çok acıdır...      Zehri yok eder."
+  },
+  {
+    "id": 18,
+    "offset": 3744,
+    "max_length": 19,
+    "original": "Chili Pepper Flakes",
+    "translation": "Pul Biber"
+  },
+  {
+    "id": 19,
+    "offset": 3904,
+    "max_length": 99,
+    "original": "Causes the body to become raging hot when eaten, thawing a frozen body instantly.     Cures Frozen.",
+    "translation": "Yenildiğinde bedeni aşırı sıcak yapar ve donmayı çözer.                            Donmayı yok eder."
+  },
+  {
+    "id": 20,
+    "offset": 4160,
+    "max_length": 4,
+    "original": "Aloe",
+    "translation": ""
+  },
+  {
+    "id": 21,
+    "offset": 4320,
+    "max_length": 97,
+    "original": "A great herb that can heal burns          instantly.                                  Cures Burn.",
+    "translation": "Yanmaları aniden iyileştirebilen mükemmel bir bitki.                               Yanmayı iyileştirir."
+  },
+  {
+    "id": 22,
+    "offset": 4576,
+    "max_length": 9,
+    "original": "Paper Fan",
+    "translation": "Kağıt Fan"
+  },
+  {
+    "id": 23,
+    "offset": 4736,
+    "max_length": 60,
+    "original": "Confusion goes away when hit by this.       Cures Confusion.",
+    "translation": "Kullanıldığında kafa karışıklığı gider.  Kafa Karışıklığını iyileştirir."
+  },
+  {
+    "id": 24,
+    "offset": 4992,
+    "max_length": 9,
+    "original": "Megaphone",
+    "translation": "Megafon"
+  },
+  {
+    "id": 25,
+    "offset": 5152,
+    "max_length": 100,
+    "original": "Shouting cannot be resisted while holding this.                                       Cures Silence.",
+    "translation": "Bunu tutarken bağırmamak imkansızdır.                                              Sessizliği iyileştirir."
+  },
+  {
+    "id": 26,
+    "offset": 5408,
+    "max_length": 14,
+    "original": "Wake Up Powder",
+    "translation": "Uyanma Tozu"
+  },
+  {
+    "id": 27,
+    "offset": 5568,
+    "max_length": 56,
+    "original": "Powder that wakes anybody up.               Cures Sleep.",
+    "translation": "Herkesi uyandıran bir toz.               Uykuyu iyileştirir."
+  },
+  {
+    "id": 28,
+    "offset": 5824,
+    "max_length": 16,
+    "original": "Anti-Curse Charm",
+    "translation": "Lanet Karşıtı Tılsım"
+  },
+  {
+    "id": 29,
+    "offset": 5984,
+    "max_length": 100,
+    "original": "A charm with a spell to cure petrificationwritten on it.                              Cures Petrify.",
+    "translation": "Üzerine taşlaşmayı yok eden bir büyü yazılmış tılsım."
+  },
+  {
+    "id": 30,
+    "offset": 6240,
+    "max_length": 7,
+    "original": "Reserve",
+    "translation": "Boşta"
+  },
+  {
+    "id": 31,
+    "offset": 6656,
+    "max_length": 12,
+    "original": "Saint Flower",
+    "translation": "Aziz Çiçeği"
+  },
+  {
+    "id": 32,
+    "offset": 6816,
+    "max_length": 126,
+    "original": "A flower that heals all HP and cures any  status ailments.                            Cures all status ailments: heals all HP.",
+    "translation": "Tüm CANı yenileyen ve durum rahatsızlıklarını iyileştiren bir çiçek."
+  },
+  {
+    "id": 33,
+    "offset": 7072,
+    "max_length": 14,
+    "original": "Healing Flower",
+    "translation": "İyileştiren Çiçek"
+  },
+  {
+    "id": 34,
+    "offset": 7232,
+    "max_length": 112,
+    "original": "Extracts all toxins when the petals are   boiled and drank.                           Cures all status ailments.",
+    "translation": "Taç yaprakları kaynatılıp içildiği zaman tüm toksinleri çıkarır."
+  },
+  {
+    "id": 35,
+    "offset": 7488,
+    "max_length": 11,
+    "original": "Restorative",
+    "translation": "Onarıcı"
+  },
+  {
+    "id": 36,
+    "offset": 7648,
+    "max_length": 118,
+    "original": "Medicine that mainly consists of purified ammonia.                                    Cures unconsciousness with 1 HP.",
+    "translation": "Çoğunlukla saflaştırılmış amonyaktan oluşan bir ilaç."
+  },
+  {
+    "id": 37,
+    "offset": 7904,
+    "max_length": 10,
+    "original": "Angel Wing",
+    "translation": "Melek Kanadı"
+  },
+  {
+    "id": 38,
+    "offset": 8064,
+    "max_length": 81,
+    "original": "Feathers that fell from an angel's wing.  Cures unconsciousness and heals all HP.",
+    "translation": "Bir meleğin kanadından düşen bir tüy.  Baygınlığı iyileştirir ve tüm CANları yükseltir."
+  },
+  {
+    "id": 39,
+    "offset": 8320,
+    "max_length": 7,
+    "original": "Reserve",
+    "translation": "Boşta"
+  },
+  {
+    "id": 40,
+    "offset": 8736,
+    "max_length": 7,
+    "original": "Reserve",
+    "translation": "Boşta"
+  },
+  {
+    "id": 41,
+    "offset": 9152,
+    "max_length": 7,
+    "original": "Reserve",
+    "translation": "Boşta"
+  },
+  {
+    "id": 42,
+    "offset": 9568,
+    "max_length": 7,
+    "original": "Reserve",
+    "translation": "Boşta"
+  },
+  {
+    "id": 43,
+    "offset": 9984,
+    "max_length": 7,
+    "original": "Reserve",
+    "translation": "Boşta"
+  },
+  {
+    "id": 44,
+    "offset": 10400,
+    "max_length": 7,
+    "original": "Reserve",
+    "translation": "Boşta"
+  },
+  {
+    "id": 45,
+    "offset": 10816,
+    "max_length": 7,
+    "original": "Reserve",
+    "translation": "Boşta"
+  },
+  {
+    "id": 46,
+    "offset": 11232,
+    "max_length": 7,
+    "original": "Reserve",
+    "translation": "Boşta"
+  },
+  {
+    "id": 47,
+    "offset": 11648,
+    "max_length": 7,
+    "original": "Reserve",
+    "translation": "Boşta"
+  },
+  {
+    "id": 48,
+    "offset": 12064,
+    "max_length": 7,
+    "original": "Reserve",
+    "translation": "Boşta"
+  },
+  {
+    "id": 49,
+    "offset": 12480,
+    "max_length": 7,
+    "original": "Reserve",
+    "translation": "Boşta"
+  },
+  {
+    "id": 50,
+    "offset": 12896,
+    "max_length": 5,
+    "original": "Flask",
+    "translation": ""
+  },
+  {
+    "id": 51,
+    "offset": 13056,
+    "max_length": 60,
+    "original": "A wooden flask to keep water in.            Gain 10 blue EP.",
+    "translation": ""
+  },
+  {
+    "id": 52,
+    "offset": 13312,
+    "max_length": 16,
+    "original": "Molotov Cocktail",
+    "translation": ""
+  },
+  {
+    "id": 53,
+    "offset": 13472,
+    "max_length": 59,
+    "original": "A wooden bottle with oil in it.             Gain 10 Red EP.",
+    "translation": ""
+  },
+  {
+    "id": 54,
+    "offset": 13728,
+    "max_length": 12,
+    "original": "Sand Whistle",
+    "translation": ""
+  },
+  {
+    "id": 55,
+    "offset": 13888,
+    "max_length": 104,
+    "original": "A whistle made of sand that breaks after  one blow.                                   Gain 10 Yellow EP.",
+    "translation": ""
+  },
+  {
+    "id": 56,
+    "offset": 14144,
+    "max_length": 8,
+    "original": "Parasite",
+    "translation": ""
+  },
+  {
+    "id": 57,
+    "offset": 14304,
+    "max_length": 61,
+    "original": "A parasite that dwells in a sacred tree.    Gain 10 Green EP.",
+    "translation": ""
+  },
+  {
+    "id": 58,
+    "offset": 14560,
+    "max_length": 19,
+    "original": "World Fragment (RE)",
+    "translation": ""
+  },
+  {
+    "id": 59,
+    "offset": 14720,
+    "max_length": 59,
+    "original": "A jewel with red essence.                   Gain 30 Red EP.",
+    "translation": ""
+  },
+  {
+    "id": 60,
+    "offset": 14976,
+    "max_length": 19,
+    "original": "World Fragment (BL)",
+    "translation": ""
+  },
+  {
+    "id": 61,
+    "offset": 15136,
+    "max_length": 60,
+    "original": "A jewel with blue essence.                  Gain 30 Blue EP.",
+    "translation": ""
+  },
+  {
+    "id": 62,
+    "offset": 15392,
+    "max_length": 19,
+    "original": "World Fragment (YE)",
+    "translation": ""
+  },
+  {
+    "id": 63,
+    "offset": 15552,
+    "max_length": 62,
+    "original": "A jewel with yellow essence.                Gain 30 Yellow EP.",
+    "translation": ""
+  },
+  {
+    "id": 64,
+    "offset": 15808,
+    "max_length": 19,
+    "original": "World Fragment (GR)",
+    "translation": ""
+  },
+  {
+    "id": 65,
+    "offset": 15968,
+    "max_length": 61,
+    "original": "A jewel with green essence.                 Gain 30 Green EP.",
+    "translation": ""
+  },
+  {
+    "id": 66,
+    "offset": 16224,
+    "max_length": 19,
+    "original": "World Fragment (WH)",
+    "translation": ""
+  },
+  {
+    "id": 67,
+    "offset": 16384,
+    "max_length": 72,
+    "original": "A jewel with all essences.                  Gain 30 EP for all essences.",
+    "translation": ""
+  },
+  {
+    "id": 68,
+    "offset": 16640,
+    "max_length": 7,
+    "original": "Reserve",
+    "translation": "Boşta"
+  },
+  {
+    "id": 69,
+    "offset": 17056,
+    "max_length": 7,
+    "original": "Reserve",
+    "translation": "Boşta"
+  },
+  {
+    "id": 70,
+    "offset": 17472,
+    "max_length": 7,
+    "original": "Reserve",
+    "translation": "Boşta"
+  },
+  {
+    "id": 71,
+    "offset": 17888,
+    "max_length": 7,
+    "original": "Reserve",
+    "translation": "Boşta"
+  },
+  {
+    "id": 72,
+    "offset": 18304,
+    "max_length": 7,
+    "original": "Reserve",
+    "translation": "Boşta"
+  },
+  {
+    "id": 73,
+    "offset": 18720,
+    "max_length": 7,
+    "original": "Reserve",
+    "translation": "Boşta"
+  },
+  {
+    "id": 74,
+    "offset": 19136,
+    "max_length": 7,
+    "original": "Reserve",
+    "translation": "Boşta"
+  },
+  {
+    "id": 75,
+    "offset": 19552,
+    "max_length": 7,
+    "original": "Reserve",
+    "translation": "Boşta"
+  },
+  {
+    "id": 76,
+    "offset": 19968,
+    "max_length": 7,
+    "original": "Reserve",
+    "translation": "Boşta"
+  },
+  {
+    "id": 77,
+    "offset": 20384,
+    "max_length": 7,
+    "original": "Reserve",
+    "translation": "Boşta"
+  },
+  {
+    "id": 78,
+    "offset": 20800,
+    "max_length": 7,
+    "original": "Reserve",
+    "translation": "Boşta"
+  },
+  {
+    "id": 79,
+    "offset": 21216,
+    "max_length": 13,
+    "original": "Strength Seed",
+    "translation": ""
+  },
+  {
+    "id": 80,
+    "offset": 21632,
+    "max_length": 17,
+    "original": "Constitution Seed",
+    "translation": ""
+  },
+  {
+    "id": 81,
+    "offset": 22048,
+    "max_length": 14,
+    "original": "Dexterity Seed",
+    "translation": ""
+  },
+  {
+    "id": 82,
+    "offset": 22464,
+    "max_length": 11,
+    "original": "Sage's Book",
+    "translation": ""
+  },
+  {
+    "id": 83,
+    "offset": 22880,
+    "max_length": 14,
+    "original": "Destiny's Book",
+    "translation": ""
+  },
+  {
+    "id": 84,
+    "offset": 23296,
+    "max_length": 10,
+    "original": "Speed Seed",
+    "translation": ""
+  },
+  {
+    "id": 85,
+    "offset": 23712,
+    "max_length": 8,
+    "original": "Mushroom",
+    "translation": ""
+  },
+  {
+    "id": 86,
+    "offset": 24128,
+    "max_length": 7,
+    "original": "Reserve",
+    "translation": "Boşta"
+  },
+  {
+    "id": 87,
+    "offset": 24544,
+    "max_length": 7,
+    "original": "Reserve",
+    "translation": "Boşta"
+  },
+  {
+    "id": 88,
+    "offset": 24960,
+    "max_length": 7,
+    "original": "Reserve",
+    "translation": "Boşta"
+  },
+  {
+    "id": 89,
+    "offset": 25376,
+    "max_length": 9,
+    "original": "Longsword",
+    "translation": ""
+  },
+  {
+    "id": 90,
+    "offset": 25536,
+    "max_length": 33,
+    "original": "An orthodox one-handed longsword.",
+    "translation": ""
+  },
+  {
+    "id": 91,
+    "offset": 25792,
+    "max_length": 13,
+    "original": "Walloon Sword",
+    "translation": ""
+  },
+  {
+    "id": 92,
+    "offset": 25952,
+    "max_length": 33,
+    "original": "Slightly longer than a longsword.",
+    "translation": ""
+  },
+  {
+    "id": 93,
+    "offset": 26208,
+    "max_length": 11,
+    "original": "Light Sword",
+    "translation": ""
+  },
+  {
+    "id": 94,
+    "offset": 26368,
+    "max_length": 33,
+    "original": "An easy-to-use lightweight sword.",
+    "translation": ""
+  },
+  {
+    "id": 95,
+    "offset": 26624,
+    "max_length": 6,
+    "original": "Rapier",
+    "translation": ""
+  },
+  {
+    "id": 96,
+    "offset": 26784,
+    "max_length": 35,
+    "original": "A slender sword made for thrusting.",
+    "translation": ""
+  },
+  {
+    "id": 97,
+    "offset": 27040,
+    "max_length": 8,
+    "original": "Sinclair",
+    "translation": ""
+  },
+  {
+    "id": 98,
+    "offset": 27200,
+    "max_length": 17,
+    "original": "A straight saber.",
+    "translation": ""
+  },
+  {
+    "id": 99,
+    "offset": 27456,
+    "max_length": 13,
+    "original": "Bastard Sword",
+    "translation": ""
+  },
+  {
+    "id": 100,
+    "offset": 27616,
+    "max_length": 84,
+    "original": "Can be wielded one or two-handed. A sword preferred by soldiers for its ease of use.",
+    "translation": ""
+  },
+  {
+    "id": 101,
+    "offset": 27872,
+    "max_length": 12,
+    "original": "Knight Sword",
+    "translation": ""
+  },
+  {
+    "id": 102,
+    "offset": 28032,
+    "max_length": 31,
+    "original": "Said to be proof of knighthood.",
+    "translation": ""
+  },
+  {
+    "id": 103,
+    "offset": 28288,
+    "max_length": 8,
+    "original": "Flambard",
+    "translation": ""
+  },
+  {
+    "id": 104,
+    "offset": 28448,
+    "max_length": 33,
+    "original": "A sword with a wave-shaped blade.",
+    "translation": ""
+  },
+  {
+    "id": 105,
+    "offset": 28704,
+    "max_length": 14,
+    "original": "Lightning Edge",
+    "translation": ""
+  },
+  {
+    "id": 106,
+    "offset": 28864,
+    "max_length": 63,
+    "original": "Engraved with lightning patterns. A sword that increases speed.",
+    "translation": ""
+  },
+  {
+    "id": 107,
+    "offset": 29120,
+    "max_length": 10,
+    "original": "Wing Sword",
+    "translation": ""
+  },
+  {
+    "id": 108,
+    "offset": 29280,
+    "max_length": 57,
+    "original": "A sword with a wing ornament on it. Gives increased move.",
+    "translation": ""
+  },
+  {
+    "id": 109,
+    "offset": 29536,
+    "max_length": 11,
+    "original": "Brave Sword",
+    "translation": ""
+  },
+  {
+    "id": 110,
+    "offset": 29696,
+    "max_length": 60,
+    "original": "A sword created from quality steel. Gives increased defense.",
+    "translation": ""
+  },
+  {
+    "id": 111,
+    "offset": 29952,
+    "max_length": 9,
+    "original": "Frostburn",
+    "translation": ""
+  },
+  {
+    "id": 112,
+    "offset": 30112,
+    "max_length": 36,
+    "original": "A sword with a blue, ice-like blade.",
+    "translation": ""
+  },
+  {
+    "id": 113,
+    "offset": 30368,
+    "max_length": 9,
+    "original": "Nightclaw",
+    "translation": ""
+  },
+  {
+    "id": 114,
+    "offset": 30528,
+    "max_length": 66,
+    "original": "A legendary soldier is said to have owned this black-bladed sword.",
+    "translation": ""
+  },
+  {
+    "id": 115,
+    "offset": 30784,
+    "max_length": 12,
+    "original": "Crystal Edge",
+    "translation": ""
+  },
+  {
+    "id": 116,
+    "offset": 30944,
+    "max_length": 58,
+    "original": "A mysterious sword that possesses a blade made of crystal.",
+    "translation": ""
+  },
+  {
+    "id": 117,
+    "offset": 31200,
+    "max_length": 13,
+    "original": "Dragon's Lair",
+    "translation": ""
+  },
+  {
+    "id": 118,
+    "offset": 31360,
+    "max_length": 77,
+    "original": "A golden sword rumored to have been found in a dragon's lair. Increases luck.",
+    "translation": ""
+  },
+  {
+    "id": 119,
+    "offset": 31616,
+    "max_length": 15,
+    "original": "Dimension Sword",
+    "translation": ""
+  },
+  {
+    "id": 120,
+    "offset": 31776,
+    "max_length": 36,
+    "original": "A legendary sword that splits space.",
+    "translation": ""
+  },
+  {
+    "id": 121,
+    "offset": 32032,
+    "max_length": 12,
+    "original": "Doom Tempest",
+    "translation": ""
+  },
+  {
+    "id": 122,
+    "offset": 32192,
+    "max_length": 92,
+    "original": "A cursed sword which brings ruin to those who possess it. Raises attack and reduces defense.",
+    "translation": ""
+  },
+  {
+    "id": 123,
+    "offset": 32448,
+    "max_length": 9,
+    "original": "Arc Sword",
+    "translation": ""
+  },
+  {
+    "id": 124,
+    "offset": 32608,
+    "max_length": 78,
+    "original": "The crystallization of all Essences aside from black produced this holy sword.",
+    "translation": ""
+  },
+  {
+    "id": 125,
+    "offset": 32864,
+    "max_length": 7,
+    "original": "Reserve",
+    "translation": "Boşta"
+  },
+  {
+    "id": 126,
+    "offset": 33280,
+    "max_length": 7,
+    "original": "Reserve",
+    "translation": "Boşta"
+  },
+  {
+    "id": 127,
+    "offset": 33696,
+    "max_length": 10,
+    "original": "Wood Staff",
+    "translation": ""
+  },
+  {
+    "id": 128,
+    "offset": 33856,
+    "max_length": 28,
+    "original": "Given as a sign of maturity.",
+    "translation": ""
+  },
+  {
+    "id": 129,
+    "offset": 34112,
+    "max_length": 10,
+    "original": "Mage Staff",
+    "translation": ""
+  },
+  {
+    "id": 130,
+    "offset": 34272,
+    "max_length": 56,
+    "original": "Contains green essence and enhances green magic effects.",
+    "translation": ""
+  },
+  {
+    "id": 131,
+    "offset": 34528,
+    "max_length": 9,
+    "original": "Oak Staff",
+    "translation": ""
+  },
+  {
+    "id": 132,
+    "offset": 34688,
+    "max_length": 27,
+    "original": "A staff made from hard oak.",
+    "translation": ""
+  },
+  {
+    "id": 133,
+    "offset": 34944,
+    "max_length": 11,
+    "original": "Ebony Staff",
+    "translation": ""
+  },
+  {
+    "id": 134,
+    "offset": 35104,
+    "max_length": 42,
+    "original": "Uses heavy ebony to increase attack power.",
+    "translation": ""
+  },
+  {
+    "id": 135,
+    "offset": 35360,
+    "max_length": 10,
+    "original": "Whitebirch",
+    "translation": ""
+  },
+  {
+    "id": 136,
+    "offset": 35520,
+    "max_length": 36,
+    "original": "A crooked staff made of white birch.",
+    "translation": ""
+  },
+  {
+    "id": 137,
+    "offset": 35776,
+    "max_length": 11,
+    "original": "Cedar Staff",
+    "translation": ""
+  },
+  {
+    "id": 138,
+    "offset": 35936,
+    "max_length": 35,
+    "original": "A staff carved out of a cedar tree.",
+    "translation": ""
+  },
+  {
+    "id": 139,
+    "offset": 36192,
+    "max_length": 11,
+    "original": "Druid Staff",
+    "translation": ""
+  },
+  {
+    "id": 140,
+    "offset": 36352,
+    "max_length": 34,
+    "original": "Can make plants grow a bit faster.",
+    "translation": ""
+  },
+  {
+    "id": 141,
+    "offset": 36608,
+    "max_length": 12,
+    "original": "Poison Staff",
+    "translation": ""
+  },
+  {
+    "id": 142,
+    "offset": 36768,
+    "max_length": 31,
+    "original": "A staff with poison on the tip.",
+    "translation": ""
+  },
+  {
+    "id": 143,
+    "offset": 37024,
+    "max_length": 13,
+    "original": "Grenade Staff",
+    "translation": ""
+  },
+  {
+    "id": 144,
+    "offset": 37184,
+    "max_length": 52,
+    "original": "Can be wielded as a mace due to its hard, heavy tip.",
+    "translation": ""
+  },
+  {
+    "id": 145,
+    "offset": 37440,
+    "max_length": 13,
+    "original": "Fissure Staff",
+    "translation": ""
+  },
+  {
+    "id": 146,
+    "offset": 37600,
+    "max_length": 66,
+    "original": "Has high attack power. A staff said to be able to split the earth.",
+    "translation": ""
+  },
+  {
+    "id": 147,
+    "offset": 37856,
+    "max_length": 11,
+    "original": "Dream Staff",
+    "translation": ""
+  },
+  {
+    "id": 148,
+    "offset": 38016,
+    "max_length": 26,
+    "original": "Tempts the enemy to sleep.",
+    "translation": ""
+  },
+  {
+    "id": 149,
+    "offset": 38272,
+    "max_length": 13,
+    "original": "Crystal Staff",
+    "translation": ""
+  },
+  {
+    "id": 150,
+    "offset": 38432,
+    "max_length": 31,
+    "original": "A mystic staff made of crystal.",
+    "translation": ""
+  },
+  {
+    "id": 151,
+    "offset": 38688,
+    "max_length": 10,
+    "original": "Rune Staff",
+    "translation": ""
+  },
+  {
+    "id": 152,
+    "offset": 38848,
+    "max_length": 60,
+    "original": "Ancient letters are carved into it. Gives increased defense.",
+    "translation": ""
+  },
+  {
+    "id": 153,
+    "offset": 39104,
+    "max_length": 10,
+    "original": "Wise Staff",
+    "translation": ""
+  },
+  {
+    "id": 154,
+    "offset": 39264,
+    "max_length": 57,
+    "original": "A sage's staff. Increases the magic power of the wielder.",
+    "translation": ""
+  },
+  {
+    "id": 155,
+    "offset": 39520,
+    "max_length": 12,
+    "original": "Holy Scepter",
+    "translation": ""
+  },
+  {
+    "id": 156,
+    "offset": 39680,
+    "max_length": 122,
+    "original": "Made from Silvaridae's sacred tree. Gives the user increased resistance against all essences plus increases magical power.",
+    "translation": ""
+  },
+  {
+    "id": 157,
+    "offset": 39936,
+    "max_length": 7,
+    "original": "Reserve",
+    "translation": "Boşta"
+  },
+  {
+    "id": 158,
+    "offset": 40352,
+    "max_length": 7,
+    "original": "Reserve",
+    "translation": "Boşta"
+  },
+  {
+    "id": 159,
+    "offset": 40768,
+    "max_length": 7,
+    "original": "Reserve",
+    "translation": "Boşta"
+  },
+  {
+    "id": 160,
+    "offset": 41184,
+    "max_length": 7,
+    "original": "Reserve",
+    "translation": "Boşta"
+  },
+  {
+    "id": 161,
+    "offset": 41600,
+    "max_length": 7,
+    "original": "Reserve",
+    "translation": "Boşta"
+  },
+  {
+    "id": 162,
+    "offset": 42016,
+    "max_length": 7,
+    "original": "Hatchet",
+    "translation": ""
+  },
+  {
+    "id": 163,
+    "offset": 42176,
+    "max_length": 36,
+    "original": "Used to cut down weeds and branches.",
+    "translation": ""
+  },
+  {
+    "id": 164,
+    "offset": 42432,
+    "max_length": 8,
+    "original": "Hand Axe",
+    "translation": ""
+  },
+  {
+    "id": 165,
+    "offset": 42592,
+    "max_length": 36,
+    "original": "A one-handed axe suited for hunting.",
+    "translation": ""
+  },
+  {
+    "id": 166,
+    "offset": 42848,
+    "max_length": 10,
+    "original": "Double Axe",
+    "translation": ""
+  },
+  {
+    "id": 167,
+    "offset": 43008,
+    "max_length": 34,
+    "original": "A well-balanced, double-edged axe.",
+    "translation": ""
+  },
+  {
+    "id": 168,
+    "offset": 43264,
+    "max_length": 8,
+    "original": "Bardiche",
+    "translation": ""
+  },
+  {
+    "id": 169,
+    "offset": 43424,
+    "max_length": 35,
+    "original": "An axe with a slightly long handle.",
+    "translation": ""
+  },
+  {
+    "id": 170,
+    "offset": 43680,
+    "max_length": 9,
+    "original": "Broad Axe",
+    "translation": ""
+  },
+  {
+    "id": 171,
+    "offset": 43840,
+    "max_length": 25,
+    "original": "An axe made for fighting.",
+    "translation": ""
+  },
+  {
+    "id": 172,
+    "offset": 44096,
+    "max_length": 9,
+    "original": "Sonic Axe",
+    "translation": ""
+  },
+  {
+    "id": 173,
+    "offset": 44256,
+    "max_length": 42,
+    "original": "Said to generate blades of air when swung.",
+    "translation": ""
+  },
+  {
+    "id": 174,
+    "offset": 44512,
+    "max_length": 9,
+    "original": "Large Axe",
+    "translation": ""
+  },
+  {
+    "id": 175,
+    "offset": 44672,
+    "max_length": 24,
+    "original": "A strong, but heavy axe.",
+    "translation": ""
+  },
+  {
+    "id": 176,
+    "offset": 44928,
+    "max_length": 7,
+    "original": "War Axe",
+    "translation": ""
+  },
+  {
+    "id": 177,
+    "offset": 45088,
+    "max_length": 71,
+    "original": "Easy to handle even during a melee. Has a long handle. Increases speed.",
+    "translation": ""
+  },
+  {
+    "id": 178,
+    "offset": 45344,
+    "max_length": 9,
+    "original": "Earth Axe",
+    "translation": ""
+  },
+  {
+    "id": 179,
+    "offset": 45504,
+    "max_length": 84,
+    "original": "An axe with the power of the earth. Gives a small increase in yellow EB and defense.",
+    "translation": ""
+  },
+  {
+    "id": 180,
+    "offset": 45760,
+    "max_length": 8,
+    "original": "Pole Axe",
+    "translation": ""
+  },
+  {
+    "id": 181,
+    "offset": 45920,
+    "max_length": 34,
+    "original": "An axe with extremely long handle.",
+    "translation": ""
+  },
+  {
+    "id": 182,
+    "offset": 46176,
+    "max_length": 7,
+    "original": "Halbert",
+    "translation": ""
+  },
+  {
+    "id": 183,
+    "offset": 46336,
+    "max_length": 51,
+    "original": "A functional pole axe complete with spear and claw.",
+    "translation": ""
+  },
+  {
+    "id": 184,
+    "offset": 46592,
+    "max_length": 11,
+    "original": "Brainbuster",
+    "translation": ""
+  },
+  {
+    "id": 185,
+    "offset": 46752,
+    "max_length": 61,
+    "original": "An axe powerful enough to crush the skull even with a helmet.",
+    "translation": ""
+  },
+  {
+    "id": 186,
+    "offset": 47008,
+    "max_length": 9,
+    "original": "Whirlwind",
+    "translation": ""
+  },
+  {
+    "id": 187,
+    "offset": 47168,
+    "max_length": 68,
+    "original": "Able to be swung around like a whirlwind. Blessed by the god Terrae.",
+    "translation": ""
+  },
+  {
+    "id": 188,
+    "offset": 47424,
+    "max_length": 12,
+    "original": "Crescent Axe",
+    "translation": ""
+  },
+  {
+    "id": 189,
+    "offset": 47584,
+    "max_length": 42,
+    "original": "An axe that has a slender, crescent blade.",
+    "translation": ""
+  },
+  {
+    "id": 190,
+    "offset": 47840,
+    "max_length": 11,
+    "original": "Double Moon",
+    "translation": ""
+  },
+  {
+    "id": 191,
+    "offset": 48000,
+    "max_length": 57,
+    "original": "An axe that has a unique blade that looks like two moons.",
+    "translation": ""
+  },
+  {
+    "id": 192,
+    "offset": 48256,
+    "max_length": 8,
+    "original": "Dark Sun",
+    "translation": ""
+  },
+  {
+    "id": 193,
+    "offset": 48416,
+    "max_length": 80,
+    "original": "An evil axe which was sealed due to being too powerful. Used by Mo when younger.",
+    "translation": ""
+  },
+  {
+    "id": 194,
+    "offset": 48672,
+    "max_length": 7,
+    "original": "Reserve",
+    "translation": "Boşta"
+  },
+  {
+    "id": 195,
+    "offset": 49088,
+    "max_length": 7,
+    "original": "Reserve",
+    "translation": "Boşta"
+  },
+  {
+    "id": 196,
+    "offset": 49504,
+    "max_length": 7,
+    "original": "Reserve",
+    "translation": "Boşta"
+  },
+  {
+    "id": 197,
+    "offset": 49920,
+    "max_length": 7,
+    "original": "Reserve",
+    "translation": "Boşta"
+  },
+  {
+    "id": 198,
+    "offset": 50336,
+    "max_length": 8,
+    "original": "Cat Hand",
+    "translation": ""
+  },
+  {
+    "id": 199,
+    "offset": 50496,
+    "max_length": 35,
+    "original": "A special wand Aisha made for Labi.",
+    "translation": ""
+  },
+  {
+    "id": 200,
+    "offset": 50752,
+    "max_length": 11,
+    "original": "Yellow Wand",
+    "translation": ""
+  },
+  {
+    "id": 201,
+    "offset": 50912,
+    "max_length": 68,
+    "original": "A wand which is presented to novice magi. Blessed by the god Terrae.",
+    "translation": ""
+  },
+  {
+    "id": 202,
+    "offset": 51168,
+    "max_length": 11,
+    "original": "Rabbit Hand",
+    "translation": ""
+  },
+  {
+    "id": 203,
+    "offset": 51328,
+    "max_length": 57,
+    "original": "A wand affixed with a rabbit's paw. Gives increased luck.",
+    "translation": ""
+  },
+  {
+    "id": 204,
+    "offset": 51584,
+    "max_length": 9,
+    "original": "Blue Wand",
+    "translation": ""
+  },
+  {
+    "id": 205,
+    "offset": 51744,
+    "max_length": 67,
+    "original": "A wand which is presented to novice magi. Blessed by the god Aquae.",
+    "translation": ""
+  },
+  {
+    "id": 206,
+    "offset": 52000,
+    "max_length": 10,
+    "original": "Green Wand",
+    "translation": ""
+  },
+  {
+    "id": 207,
+    "offset": 52160,
+    "max_length": 72,
+    "original": "A wand which is presented to novice magi. Blessed by the god Silvaridae.",
+    "translation": ""
+  },
+  {
+    "id": 208,
+    "offset": 52416,
+    "max_length": 12,
+    "original": "Panther Hand",
+    "translation": ""
+  },
+  {
+    "id": 209,
+    "offset": 52576,
+    "max_length": 58,
+    "original": "A wand attached to a panther's paw. Gives increased speed.",
+    "translation": ""
+  },
+  {
+    "id": 210,
+    "offset": 52832,
+    "max_length": 8,
+    "original": "Red Wand",
+    "translation": ""
+  },
+  {
+    "id": 211,
+    "offset": 52992,
+    "max_length": 66,
+    "original": "A wand that is presented to average magi. Blessed by the god Igni.",
+    "translation": ""
+  },
+  {
+    "id": 212,
+    "offset": 53248,
+    "max_length": 10,
+    "original": "Tiger Hand",
+    "translation": ""
+  },
+  {
+    "id": 213,
+    "offset": 53408,
+    "max_length": 58,
+    "original": "A wand with an affixed tiger's paw. Gives increased speed.",
+    "translation": ""
+  },
+  {
+    "id": 214,
+    "offset": 53664,
+    "max_length": 11,
+    "original": "Orange Wand",
+    "translation": ""
+  },
+  {
+    "id": 215,
+    "offset": 53824,
+    "max_length": 83,
+    "original": "A wand that is bestowed to advanced magi. Blessed by both the gods Igni and Terrae.",
+    "translation": ""
+  },
+  {
+    "id": 216,
+    "offset": 54080,
+    "max_length": 9,
+    "original": "Gray Wand",
+    "translation": ""
+  },
+  {
+    "id": 217,
+    "offset": 54240,
+    "max_length": 79,
+    "original": "A wand that is bestowed to advanced magi. Increases magical power, luck and EP.",
+    "translation": ""
+  },
+  {
+    "id": 218,
+    "offset": 54496,
+    "max_length": 12,
+    "original": "Chimera Hand",
+    "translation": ""
+  },
+  {
+    "id": 219,
+    "offset": 54656,
+    "max_length": 66,
+    "original": "A wand attached to a chimera's paw. Gives increased magical power.",
+    "translation": ""
+  },
+  {
+    "id": 220,
+    "offset": 54912,
+    "max_length": 12,
+    "original": "Rainbow Wand",
+    "translation": ""
+  },
+  {
+    "id": 221,
+    "offset": 55072,
+    "max_length": 66,
+    "original": "A wand which is presented to expert magi. Blessed by all the gods.",
+    "translation": ""
+  },
+  {
+    "id": 222,
+    "offset": 55328,
+    "max_length": 11,
+    "original": "Dragon Hand",
+    "translation": ""
+  },
+  {
+    "id": 223,
+    "offset": 55488,
+    "max_length": 80,
+    "original": "A wand attached to a dragon's claw. Power of the dragon gives increased defense.",
+    "translation": ""
+  },
+  {
+    "id": 224,
+    "offset": 55744,
+    "max_length": 7,
+    "original": "Reserve",
+    "translation": "Boşta"
+  },
+  {
+    "id": 225,
+    "offset": 56160,
+    "max_length": 7,
+    "original": "Reserve",
+    "translation": "Boşta"
+  },
+  {
+    "id": 226,
+    "offset": 56576,
+    "max_length": 7,
+    "original": "Reserve",
+    "translation": "Boşta"
+  },
+  {
+    "id": 227,
+    "offset": 56992,
+    "max_length": 7,
+    "original": "Reserve",
+    "translation": "Boşta"
+  },
+  {
+    "id": 228,
+    "offset": 57408,
+    "max_length": 7,
+    "original": "Reserve",
+    "translation": "Boşta"
+  },
+  {
+    "id": 229,
+    "offset": 57824,
+    "max_length": 7,
+    "original": "Reserve",
+    "translation": "Boşta"
+  },
+  {
+    "id": 230,
+    "offset": 58240,
+    "max_length": 7,
+    "original": "Reserve",
+    "translation": "Boşta"
+  },
+  {
+    "id": 231,
+    "offset": 58656,
+    "max_length": 9,
+    "original": "Short Bow",
+    "translation": ""
+  },
+  {
+    "id": 232,
+    "offset": 58816,
+    "max_length": 29,
+    "original": "An easy to handle, short bow.",
+    "translation": ""
+  },
+  {
+    "id": 233,
+    "offset": 59072,
+    "max_length": 10,
+    "original": "Middle Bow",
+    "translation": ""
+  },
+  {
+    "id": 234,
+    "offset": 59232,
+    "max_length": 23,
+    "original": "An average hunting bow.",
+    "translation": ""
+  },
+  {
+    "id": 235,
+    "offset": 59488,
+    "max_length": 8,
+    "original": "Long Bow",
+    "translation": ""
+  },
+  {
+    "id": 236,
+    "offset": 59648,
+    "max_length": 51,
+    "original": "A long bow made for shooting over a great distance.",
+    "translation": ""
+  },
+  {
+    "id": 237,
+    "offset": 59904,
+    "max_length": 10,
+    "original": "Falcon Bow",
+    "translation": ""
+  },
+  {
+    "id": 238,
+    "offset": 60064,
+    "max_length": 33,
+    "original": "A middle bow made for rapid-fire.",
+    "translation": ""
+  },
+  {
+    "id": 239,
+    "offset": 60320,
+    "max_length": 13,
+    "original": "Composite Bow",
+    "translation": ""
+  },
+  {
+    "id": 240,
+    "offset": 60480,
+    "max_length": 34,
+    "original": "A bow created from many materials.",
+    "translation": ""
+  },
+  {
+    "id": 241,
+    "offset": 60736,
+    "max_length": 10,
+    "original": "Blood Leaf",
+    "translation": ""
+  },
+  {
+    "id": 242,
+    "offset": 60896,
+    "max_length": 61,
+    "original": "Blessed by the god Igni. A bow that has a deep crimson color.",
+    "translation": ""
+  },
+  {
+    "id": 243,
+    "offset": 61152,
+    "max_length": 12,
+    "original": "Wisteria Bow",
+    "translation": ""
+  },
+  {
+    "id": 244,
+    "offset": 61312,
+    "max_length": 36,
+    "original": "A stone bow that has great accuracy.",
+    "translation": ""
+  },
+  {
+    "id": 245,
+    "offset": 61568,
+    "max_length": 11,
+    "original": "Crimson Sky",
+    "translation": ""
+  },
+  {
+    "id": 246,
+    "offset": 61728,
+    "max_length": 82,
+    "original": "Blessed by both the gods Terrae and Igni. Said to shoot arrows shrouded in flames.",
+    "translation": ""
+  },
+  {
+    "id": 247,
+    "offset": 61984,
+    "max_length": 11,
+    "original": "Deadly Bill",
+    "translation": ""
+  },
+  {
+    "id": 248,
+    "offset": 62144,
+    "max_length": 36,
+    "original": "Shoots arrows that turn like screws.",
+    "translation": ""
+  },
+  {
+    "id": 249,
+    "offset": 62400,
+    "max_length": 10,
+    "original": "Eagle Hunt",
+    "translation": ""
+  },
+  {
+    "id": 250,
+    "offset": 62560,
+    "max_length": 99,
+    "original": "An accurate bow that is produced in small volume in the yellow village. An eagle is carved into it.",
+    "translation": ""
+  },
+  {
+    "id": 251,
+    "offset": 62816,
+    "max_length": 16,
+    "original": "Piercing Tornado",
+    "translation": ""
+  },
+  {
+    "id": 252,
+    "offset": 62976,
+    "max_length": 67,
+    "original": "Arrows shot from this bow cannot be seen, leaving a tornado behind.",
+    "translation": ""
+  },
+  {
+    "id": 253,
+    "offset": 63232,
+    "max_length": 8,
+    "original": "Arc Moon",
+    "translation": ""
+  },
+  {
+    "id": 254,
+    "offset": 63392,
+    "max_length": 102,
+    "original": "A elegant bow shaped like a cresent moon. In contrast to being elegant, it contains devastating power.",
+    "translation": ""
+  },
+  {
+    "id": 255,
+    "offset": 63648,
+    "max_length": 9,
+    "original": "Over Gene",
+    "translation": ""
+  },
+  {
+    "id": 256,
+    "offset": 63808,
+    "max_length": 103,
+    "original": "A bow that is said was once used by Gene, the legendary archer. Has the blessing of the god Silvaridae.",
+    "translation": ""
+  },
+  {
+    "id": 257,
+    "offset": 64064,
+    "max_length": 13,
+    "original": "Shooting Star",
+    "translation": ""
+  },
+  {
+    "id": 258,
+    "offset": 64224,
+    "max_length": 65,
+    "original": "Shoots arrows veiled in holy light. A bow said to repel all evil.",
+    "translation": ""
+  },
+  {
+    "id": 259,
+    "offset": 64480,
+    "max_length": 7,
+    "original": "Reserve",
+    "translation": "Boşta"
+  },
+  {
+    "id": 260,
+    "offset": 64896,
+    "max_length": 7,
+    "original": "Reserve",
+    "translation": "Boşta"
+  },
+  {
+    "id": 261,
+    "offset": 65312,
+    "max_length": 7,
+    "original": "Reserve",
+    "translation": "Boşta"
+  },
+  {
+    "id": 262,
+    "offset": 65728,
+    "max_length": 7,
+    "original": "Reserve",
+    "translation": "Boşta"
+  },
+  {
+    "id": 263,
+    "offset": 66144,
+    "max_length": 7,
+    "original": "Reserve",
+    "translation": "Boşta"
+  },
+  {
+    "id": 264,
+    "offset": 66560,
+    "max_length": 7,
+    "original": "Reserve",
+    "translation": "Boşta"
+  },
+  {
+    "id": 265,
+    "offset": 66976,
+    "max_length": 7,
+    "original": "Trident",
+    "translation": ""
+  },
+  {
+    "id": 266,
+    "offset": 67136,
+    "max_length": 57,
+    "original": "A typical three-pronged spear found among the blue tribe.",
+    "translation": ""
+  },
+  {
+    "id": 267,
+    "offset": 67392,
+    "max_length": 11,
+    "original": "Brandistock",
+    "translation": ""
+  },
+  {
+    "id": 268,
+    "offset": 67552,
+    "max_length": 36,
+    "original": "A spear that prioritizes on defense.",
+    "translation": ""
+  },
+  {
+    "id": 269,
+    "offset": 67808,
+    "max_length": 9,
+    "original": "Longspear",
+    "translation": ""
+  },
+  {
+    "id": 270,
+    "offset": 67968,
+    "max_length": 50,
+    "original": "Has a long shaft. Suitable for long-range attacks.",
+    "translation": ""
+  },
+  {
+    "id": 271,
+    "offset": 68224,
+    "max_length": 8,
+    "original": "Speculum",
+    "translation": ""
+  },
+  {
+    "id": 272,
+    "offset": 68384,
+    "max_length": 27,
+    "original": "A spear with a thick shaft.",
+    "translation": ""
+  },
+  {
+    "id": 273,
+    "offset": 68640,
+    "max_length": 4,
+    "original": "Pike",
+    "translation": ""
+  },
+  {
+    "id": 274,
+    "offset": 68800,
+    "max_length": 31,
+    "original": "A spear with a very long shaft.",
+    "translation": ""
+  },
+  {
+    "id": 275,
+    "offset": 69056,
+    "max_length": 5,
+    "original": "Lance",
+    "translation": ""
+  },
+  {
+    "id": 276,
+    "offset": 69216,
+    "max_length": 79,
+    "original": "A heavy, metallic spear knights use while on horseback. Comes with hand guards.",
+    "translation": ""
+  },
+  {
+    "id": 277,
+    "offset": 69472,
+    "max_length": 8,
+    "original": "FlameTan",
+    "translation": ""
+  },
+  {
+    "id": 278,
+    "offset": 69632,
+    "max_length": 81,
+    "original": "A magical spear. Its tip imitates a flame that flickers. Blessed by the god Igni.",
+    "translation": ""
+  },
+  {
+    "id": 279,
+    "offset": 69888,
+    "max_length": 7,
+    "original": "Halberd",
+    "translation": ""
+  },
+  {
+    "id": 280,
+    "offset": 70048,
+    "max_length": 70,
+    "original": "Mainly used for mowing down foes. A spear forged in a distant country.",
+    "translation": ""
+  },
+  {
+    "id": 281,
+    "offset": 70304,
+    "max_length": 10,
+    "original": "Grand Pike",
+    "translation": ""
+  },
+  {
+    "id": 282,
+    "offset": 70464,
+    "max_length": 119,
+    "original": "Gives the user the ability to stand their ground using the power of the earth. This pike was blessed by the god Terrae.",
+    "translation": ""
+  },
+  {
+    "id": 283,
+    "offset": 70720,
+    "max_length": 11,
+    "original": "Sea Crimson",
+    "translation": ""
+  },
+  {
+    "id": 284,
+    "offset": 70880,
+    "max_length": 106,
+    "original": "An evil spear that is said to cause havoc to all who relate to it. Born from malice drifting in the ocean.",
+    "translation": ""
+  },
+  {
+    "id": 285,
+    "offset": 71136,
+    "max_length": 14,
+    "original": "Princess Grave",
+    "translation": ""
+  },
+  {
+    "id": 286,
+    "offset": 71296,
+    "max_length": 70,
+    "original": "A gorgeous, exclusive spear that is quite popular in the Blue Village.",
+    "translation": ""
+  },
+  {
+    "id": 287,
+    "offset": 71552,
+    "max_length": 11,
+    "original": "Spiral Fang",
+    "translation": ""
+  },
+  {
+    "id": 288,
+    "offset": 71712,
+    "max_length": 66,
+    "original": "A sturdy spear which can even smash rocks like a raging whirlpool.",
+    "translation": ""
+  },
+  {
+    "id": 289,
+    "offset": 71968,
+    "max_length": 9,
+    "original": "Blue Rise",
+    "translation": ""
+  },
+  {
+    "id": 290,
+    "offset": 72128,
+    "max_length": 84,
+    "original": "Possesses a spearhead made from the fangs of various marine animals and sea dragons.",
+    "translation": ""
+  },
+  {
+    "id": 291,
+    "offset": 72384,
+    "max_length": 11,
+    "original": "Sea Stinger",
+    "translation": ""
+  },
+  {
+    "id": 292,
+    "offset": 72544,
+    "max_length": 67,
+    "original": "Can carry out strikes in a flash. A spear blessed by the god Aquae.",
+    "translation": ""
+  },
+  {
+    "id": 293,
+    "offset": 72800,
+    "max_length": 4,
+    "original": "Avis",
+    "translation": ""
+  },
+  {
+    "id": 294,
+    "offset": 72960,
+    "max_length": 97,
+    "original": "A holy spear that was made from the fangs of a dragon god. Received the blessing of all the gods.",
+    "translation": ""
+  },
+  {
+    "id": 295,
+    "offset": 73216,
+    "max_length": 7,
+    "original": "Reserve",
+    "translation": "Boşta"
+  },
+  {
+    "id": 296,
+    "offset": 73632,
+    "max_length": 7,
+    "original": "Reserve",
+    "translation": "Boşta"
+  },
+  {
+    "id": 297,
+    "offset": 74048,
+    "max_length": 7,
+    "original": "Reserve",
+    "translation": "Boşta"
+  },
+  {
+    "id": 298,
+    "offset": 74464,
+    "max_length": 7,
+    "original": "Reserve",
+    "translation": "Boşta"
+  },
+  {
+    "id": 299,
+    "offset": 74880,
+    "max_length": 7,
+    "original": "Reserve",
+    "translation": "Boşta"
+  },
+  {
+    "id": 300,
+    "offset": 75296,
+    "max_length": 7,
+    "original": "Descent",
+    "translation": ""
+  },
+  {
+    "id": 301,
+    "offset": 75456,
+    "max_length": 70,
+    "original": "Calls forth danger to those who own it. A very powerful cursed dagger.",
+    "translation": ""
+  },
+  {
+    "id": 302,
+    "offset": 75712,
+    "max_length": 14,
+    "original": "Shinobi Dagger",
+    "translation": ""
+  },
+  {
+    "id": 303,
+    "offset": 75872,
+    "max_length": 76,
+    "original": "A very light and easy to use dagger which assassins from a foreign land use.",
+    "translation": ""
+  },
+  {
+    "id": 304,
+    "offset": 76128,
+    "max_length": 4,
+    "original": "Kris",
+    "translation": ""
+  },
+  {
+    "id": 305,
+    "offset": 76288,
+    "max_length": 66,
+    "original": "A dagger made from enchanted steel. Gives increased magical power.",
+    "translation": ""
+  },
+  {
+    "id": 306,
+    "offset": 76544,
+    "max_length": 14,
+    "original": "Dancing Dagger",
+    "translation": ""
+  },
+  {
+    "id": 307,
+    "offset": 76704,
+    "max_length": 78,
+    "original": "The tip has a red jewel that leaves dance-like traces behind. Increases speed.",
+    "translation": ""
+  },
+  {
+    "id": 308,
+    "offset": 76960,
+    "max_length": 10,
+    "original": "Fire River",
+    "translation": ""
+  },
+  {
+    "id": 309,
+    "offset": 77120,
+    "max_length": 94,
+    "original": "A beautiful crimson dagger that was given the blessing of the god Igni. Strengthens all stats.",
+    "translation": ""
+  },
+  {
+    "id": 310,
+    "offset": 77376,
+    "max_length": 9,
+    "original": "Laevatein",
+    "translation": ""
+  },
+  {
+    "id": 311,
+    "offset": 77536,
+    "max_length": 62,
+    "original": "A dagger made of godly steel forged using the god Igni's fire.",
+    "translation": ""
+  },
+  {
+    "id": 312,
+    "offset": 77792,
+    "max_length": 7,
+    "original": "Reserve",
+    "translation": "Boşta"
+  },
+  {
+    "id": 313,
+    "offset": 78208,
+    "max_length": 7,
+    "original": "Reserve",
+    "translation": "Boşta"
+  },
+  {
+    "id": 314,
+    "offset": 78624,
+    "max_length": 7,
+    "original": "Reserve",
+    "translation": "Boşta"
+  },
+  {
+    "id": 315,
+    "offset": 79040,
+    "max_length": 7,
+    "original": "Reserve",
+    "translation": "Boşta"
+  },
+  {
+    "id": 316,
+    "offset": 79456,
+    "max_length": 10,
+    "original": "Zweihander",
+    "translation": ""
+  },
+  {
+    "id": 317,
+    "offset": 79616,
+    "max_length": 48,
+    "original": "Normal people cannot even lift this giant sword.",
+    "translation": ""
+  },
+  {
+    "id": 318,
+    "offset": 79872,
+    "max_length": 10,
+    "original": "Soulbuster",
+    "translation": ""
+  },
+  {
+    "id": 319,
+    "offset": 80032,
+    "max_length": 55,
+    "original": "Even souls can be destroyed by this evil, cursed sword.",
+    "translation": ""
+  },
+  {
+    "id": 320,
+    "offset": 80288,
+    "max_length": 10,
+    "original": "Shineblade",
+    "translation": ""
+  },
+  {
+    "id": 321,
+    "offset": 80448,
+    "max_length": 53,
+    "original": "A renowned sword that was used by a famed iai master.",
+    "translation": ""
+  },
+  {
+    "id": 322,
+    "offset": 80704,
+    "max_length": 16,
+    "original": "Killing Punisher",
+    "translation": ""
+  },
+  {
+    "id": 323,
+    "offset": 80864,
+    "max_length": 59,
+    "original": "A scythe that makes a ghastly shriek-like sound when swung.",
+    "translation": ""
+  },
+  {
+    "id": 324,
+    "offset": 81120,
+    "max_length": 10,
+    "original": "Abyss Moon",
+    "translation": ""
+  },
+  {
+    "id": 325,
+    "offset": 81280,
+    "max_length": 63,
+    "original": "A tin staff that was blessed by the devil to obtain dark power.",
+    "translation": ""
+  },
+  {
+    "id": 326,
+    "offset": 81536,
+    "max_length": 7,
+    "original": "Reserve",
+    "translation": "Boşta"
+  },
+  {
+    "id": 327,
+    "offset": 81952,
+    "max_length": 7,
+    "original": "Reserve",
+    "translation": "Boşta"
+  },
+  {
+    "id": 328,
+    "offset": 82368,
+    "max_length": 7,
+    "original": "Reserve",
+    "translation": "Boşta"
+  },
+  {
+    "id": 329,
+    "offset": 82784,
+    "max_length": 7,
+    "original": "Reserve",
+    "translation": "Boşta"
+  },
+  {
+    "id": 330,
+    "offset": 83200,
+    "max_length": 7,
+    "original": "Reserve",
+    "translation": "Boşta"
+  },
+  {
+    "id": 331,
+    "offset": 83616,
+    "max_length": 11,
+    "original": "Quilt Shirt",
+    "translation": ""
+  },
+  {
+    "id": 332,
+    "offset": 83776,
+    "max_length": 19,
+    "original": "A quilt-made shirt.",
+    "translation": ""
+  },
+  {
+    "id": 333,
+    "offset": 84032,
+    "max_length": 9,
+    "original": "Mog Quilt",
+    "translation": ""
+  },
+  {
+    "id": 334,
+    "offset": 84192,
+    "max_length": 30,
+    "original": "Made of quilt and mogpon hair.",
+    "translation": ""
+  },
+  {
+    "id": 335,
+    "offset": 84448,
+    "max_length": 11,
+    "original": "Cloth Armor",
+    "translation": ""
+  },
+  {
+    "id": 336,
+    "offset": 84608,
+    "max_length": 35,
+    "original": "Armor made of thickly padded cloth.",
+    "translation": ""
+  },
+  {
+    "id": 337,
+    "offset": 84864,
+    "max_length": 9,
+    "original": "Bear Hide",
+    "translation": ""
+  },
+  {
+    "id": 338,
+    "offset": 85024,
+    "max_length": 40,
+    "original": "Very hot and stuffy. Made from bear fur.",
+    "translation": ""
+  },
+  {
+    "id": 339,
+    "offset": 85280,
+    "max_length": 13,
+    "original": "Leather Armor",
+    "translation": ""
+  },
+  {
+    "id": 340,
+    "offset": 85440,
+    "max_length": 31,
+    "original": "Flexible armor made of leather.",
+    "translation": ""
+  },
+  {
+    "id": 341,
+    "offset": 85696,
+    "max_length": 12,
+    "original": "Hard Leather",
+    "translation": ""
+  },
+  {
+    "id": 342,
+    "offset": 85856,
+    "max_length": 33,
+    "original": "Armor made with hardened leather.",
+    "translation": ""
+  },
+  {
+    "id": 343,
+    "offset": 86112,
+    "max_length": 15,
+    "original": "Studded Leather",
+    "translation": ""
+  },
+  {
+    "id": 344,
+    "offset": 86272,
+    "max_length": 59,
+    "original": "Hard leather armor containing studs which increase defense.",
+    "translation": ""
+  },
+  {
+    "id": 345,
+    "offset": 86528,
+    "max_length": 14,
+    "original": "Bandit Leather",
+    "translation": ""
+  },
+  {
+    "id": 346,
+    "offset": 86688,
+    "max_length": 65,
+    "original": "Armor that was created from leather which is prefered by bandits.",
+    "translation": ""
+  },
+  {
+    "id": 347,
+    "offset": 86944,
+    "max_length": 15,
+    "original": "Phantom Leather",
+    "translation": ""
+  },
+  {
+    "id": 348,
+    "offset": 87104,
+    "max_length": 68,
+    "original": "Armor which was created from whitish-gray leather of unknown origin.",
+    "translation": ""
+  },
+  {
+    "id": 349,
+    "offset": 87360,
+    "max_length": 15,
+    "original": "Chimera Leather",
+    "translation": ""
+  },
+  {
+    "id": 350,
+    "offset": 87520,
+    "max_length": 66,
+    "original": "Made from the skin of a chimera. An armor which is light and hard.",
+    "translation": ""
+  },
+  {
+    "id": 351,
+    "offset": 87776,
+    "max_length": 13,
+    "original": "Angel's Armor",
+    "translation": ""
+  },
+  {
+    "id": 352,
+    "offset": 87936,
+    "max_length": 41,
+    "original": "Holy armor which angels are said to wear.",
+    "translation": ""
+  },
+  {
+    "id": 353,
+    "offset": 88192,
+    "max_length": 14,
+    "original": "Shoulder Armor",
+    "translation": ""
+  },
+  {
+    "id": 354,
+    "offset": 88352,
+    "max_length": 24,
+    "original": "Spaulders made of metal.",
+    "translation": ""
+  },
+  {
+    "id": 355,
+    "offset": 88608,
+    "max_length": 18,
+    "original": "Leader's Spaulders",
+    "translation": ""
+  },
+  {
+    "id": 356,
+    "offset": 88768,
+    "max_length": 59,
+    "original": "Fills up fighting spirit when worn. Gives increased attack.",
+    "translation": ""
+  },
+  {
+    "id": 357,
+    "offset": 89024,
+    "max_length": 18,
+    "original": "Archer's Spaulders",
+    "translation": ""
+  },
+  {
+    "id": 358,
+    "offset": 89184,
+    "max_length": 95,
+    "original": "Made in a way which does not hinder using bow and arrows. Increases the accuracy of the wearer.",
+    "translation": ""
+  },
+  {
+    "id": 359,
+    "offset": 89440,
+    "max_length": 13,
+    "original": "Sylphid Armor",
+    "translation": ""
+  },
+  {
+    "id": 360,
+    "offset": 89600,
+    "max_length": 35,
+    "original": "Blessed by the wind spirit Sylphid.",
+    "translation": ""
+  },
+  {
+    "id": 361,
+    "offset": 89856,
+    "max_length": 21,
+    "original": "Shrine Maiden Leotard",
+    "translation": ""
+  },
+  {
+    "id": 362,
+    "offset": 90016,
+    "max_length": 72,
+    "original": "Blessed by the god Aquae. A leotard which shrine maiden princesses wear.",
+    "translation": ""
+  },
+  {
+    "id": 363,
+    "offset": 90272,
+    "max_length": 16,
+    "original": "Dancer's Clothes",
+    "translation": ""
+  },
+  {
+    "id": 364,
+    "offset": 90432,
+    "max_length": 80,
+    "original": "Worn by dancers. The wearer gains a speed increase due to being easy to move in.",
+    "translation": ""
+  },
+  {
+    "id": 365,
+    "offset": 90688,
+    "max_length": 13,
+    "original": "Mermaid Armor",
+    "translation": ""
+  },
+  {
+    "id": 366,
+    "offset": 90848,
+    "max_length": 31,
+    "original": "Armor worn by mermaid warriors.",
+    "translation": ""
+  },
+  {
+    "id": 367,
+    "offset": 91104,
+    "max_length": 5,
+    "original": "Cloak",
+    "translation": ""
+  },
+  {
+    "id": 368,
+    "offset": 91264,
+    "max_length": 14,
+    "original": "Made of cloth.",
+    "translation": ""
+  },
+  {
+    "id": 369,
+    "offset": 91520,
+    "max_length": 10,
+    "original": "Silk Cloak",
+    "translation": ""
+  },
+  {
+    "id": 370,
+    "offset": 91680,
+    "max_length": 31,
+    "original": "A luxurious cloak made of silk.",
+    "translation": ""
+  },
+  {
+    "id": 371,
+    "offset": 91936,
+    "max_length": 9,
+    "original": "Holy Robe",
+    "translation": ""
+  },
+  {
+    "id": 372,
+    "offset": 92096,
+    "max_length": 24,
+    "original": "A robe with holy powers.",
+    "translation": ""
+  },
+  {
+    "id": 373,
+    "offset": 92352,
+    "max_length": 10,
+    "original": "Wind Cloak",
+    "translation": ""
+  },
+  {
+    "id": 374,
+    "offset": 92512,
+    "max_length": 41,
+    "original": "A cloak that lets you move like the wind.",
+    "translation": ""
+  },
+  {
+    "id": 375,
+    "offset": 92768,
+    "max_length": 11,
+    "original": "Fairy Cloak",
+    "translation": ""
+  },
+  {
+    "id": 376,
+    "offset": 92928,
+    "max_length": 69,
+    "original": "A cloak that weighs as light as the wings of a fairy. Increases move.",
+    "translation": ""
+  },
+  {
+    "id": 377,
+    "offset": 93184,
+    "max_length": 15,
+    "original": "Displaced Cloak",
+    "translation": ""
+  },
+  {
+    "id": 378,
+    "offset": 93344,
+    "max_length": 68,
+    "original": "A cloak which makes the wearer seem a bit sideways. Increases dodge.",
+    "translation": ""
+  },
+  {
+    "id": 379,
+    "offset": 93600,
+    "max_length": 10,
+    "original": "Mage Cloak",
+    "translation": ""
+  },
+  {
+    "id": 380,
+    "offset": 93760,
+    "max_length": 66,
+    "original": "A cloak made specifically for mages which increases magical power.",
+    "translation": ""
+  },
+  {
+    "id": 381,
+    "offset": 94016,
+    "max_length": 10,
+    "original": "Abyss Robe",
+    "translation": ""
+  },
+  {
+    "id": 382,
+    "offset": 94176,
+    "max_length": 33,
+    "original": "A dark robe blessed by the devil.",
+    "translation": ""
+  },
+  {
+    "id": 383,
+    "offset": 94432,
+    "max_length": 16,
+    "original": "Pure White Dress",
+    "translation": ""
+  },
+  {
+    "id": 384,
+    "offset": 94592,
+    "max_length": 49,
+    "original": "A pure white wedding dress that all girls admire.",
+    "translation": ""
+  },
+  {
+    "id": 385,
+    "offset": 94848,
+    "max_length": 16,
+    "original": "Kunoichi Costume",
+    "translation": ""
+  },
+  {
+    "id": 386,
+    "offset": 95008,
+    "max_length": 94,
+    "original": "Combat attire worn by shinobi which exist in a distant foreign country. Raises move and dodge.",
+    "translation": ""
+  },
+  {
+    "id": 387,
+    "offset": 95264,
+    "max_length": 11,
+    "original": "Breastplate",
+    "translation": ""
+  },
+  {
+    "id": 388,
+    "offset": 95424,
+    "max_length": 30,
+    "original": "Steel armor worn on the chest.",
+    "translation": ""
+  },
+  {
+    "id": 389,
+    "offset": 95680,
+    "max_length": 9,
+    "original": "Chainmail",
+    "translation": ""
+  },
+  {
+    "id": 390,
+    "offset": 95840,
+    "max_length": 33,
+    "original": "Armor made of joint steel chains.",
+    "translation": ""
+  },
+  {
+    "id": 391,
+    "offset": 96096,
+    "max_length": 8,
+    "original": "Ringmail",
+    "translation": ""
+  },
+  {
+    "id": 392,
+    "offset": 96256,
+    "max_length": 48,
+    "original": "Armor constructed using a series of metal rings.",
+    "translation": ""
+  },
+  {
+    "id": 393,
+    "offset": 96512,
+    "max_length": 9,
+    "original": "Scalemail",
+    "translation": ""
+  },
+  {
+    "id": 394,
+    "offset": 96672,
+    "max_length": 42,
+    "original": "Armor that has affixed scale-shaped steel.",
+    "translation": ""
+  },
+  {
+    "id": 395,
+    "offset": 96928,
+    "max_length": 12,
+    "original": "Knight Armor",
+    "translation": ""
+  },
+  {
+    "id": 396,
+    "offset": 97088,
+    "max_length": 66,
+    "original": "Armor granted during official knighthood. Lighter than it appears.",
+    "translation": ""
+  },
+  {
+    "id": 397,
+    "offset": 97344,
+    "max_length": 12,
+    "original": "Dragon Armor",
+    "translation": ""
+  },
+  {
+    "id": 398,
+    "offset": 97504,
+    "max_length": 28,
+    "original": "Armor made of dragon scales.",
+    "translation": ""
+  },
+  {
+    "id": 399,
+    "offset": 97760,
+    "max_length": 12,
+    "original": "Terror Armor",
+    "translation": ""
+  },
+  {
+    "id": 400,
+    "offset": 97920,
+    "max_length": 57,
+    "original": "Armor possessed due to the splashed blood of its enemies.",
+    "translation": ""
+  },
+  {
+    "id": 401,
+    "offset": 98176,
+    "max_length": 10,
+    "original": "Brigandine",
+    "translation": ""
+  },
+  {
+    "id": 402,
+    "offset": 98336,
+    "max_length": 68,
+    "original": "Armor which was forged from special steel and has very high defense.",
+    "translation": ""
+  },
+  {
+    "id": 403,
+    "offset": 98592,
+    "max_length": 17,
+    "original": "Holy Knight Armor",
+    "translation": ""
+  },
+  {
+    "id": 404,
+    "offset": 98752,
+    "max_length": 68,
+    "original": "Blessed by all the gods. Holy armor which increases magical defense.",
+    "translation": ""
+  },
+  {
+    "id": 405,
+    "offset": 99008,
+    "max_length": 9,
+    "original": "Fullplate",
+    "translation": ""
+  },
+  {
+    "id": 406,
+    "offset": 99168,
+    "max_length": 41,
+    "original": "Steel armor that conceals the whole body.",
+    "translation": ""
+  },
+  {
+    "id": 407,
+    "offset": 99424,
+    "max_length": 10,
+    "original": "Fieldplate",
+    "translation": ""
+  },
+  {
+    "id": 408,
+    "offset": 99584,
+    "max_length": 61,
+    "original": "Full body armor built with mobility taken into consideration.",
+    "translation": ""
+  },
+  {
+    "id": 409,
+    "offset": 99840,
+    "max_length": 14,
+    "original": "Complete Armor",
+    "translation": ""
+  },
+  {
+    "id": 410,
+    "offset": 100000,
+    "max_length": 23,
+    "original": "The ultimate platemail.",
+    "translation": ""
+  },
+  {
+    "id": 411,
+    "offset": 100256,
+    "max_length": 11,
+    "original": "Minos Armor",
+    "translation": ""
+  },
+  {
+    "id": 412,
+    "offset": 100416,
+    "max_length": 68,
+    "original": "Armor said to have been worn by the giant warrior Minos. Very heavy.",
+    "translation": ""
+  },
+  {
+    "id": 413,
+    "offset": 100672,
+    "max_length": 7,
+    "original": "Reserve",
+    "translation": "Boşta"
+  },
+  {
+    "id": 414,
+    "offset": 101088,
+    "max_length": 7,
+    "original": "Reserve",
+    "translation": "Boşta"
+  },
+  {
+    "id": 415,
+    "offset": 101504,
+    "max_length": 7,
+    "original": "Reserve",
+    "translation": "Boşta"
+  },
+  {
+    "id": 416,
+    "offset": 101920,
+    "max_length": 7,
+    "original": "Reserve",
+    "translation": "Boşta"
+  },
+  {
+    "id": 417,
+    "offset": 102336,
+    "max_length": 7,
+    "original": "Reserve",
+    "translation": "Boşta"
+  },
+  {
+    "id": 418,
+    "offset": 102752,
+    "max_length": 7,
+    "original": "Reserve",
+    "translation": "Boşta"
+  },
+  {
+    "id": 419,
+    "offset": 103168,
+    "max_length": 7,
+    "original": "Reserve",
+    "translation": "Boşta"
+  },
+  {
+    "id": 420,
+    "offset": 103584,
+    "max_length": 7,
+    "original": "Reserve",
+    "translation": "Boşta"
+  },
+  {
+    "id": 421,
+    "offset": 104000,
+    "max_length": 7,
+    "original": "Reserve",
+    "translation": "Boşta"
+  },
+  {
+    "id": 422,
+    "offset": 104416,
+    "max_length": 7,
+    "original": "Reserve",
+    "translation": "Boşta"
+  },
+  {
+    "id": 423,
+    "offset": 104832,
+    "max_length": 7,
+    "original": "Reserve",
+    "translation": "Boşta"
+  },
+  {
+    "id": 424,
+    "offset": 105248,
+    "max_length": 7,
+    "original": "Reserve",
+    "translation": "Boşta"
+  },
+  {
+    "id": 425,
+    "offset": 105664,
+    "max_length": 7,
+    "original": "Reserve",
+    "translation": "Boşta"
+  },
+  {
+    "id": 426,
+    "offset": 106080,
+    "max_length": 5,
+    "original": "Beret",
+    "translation": ""
+  },
+  {
+    "id": 427,
+    "offset": 106240,
+    "max_length": 28,
+    "original": "A hat often worn by artists.",
+    "translation": ""
+  },
+  {
+    "id": 428,
+    "offset": 106496,
+    "max_length": 9,
+    "original": "Red Beret",
+    "translation": ""
+  },
+  {
+    "id": 429,
+    "offset": 106656,
+    "max_length": 31,
+    "original": "A beret worn by a special army.",
+    "translation": ""
+  },
+  {
+    "id": 430,
+    "offset": 106912,
+    "max_length": 12,
+    "original": "Triangle Hat",
+    "translation": ""
+  },
+  {
+    "id": 431,
+    "offset": 107072,
+    "max_length": 24,
+    "original": "A typical hat for mages.",
+    "translation": ""
+  },
+  {
+    "id": 432,
+    "offset": 107328,
+    "max_length": 11,
+    "original": "Leather Hat",
+    "translation": ""
+  },
+  {
+    "id": 433,
+    "offset": 107488,
+    "max_length": 22,
+    "original": "A hat made of leather.",
+    "translation": ""
+  },
+  {
+    "id": 434,
+    "offset": 107744,
+    "max_length": 6,
+    "original": "Sallet",
+    "translation": ""
+  },
+  {
+    "id": 435,
+    "offset": 107904,
+    "max_length": 59,
+    "original": "A steel helmet with exposure to the lower half of the face.",
+    "translation": ""
+  },
+  {
+    "id": 436,
+    "offset": 108160,
+    "max_length": 4,
+    "original": "Helm",
+    "translation": ""
+  },
+  {
+    "id": 437,
+    "offset": 108320,
+    "max_length": 41,
+    "original": "A steel helmet shielding the entire head.",
+    "translation": ""
+  },
+  {
+    "id": 438,
+    "offset": 108576,
+    "max_length": 10,
+    "original": "Angel Helm",
+    "translation": ""
+  },
+  {
+    "id": 439,
+    "offset": 108736,
+    "max_length": 29,
+    "original": "A helmet blessed by an angel.",
+    "translation": ""
+  },
+  {
+    "id": 440,
+    "offset": 108992,
+    "max_length": 11,
+    "original": "Winged Helm",
+    "translation": ""
+  },
+  {
+    "id": 441,
+    "offset": 109152,
+    "max_length": 30,
+    "original": "A helmet with a wing ornament.",
+    "translation": ""
+  },
+  {
+    "id": 442,
+    "offset": 109408,
+    "max_length": 16,
+    "original": "Holy King Helmet",
+    "translation": ""
+  },
+  {
+    "id": 443,
+    "offset": 109568,
+    "max_length": 35,
+    "original": "Once used by a legendary holy king.",
+    "translation": ""
+  },
+  {
+    "id": 444,
+    "offset": 109824,
+    "max_length": 19,
+    "original": "Fire Dragon Circlet",
+    "translation": ""
+  },
+  {
+    "id": 445,
+    "offset": 109984,
+    "max_length": 32,
+    "original": "Contains a fire dragon ornament.",
+    "translation": ""
+  },
+  {
+    "id": 446,
+    "offset": 110240,
+    "max_length": 15,
+    "original": "Serpent Circlet",
+    "translation": ""
+  },
+  {
+    "id": 447,
+    "offset": 110400,
+    "max_length": 34,
+    "original": "A circlet with a serpent ornament.",
+    "translation": ""
+  },
+  {
+    "id": 448,
+    "offset": 110656,
+    "max_length": 5,
+    "original": "Crown",
+    "translation": ""
+  },
+  {
+    "id": 449,
+    "offset": 110816,
+    "max_length": 63,
+    "original": "A gorgeous crown that is covered in mixed jewels. Only for men.",
+    "translation": ""
+  },
+  {
+    "id": 450,
+    "offset": 111072,
+    "max_length": 8,
+    "original": "Bandanna",
+    "translation": ""
+  },
+  {
+    "id": 451,
+    "offset": 111232,
+    "max_length": 68,
+    "original": "A headband containing a steel plate sewed onto the forehead section.",
+    "translation": ""
+  },
+  {
+    "id": 452,
+    "offset": 111488,
+    "max_length": 16,
+    "original": "Dark Green Tiara",
+    "translation": ""
+  },
+  {
+    "id": 453,
+    "offset": 111648,
+    "max_length": 36,
+    "original": "A small crown studded with emeralds.",
+    "translation": ""
+  },
+  {
+    "id": 454,
+    "offset": 111904,
+    "max_length": 12,
+    "original": "Holy Circlet",
+    "translation": ""
+  },
+  {
+    "id": 455,
+    "offset": 112064,
+    "max_length": 33,
+    "original": "A circlet used by shrine maidens.",
+    "translation": ""
+  },
+  {
+    "id": 456,
+    "offset": 112320,
+    "max_length": 8,
+    "original": "Earrings",
+    "translation": ""
+  },
+  {
+    "id": 457,
+    "offset": 112480,
+    "max_length": 18,
+    "original": "Ordinary earrings.",
+    "translation": ""
+  },
+  {
+    "id": 458,
+    "offset": 112736,
+    "max_length": 13,
+    "original": "Sage Earrings",
+    "translation": ""
+  },
+  {
+    "id": 459,
+    "offset": 112896,
+    "max_length": 23,
+    "original": "Earrings worn by sages.",
+    "translation": ""
+  },
+  {
+    "id": 460,
+    "offset": 113152,
+    "max_length": 11,
+    "original": "Hannya Mask",
+    "translation": ""
+  },
+  {
+    "id": 461,
+    "offset": 113312,
+    "max_length": 104,
+    "original": "A devil mask from a distant foreign land. Dramatically increases attack in exchange for religious piety.",
+    "translation": ""
+  },
+  {
+    "id": 462,
+    "offset": 113568,
+    "max_length": 10,
+    "original": "Cheekplate",
+    "translation": ""
+  },
+  {
+    "id": 463,
+    "offset": 113728,
+    "max_length": 28,
+    "original": "A cheek guard made of steel.",
+    "translation": ""
+  },
+  {
+    "id": 464,
+    "offset": 113984,
+    "max_length": 12,
+    "original": "Ruby Pendant",
+    "translation": ""
+  },
+  {
+    "id": 465,
+    "offset": 114144,
+    "max_length": 58,
+    "original": "A pendant granted divine protection given by the god Igni.",
+    "translation": ""
+  },
+  {
+    "id": 466,
+    "offset": 114400,
+    "max_length": 11,
+    "original": "Garnet Ring",
+    "translation": ""
+  },
+  {
+    "id": 467,
+    "offset": 114560,
+    "max_length": 77,
+    "original": "A pendant granted divine protection given by the god Terrae, increasing move.",
+    "translation": ""
+  },
+  {
+    "id": 468,
+    "offset": 114816,
+    "max_length": 6,
+    "original": "Locket",
+    "translation": ""
+  },
+  {
+    "id": 469,
+    "offset": 114976,
+    "max_length": 59,
+    "original": "The wearer gets a surge of courage. Gives increased attack.",
+    "translation": ""
+  },
+  {
+    "id": 470,
+    "offset": 115232,
+    "max_length": 14,
+    "original": "Pearl Necklace",
+    "translation": ""
+  },
+  {
+    "id": 471,
+    "offset": 115392,
+    "max_length": 26,
+    "original": "A necklace made of pearls.",
+    "translation": ""
+  },
+  {
+    "id": 472,
+    "offset": 115648,
+    "max_length": 6,
+    "original": "Amulet",
+    "translation": ""
+  },
+  {
+    "id": 473,
+    "offset": 115808,
+    "max_length": 36,
+    "original": "A holy charm. Raises all attributes.",
+    "translation": ""
+  },
+  {
+    "id": 474,
+    "offset": 116064,
+    "max_length": 7,
+    "original": "Misanga",
+    "translation": ""
+  },
+  {
+    "id": 475,
+    "offset": 116224,
+    "max_length": 34,
+    "original": "A good-luck charm. Increases luck.",
+    "translation": ""
+  },
+  {
+    "id": 476,
+    "offset": 116480,
+    "max_length": 15,
+    "original": "Mirage bracelet",
+    "translation": ""
+  },
+  {
+    "id": 477,
+    "offset": 116640,
+    "max_length": 58,
+    "original": "Produces an illusion of the wearer. Gives increased dodge.",
+    "translation": ""
+  },
+  {
+    "id": 478,
+    "offset": 116896,
+    "max_length": 6,
+    "original": "Mantle",
+    "translation": ""
+  },
+  {
+    "id": 479,
+    "offset": 117056,
+    "max_length": 19,
+    "original": "An ordinary mantle.",
+    "translation": ""
+  },
+  {
+    "id": 480,
+    "offset": 117312,
+    "max_length": 11,
+    "original": "Gray Mantle",
+    "translation": ""
+  },
+  {
+    "id": 481,
+    "offset": 117472,
+    "max_length": 30,
+    "original": "A gray mantle. Increases luck.",
+    "translation": ""
+  },
+  {
+    "id": 482,
+    "offset": 117728,
+    "max_length": 7,
+    "original": "Surcoat",
+    "translation": ""
+  },
+  {
+    "id": 483,
+    "offset": 117888,
+    "max_length": 67,
+    "original": "A coat made for protecting from the blaze of the sun. Only for men.",
+    "translation": ""
+  },
+  {
+    "id": 484,
+    "offset": 118144,
+    "max_length": 8,
+    "original": "Labiwing",
+    "translation": ""
+  },
+  {
+    "id": 485,
+    "offset": 118304,
+    "max_length": 23,
+    "original": "Labi can fly with this.",
+    "translation": ""
+  },
+  {
+    "id": 486,
+    "offset": 118560,
+    "max_length": 5,
+    "original": "Glove",
+    "translation": ""
+  },
+  {
+    "id": 487,
+    "offset": 118720,
+    "max_length": 35,
+    "original": "Gloves without the finger sections.",
+    "translation": ""
+  },
+  {
+    "id": 488,
+    "offset": 118976,
+    "max_length": 10,
+    "original": "Ruby Glove",
+    "translation": ""
+  },
+  {
+    "id": 489,
+    "offset": 119136,
+    "max_length": 31,
+    "original": "Gloves with rubies on the back.",
+    "translation": ""
+  },
+  {
+    "id": 490,
+    "offset": 119392,
+    "max_length": 8,
+    "original": "Vambrace",
+    "translation": ""
+  },
+  {
+    "id": 491,
+    "offset": 119552,
+    "max_length": 29,
+    "original": "Protection for the lower arm.",
+    "translation": ""
+  },
+  {
+    "id": 492,
+    "offset": 119808,
+    "max_length": 8,
+    "original": "Gauntlet",
+    "translation": ""
+  },
+  {
+    "id": 493,
+    "offset": 119968,
+    "max_length": 17,
+    "original": "A steel gauntlet.",
+    "translation": ""
+  },
+  {
+    "id": 494,
+    "offset": 120224,
+    "max_length": 16,
+    "original": "Emerald Gauntlet",
+    "translation": ""
+  },
+  {
+    "id": 495,
+    "offset": 120384,
+    "max_length": 36,
+    "original": "Gauntlets with emeralds on the back.",
+    "translation": ""
+  },
+  {
+    "id": 496,
+    "offset": 120640,
+    "max_length": 18,
+    "original": "Holy King Gauntlet",
+    "translation": ""
+  },
+  {
+    "id": 497,
+    "offset": 120800,
+    "max_length": 35,
+    "original": "Once used by a legendary holy king.",
+    "translation": ""
+  },
+  {
+    "id": 498,
+    "offset": 121056,
+    "max_length": 6,
+    "original": "Anklet",
+    "translation": ""
+  },
+  {
+    "id": 499,
+    "offset": 121216,
+    "max_length": 23,
+    "original": "A ring worn on the leg.",
+    "translation": ""
+  },
+  {
+    "id": 500,
+    "offset": 121472,
+    "max_length": 5,
+    "original": "Boots",
+    "translation": ""
+  },
+  {
+    "id": 501,
+    "offset": 121632,
+    "max_length": 22,
+    "original": "Boots made of leather.",
+    "translation": ""
+  },
+  {
+    "id": 502,
+    "offset": 121888,
+    "max_length": 13,
+    "original": "Shinobi Shoes",
+    "translation": ""
+  },
+  {
+    "id": 503,
+    "offset": 122048,
+    "max_length": 41,
+    "original": "Shoes favored by shinobi. Increases move.",
+    "translation": ""
+  },
+  {
+    "id": 504,
+    "offset": 122304,
+    "max_length": 10,
+    "original": "Wing Boots",
+    "translation": ""
+  },
+  {
+    "id": 505,
+    "offset": 122464,
+    "max_length": 58,
+    "original": "Boots that have wings on them which allow faster movement.",
+    "translation": ""
+  },
+  {
+    "id": 506,
+    "offset": 122720,
+    "max_length": 18,
+    "original": "Red Guardian Stone",
+    "translation": ""
+  },
+  {
+    "id": 507,
+    "offset": 122880,
+    "max_length": 57,
+    "original": "A stone that was blessed by the god Igni. Increases EPBR.",
+    "translation": ""
+  },
+  {
+    "id": 508,
+    "offset": 123136,
+    "max_length": 19,
+    "original": "Blue Guardian Stone",
+    "translation": ""
+  },
+  {
+    "id": 509,
+    "offset": 123296,
+    "max_length": 41,
+    "original": "Blessed by the god Aquae. Increases EPBB.",
+    "translation": ""
+  },
+  {
+    "id": 510,
+    "offset": 123552,
+    "max_length": 21,
+    "original": "Yellow Guardian Stone",
+    "translation": ""
+  },
+  {
+    "id": 511,
+    "offset": 123712,
+    "max_length": 57,
+    "original": "Blessed by the god Terrae. The user gains increased EPBY.",
+    "translation": ""
+  },
+  {
+    "id": 512,
+    "offset": 123968,
+    "max_length": 20,
+    "original": "Green Guardian Stone",
+    "translation": ""
+  },
+  {
+    "id": 513,
+    "offset": 124128,
+    "max_length": 57,
+    "original": "Blessed by the god Silvaridae. This stone increases EPBG.",
+    "translation": ""
+  },
+  {
+    "id": 514,
+    "offset": 124384,
+    "max_length": 18,
+    "original": "Purification Stone",
+    "translation": ""
+  },
+  {
+    "id": 515,
+    "offset": 124544,
+    "max_length": 49,
+    "original": "Just carrying it purifies the body. Nulls poison.",
+    "translation": ""
+  },
+  {
+    "id": 516,
+    "offset": 124800,
+    "max_length": 5,
+    "original": "Charm",
+    "translation": ""
+  },
+  {
+    "id": 517,
+    "offset": 124960,
+    "max_length": 52,
+    "original": "Gives protection against paralysis. Nulls paralysis.",
+    "translation": ""
+  },
+  {
+    "id": 518,
+    "offset": 125216,
+    "max_length": 12,
+    "original": "Silver Scarf",
+    "translation": ""
+  },
+  {
+    "id": 519,
+    "offset": 125376,
+    "max_length": 50,
+    "original": "A scarf weaved with silver threads. Nulls silence.",
+    "translation": ""
+  },
+  {
+    "id": 520,
+    "offset": 125632,
+    "max_length": 19,
+    "original": "Permafrost Bracelet",
+    "translation": ""
+  },
+  {
+    "id": 521,
+    "offset": 125792,
+    "max_length": 77,
+    "original": "A bracelet that sends forth a chill which protects against burns. Nulls burn.",
+    "translation": ""
+  },
+  {
+    "id": 522,
+    "offset": 126048,
+    "max_length": 16,
+    "original": "Piko-Piko Hammer",
+    "translation": ""
+  },
+  {
+    "id": 523,
+    "offset": 126208,
+    "max_length": 30,
+    "original": "A toy hammer. Nulls confusion.",
+    "translation": ""
+  },
+  {
+    "id": 524,
+    "offset": 126464,
+    "max_length": 11,
+    "original": "Mom's Anger",
+    "translation": ""
+  },
+  {
+    "id": 525,
+    "offset": 126624,
+    "max_length": 61,
+    "original": "Drowsiness is blown away with Mom's angry voice. Nulls sleep.",
+    "translation": ""
+  },
+  {
+    "id": 526,
+    "offset": 126880,
+    "max_length": 15,
+    "original": "Exorcism Mirror",
+    "translation": ""
+  },
+  {
+    "id": 527,
+    "offset": 127040,
+    "max_length": 42,
+    "original": "A mirror which repels curses. Nulls stone.",
+    "translation": ""
+  },
+  {
+    "id": 528,
+    "offset": 127296,
+    "max_length": 8,
+    "original": "Heat Bag",
+    "translation": ""
+  },
+  {
+    "id": 529,
+    "offset": 127456,
+    "max_length": 48,
+    "original": "Becomes warm after crumpling. Nulls       freeze",
+    "translation": ""
+  },
+  {
+    "id": 530,
+    "offset": 127712,
+    "max_length": 14,
+    "original": "Scapegoat Doll",
+    "translation": ""
+  },
+  {
+    "id": 531,
+    "offset": 127872,
+    "max_length": 58,
+    "original": "Takes an unreasonable blow for you. Nulls unconsciousness.",
+    "translation": ""
+  },
+  {
+    "id": 532,
+    "offset": 128128,
+    "max_length": 16,
+    "original": "White Holy Stone",
+    "translation": ""
+  },
+  {
+    "id": 533,
+    "offset": 128288,
+    "max_length": 56,
+    "original": "A jewel which contains holy powers. Nulls status change.",
+    "translation": ""
+  },
+  {
+    "id": 534,
+    "offset": 128544,
+    "max_length": 12,
+    "original": "Holy Perfume",
+    "translation": ""
+  },
+  {
+    "id": 535,
+    "offset": 128704,
+    "max_length": 57,
+    "original": "Perfume that is made of holy water. Stops random battles.",
+    "translation": ""
+  },
+  {
+    "id": 536,
+    "offset": 128960,
+    "max_length": 11,
+    "original": "Black Flute",
+    "translation": ""
+  },
+  {
+    "id": 537,
+    "offset": 129120,
+    "max_length": 67,
+    "original": "A monster-summoning flute that will cause a random battle to occur.",
+    "translation": ""
+  },
+  {
+    "id": 538,
+    "offset": 129376,
+    "max_length": 7,
+    "original": "Reserve",
+    "translation": "Boşta"
+  },
+  {
+    "id": 539,
+    "offset": 129792,
+    "max_length": 7,
+    "original": "Reserve",
+    "translation": "Boşta"
+  },
+  {
+    "id": 540,
+    "offset": 130208,
+    "max_length": 7,
+    "original": "Reserve",
+    "translation": "Boşta"
+  },
+  {
+    "id": 541,
+    "offset": 130624,
+    "max_length": 7,
+    "original": "Reserve",
+    "translation": "Boşta"
+  },
+  {
+    "id": 542,
+    "offset": 131040,
+    "max_length": 7,
+    "original": "Reserve",
+    "translation": "Boşta"
+  },
+  {
+    "id": 543,
+    "offset": 131456,
+    "max_length": 7,
+    "original": "Reserve",
+    "translation": "Boşta"
+  },
+  {
+    "id": 544,
+    "offset": 131872,
+    "max_length": 7,
+    "original": "Reserve",
+    "translation": "Boşta"
+  },
+  {
+    "id": 545,
+    "offset": 132288,
+    "max_length": 7,
+    "original": "Reserve",
+    "translation": "Boşta"
+  },
+  {
+    "id": 546,
+    "offset": 132704,
+    "max_length": 17,
+    "original": "Stuffed Black Cat",
+    "translation": ""
+  },
+  {
+    "id": 547,
+    "offset": 132864,
+    "max_length": 15,
+    "original": "It really is...",
+    "translation": ""
+  },
+  {
+    "id": 548,
+    "offset": 133120,
+    "max_length": 8,
+    "original": "Old Doll",
+    "translation": ""
+  },
+  {
+    "id": 549,
+    "offset": 133280,
+    "max_length": 40,
+    "original": "An old, wooden doll without any clothes.",
+    "translation": ""
+  },
+  {
+    "id": 550,
+    "offset": 133536,
+    "max_length": 7,
+    "original": "Ocarina",
+    "translation": ""
+  },
+  {
+    "id": 551,
+    "offset": 133696,
+    "max_length": 115,
+    "original": "A typical instrument in the Yellow        Village.                                  Even the tone-deaf can play it.",
+    "translation": ""
+  },
+  {
+    "id": 552,
+    "offset": 133952,
+    "max_length": 9,
+    "original": "Minitotem",
+    "translation": ""
+  },
+  {
+    "id": 553,
+    "offset": 134112,
+    "max_length": 92,
+    "original": "A Yellow Village souvenir.                But, there are no totem poles in the      village.",
+    "translation": ""
+  },
+  {
+    "id": 554,
+    "offset": 134368,
+    "max_length": 5,
+    "original": "Coral",
+    "translation": ""
+  },
+  {
+    "id": 555,
+    "offset": 134528,
+    "max_length": 63,
+    "original": "A typical accessory in the Blue Village.  There are many forms.",
+    "translation": ""
+  },
+  {
+    "id": 556,
+    "offset": 134784,
+    "max_length": 14,
+    "original": "Silver Tumbler",
+    "translation": ""
+  },
+  {
+    "id": 557,
+    "offset": 134944,
+    "max_length": 106,
+    "original": "Used in the Blue Village.                 Each one is hand-made,                    showing craftsmanship.",
+    "translation": ""
+  },
+  {
+    "id": 558,
+    "offset": 135200,
+    "max_length": 10,
+    "original": "Wall Clock",
+    "translation": ""
+  },
+  {
+    "id": 559,
+    "offset": 135360,
+    "max_length": 40,
+    "original": "A wall clock that looks like an antique.",
+    "translation": ""
+  },
+  {
+    "id": 560,
+    "offset": 135616,
+    "max_length": 6,
+    "original": "Wreath",
+    "translation": ""
+  },
+  {
+    "id": 561,
+    "offset": 135776,
+    "max_length": 30,
+    "original": "It seems to be Saia's taste...",
+    "translation": ""
+  },
+  {
+    "id": 562,
+    "offset": 136032,
+    "max_length": 17,
+    "original": "Boar Wood Carving",
+    "translation": ""
+  },
+  {
+    "id": 563,
+    "offset": 136192,
+    "max_length": 28,
+    "original": "Silvaridae's No. 1 souvenir.",
+    "translation": ""
+  },
+  {
+    "id": 564,
+    "offset": 136448,
+    "max_length": 13,
+    "original": "Pearl Hairpin",
+    "translation": ""
+  },
+  {
+    "id": 565,
+    "offset": 136608,
+    "max_length": 65,
+    "original": "A rare accessory within Cailun.           Stabbing is prohibited.",
+    "translation": ""
+  },
+  {
+    "id": 566,
+    "offset": 136864,
+    "max_length": 8,
+    "original": "Sea Flag",
+    "translation": ""
+  },
+  {
+    "id": 567,
+    "offset": 137024,
+    "max_length": 56,
+    "original": "Cailun fishermen pray for safety and a bigcatch on this.",
+    "translation": ""
+  },
+  {
+    "id": 568,
+    "offset": 137280,
+    "max_length": 17,
+    "original": "Fish-Shaped Plate",
+    "translation": ""
+  },
+  {
+    "id": 569,
+    "offset": 137440,
+    "max_length": 62,
+    "original": "A large plate shaped like a fish made out of light, hard wood.",
+    "translation": ""
+  },
+  {
+    "id": 570,
+    "offset": 137696,
+    "max_length": 3,
+    "original": "Pot",
+    "translation": ""
+  },
+  {
+    "id": 571,
+    "offset": 137856,
+    "max_length": 14,
+    "original": "A ceramic pot.",
+    "translation": ""
+  },
+  {
+    "id": 572,
+    "offset": 138112,
+    "max_length": 14,
+    "original": "Stuffed Mogpon",
+    "translation": ""
+  },
+  {
+    "id": 573,
+    "offset": 138272,
+    "max_length": 49,
+    "original": "A stuffed animal toy of Barnia's symbol,  Mogpon.",
+    "translation": ""
+  },
+  {
+    "id": 574,
+    "offset": 138528,
+    "max_length": 16,
+    "original": "Fountain Diorama",
+    "translation": ""
+  },
+  {
+    "id": 575,
+    "offset": 138688,
+    "max_length": 121,
+    "original": "A miniature of Selria's water fountain    plaza.                                    An elaborate item, but breaks easily.",
+    "translation": ""
+  },
+  {
+    "id": 576,
+    "offset": 138944,
+    "max_length": 18,
+    "original": "Black Wooden Sword",
+    "translation": ""
+  },
+  {
+    "id": 577,
+    "offset": 139104,
+    "max_length": 24,
+    "original": "Selria's major souvenir.",
+    "translation": ""
+  },
+  {
+    "id": 578,
+    "offset": 139360,
+    "max_length": 7,
+    "original": "Pennant",
+    "translation": ""
+  },
+  {
+    "id": 579,
+    "offset": 139520,
+    "max_length": 34,
+    "original": "A small, triangle-shaped tapestry.",
+    "translation": ""
+  },
+  {
+    "id": 580,
+    "offset": 139776,
+    "max_length": 12,
+    "original": "Rabbit Plate",
+    "translation": ""
+  },
+  {
+    "id": 581,
+    "offset": 139936,
+    "max_length": 71,
+    "original": "A plate possessed by a legendary rabbit   that lives at the hot spring.",
+    "translation": ""
+  },
+  {
+    "id": 582,
+    "offset": 140192,
+    "max_length": 9,
+    "original": "Oiso Doll",
+    "translation": ""
+  },
+  {
+    "id": 583,
+    "offset": 140352,
+    "max_length": 83,
+    "original": "A doll of the store owner.                It is actually a doll to take your place.",
+    "translation": ""
+  },
+  {
+    "id": 584,
+    "offset": 140608,
+    "max_length": 5,
+    "original": "Box X",
+    "translation": ""
+  },
+  {
+    "id": 585,
+    "offset": 140768,
+    "max_length": 125,
+    "original": "A black box with a cheap-looking jewel in the center.                               It seems to have come from another world.",
+    "translation": ""
+  },
+  {
+    "id": 586,
+    "offset": 141024,
+    "max_length": 12,
+    "original": "Grenade Pine",
+    "translation": ""
+  },
+  {
+    "id": 587,
+    "offset": 141184,
+    "max_length": 7,
+    "original": "Bonsai.",
+    "translation": ""
+  },
+  {
+    "id": 588,
+    "offset": 141440,
+    "max_length": 14,
+    "original": "Mermaid Statue",
+    "translation": ""
+  },
+  {
+    "id": 589,
+    "offset": 141600,
+    "max_length": 52,
+    "original": "A glass statue of Shifa.                  1.5x size.",
+    "translation": ""
+  },
+  {
+    "id": 590,
+    "offset": 141856,
+    "max_length": 10,
+    "original": "Gantz Doll",
+    "translation": ""
+  },
+  {
+    "id": 591,
+    "offset": 142016,
+    "max_length": 40,
+    "original": "A stone golem doll that Lady Aisha made.",
+    "translation": ""
+  },
+  {
+    "id": 592,
+    "offset": 142272,
+    "max_length": 11,
+    "original": "Victor Doll",
+    "translation": ""
+  },
+  {
+    "id": 593,
+    "offset": 142432,
+    "max_length": 38,
+    "original": "A mud golem doll that Lady Aisha made.",
+    "translation": ""
+  },
+  {
+    "id": 594,
+    "offset": 142688,
+    "max_length": 12,
+    "original": "Clemens Doll",
+    "translation": ""
+  },
+  {
+    "id": 595,
+    "offset": 142848,
+    "max_length": 39,
+    "original": "A wood golem doll that Lady Aisha made.",
+    "translation": ""
+  },
+  {
+    "id": 596,
+    "offset": 143104,
+    "max_length": 11,
+    "original": "Alfred Doll",
+    "translation": ""
+  },
+  {
+    "id": 597,
+    "offset": 143264,
+    "max_length": 39,
+    "original": "A lava golem doll that Lady Aisha made.",
+    "translation": ""
+  },
+  {
+    "id": 598,
+    "offset": 143520,
+    "max_length": 12,
+    "original": "Shikata Doll",
+    "translation": ""
+  },
+  {
+    "id": 599,
+    "offset": 143680,
+    "max_length": 60,
+    "original": "The owner of the First Manpukudou Store.  A doll of Shikata.",
+    "translation": ""
+  },
+  {
+    "id": 600,
+    "offset": 143936,
+    "max_length": 19,
+    "original": "Battler Banzai Doll",
+    "translation": ""
+  },
+  {
+    "id": 601,
+    "offset": 144096,
+    "max_length": 67,
+    "original": "The owner of the Second Manpukudou Store. A doll of Battler Banzai.",
+    "translation": ""
+  },
+  {
+    "id": 602,
+    "offset": 144352,
+    "max_length": 13,
+    "original": "Takanobu Doll",
+    "translation": ""
+  },
+  {
+    "id": 603,
+    "offset": 144512,
+    "max_length": 61,
+    "original": "The owner of the Third Manpukudou Store.  A doll of Takanobu.",
+    "translation": ""
+  },
+  {
+    "id": 604,
+    "offset": 144768,
+    "max_length": 8,
+    "original": "Dom Doll",
+    "translation": ""
+  },
+  {
+    "id": 605,
+    "offset": 144928,
+    "max_length": 56,
+    "original": "The owner of the Fourth Manpukudou Store. A doll of Dom.",
+    "translation": ""
+  },
+  {
+    "id": 606,
+    "offset": 145184,
+    "max_length": 11,
+    "original": "Afros Dolls",
+    "translation": ""
+  },
+  {
+    "id": 607,
+    "offset": 145344,
+    "max_length": 61,
+    "original": "The clerks of the Fifth Manpukudou Store. Dolls of the Afros.",
+    "translation": ""
+  },
+  {
+    "id": 608,
+    "offset": 145600,
+    "max_length": 7,
+    "original": "Reserve",
+    "translation": "Boşta"
+  },
+  {
+    "id": 609,
+    "offset": 146016,
+    "max_length": 7,
+    "original": "Reserve",
+    "translation": "Boşta"
+  },
+  {
+    "id": 610,
+    "offset": 146432,
+    "max_length": 7,
+    "original": "Reserve",
+    "translation": "Boşta"
+  },
+  {
+    "id": 611,
+    "offset": 146848,
+    "max_length": 7,
+    "original": "Reserve",
+    "translation": "Boşta"
+  },
+  {
+    "id": 612,
+    "offset": 147264,
+    "max_length": 7,
+    "original": "Reserve",
+    "translation": "Boşta"
+  },
+  {
+    "id": 613,
+    "offset": 147680,
+    "max_length": 7,
+    "original": "Reserve",
+    "translation": "Boşta"
+  },
+  {
+    "id": 614,
+    "offset": 148096,
+    "max_length": 7,
+    "original": "Reserve",
+    "translation": "Boşta"
+  },
+  {
+    "id": 615,
+    "offset": 148512,
+    "max_length": 7,
+    "original": "Reserve",
+    "translation": "Boşta"
+  },
+  {
+    "id": 616,
+    "offset": 149344,
+    "max_length": 18,
+    "original": "Black Dragon Flute",
+    "translation": ""
+  },
+  {
+    "id": 617,
+    "offset": 149760,
+    "max_length": 14,
+    "original": "Aisha's Letter",
+    "translation": ""
+  },
+  {
+    "id": 618,
+    "offset": 150176,
+    "max_length": 11,
+    "original": "Dragon Drum",
+    "translation": ""
+  },
+  {
+    "id": 619,
+    "offset": 150592,
+    "max_length": 14,
+    "original": "Aisha's Letter",
+    "translation": ""
+  },
+  {
+    "id": 620,
+    "offset": 151008,
+    "max_length": 8,
+    "original": "Mog Book",
+    "translation": ""
+  },
+  {
+    "id": 621,
+    "offset": 151424,
+    "max_length": 10,
+    "original": "Invitation",
+    "translation": ""
+  }
+]
