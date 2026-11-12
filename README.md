@@ -33,6 +33,34 @@ replaced automatically. Back up the current game data before testing it in
 game. This does not patch the executable, remove its text limits, or change
 the rendering color depth.
 
+## Using existing DAT field capacity
+
+The `--dat-field-capacities` option uses verified existing text fields in
+`item.dat`, `magic.dat`, `object.dat`, and `tech.dat`. Other files keep the
+original-string-length limit. These limits are encoded bytes, excluding the
+NUL terminator:
+
+| File | Text field | Maximum bytes |
+| --- | --- | ---: |
+| item.dat | name / description | 31 / 255 |
+| magic.dat | name / description | 15 / 255 |
+| object.dat | character name / class | 31 / 15 |
+| tech.dat | description | 255 |
+
+This mode allows descriptions longer than the three-line display and warns
+when text may be hidden. It preserves the `item.dat` special marker names as
+described above. It is not unlimited text support or an executable patch.
+
+Compile to a separate folder using unchanged original DAT files:
+
+```powershell
+python "Localization Tools\fstool\fstool.py" dat compile --src "Exported Data\Dat\Original" --json "Exported Data\Dat" --out "Exported Data\Dat\dat-test" --dat-field-capacities
+```
+
+Back up the active game data before testing the output in-game. Do not use
+previously compiled DAT files as the source; the compiler checks source text
+and refuses unsafe field expansions.
+
 ## Display compatibility
 
 The game folder includes [cnc-ddraw v7.1.0.0](https://github.com/FunkyFr3sh/cnc-ddraw/releases/tag/v7.1.0.0),

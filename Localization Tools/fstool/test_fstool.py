@@ -156,5 +156,92 @@ class ItemFieldCapacityTests(unittest.TestCase):
                 self.assertEqual(output is None, bool(expected_errors))
 
 
+class DatFieldCapacityTests(unittest.TestCase):
+    def test_existing_fields_accept_longer_translations_and_preserve_records(self):
+        examples = [
+            ("magic", 300, 44, 255),
+            ("object", 276, 0, 31),
+            ("object", 276, 32, 15),
+            ("tech", 260, 0, 255),
+            ("item", 416, 160, 255),
+        ]
+        for name, size, offset, limit in examples:
+            with self.subTest(name=name, offset=offset), tempfile.TemporaryDirectory() as temp:
+                root = Path(temp)
+                src, translations, output = root / "src", root / "json", root / "out"
+                src.mkdir()
+                translations.mkdir()
+                raw = bytearray(size)
+                raw[offset:offset + 5] = b"Text\0"
+                if offset + limit + 1 < size:
+                    raw[offset + limit + 1] = 9
+                (src / f"{name}.dat").write_bytes(raw)
+                entry = {"id": 1, "offset": offset, "max_length": 4,
+                         "original": "Text", "translation": "X" * limit}
+                (translations / f"{name}.json").write_text(json.dumps([entry]), encoding="utf-8")
+                with contextlib.redirect_stdout(io.StringIO()):
+                    errors = fstool.dat_compile(src, translations, output, dat_field_capacities=True)
+                self.assertEqual(errors, 0)
+                result = (output / f"{name}.dat").read_bytes()
+                self.assertEqual(result[:offset], raw[:offset])
+                self.assertEqual(result[offset:offset + limit + 1], b"X" * limit + b"\0")
+                self.assertEqual(result[offset + limit + 1:], raw[offset + limit + 1:])
+                entry["translation"] += "X"
+                (translations / f"{name}.json").write_text(json.dumps([entry]), encoding="utf-8")
+                with contextlib.redirect_stdout(io.StringIO()):
+                    errors = fstool.dat_compile(src, translations, root / "overflow", dat_field_capacities=True)
+                self.assertEqual(errors, 1)
+                self.assertFalse((root / "overflow" / f"{name}.dat").exists())
+
+    def test_magic_name_limit_respects_sixteen_byte_destination(self):
+        self.assertEqual(fstool.DAT_TEXT_FIELDS["magic.dat"][1][0], 15)
+
+    def test_invalid_inputs_are_not_written(self):
+        cases = [
+            ("mismatch", 44, "Wrong", "Longer", False),
+            ("occupied", 44, "Text", "Longer", True),
+            ("invalid offset", 45, "ext", "Longer", False),
+            ("nul", 44, "Text", "New\0value", False),
+        ]
+        for label, offset, original, translation, occupied in cases:
+            with self.subTest(case=label), tempfile.TemporaryDirectory() as temp:
+                root = Path(temp)
+                (root / "src").mkdir()
+                (root / "json").mkdir()
+                data = bytearray(300)
+                data[44:49] = b"Text\0"
+                if occupied:
+                    data[50] = 1
+                (root / "src" / "magic.dat").write_bytes(data)
+                entry = {"id": 1, "offset": offset, "max_length": len(original),
+                         "original": original, "translation": translation}
+                (root / "json" / "magic.json").write_text(json.dumps([entry]), encoding="utf-8")
+                with contextlib.redirect_stdout(io.StringIO()):
+                    errors = fstool.dat_compile(
+                        root / "src", root / "json", root / "out", dat_field_capacities=True
+                    )
+                self.assertEqual(errors, 1)
+                self.assertFalse((root / "out" / "magic.dat").exists())
+
+    def test_long_description_reports_possible_clipping(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            (root / "src").mkdir()
+            (root / "json").mkdir()
+            data = bytearray(260)
+            data[:5] = b"Text\0"
+            (root / "src" / "tech.dat").write_bytes(data)
+            entry = {"id": 1, "offset": 0, "max_length": 4,
+                     "original": "Text", "translation": "X" * 127}
+            (root / "json" / "tech.json").write_text(json.dumps([entry]), encoding="utf-8")
+            output = io.StringIO()
+            with contextlib.redirect_stdout(output):
+                errors = fstool.dat_compile(
+                    root / "src", root / "json", root / "out", dat_field_capacities=True
+                )
+            self.assertEqual(errors, 0)
+            self.assertIn("[DAT CLIPPED]", output.getvalue())
+
+
 if __name__ == "__main__":
     unittest.main()

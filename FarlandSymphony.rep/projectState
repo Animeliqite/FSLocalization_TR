@@ -3,14 +3,6 @@
     <PROJECT_DATA_XML_NAME NAME="DISPLAY_DATA">
         <SAVE_STATE>
             <ARRAY NAME="EXPANDED_PATHS" TYPE="string">
-                <A VALUE="FarlandSymphony:C:Users:Pc:Documents:GameDev:Projects:FSLocalization:" />
-                <A VALUE="FarlandSymphony:C:Users:" />
-                <A VALUE="FarlandSymphony:C:Users:Pc:Documents:" />
-                <A VALUE="FarlandSymphony:C:Users:Pc:Documents:GameDev:" />
-                <A VALUE="FarlandSymphony:C:Users:Pc:Documents:GameDev:Projects:FSLocalization:Farland Symphony:" />
-                <A VALUE="FarlandSymphony:C:" />
-                <A VALUE="FarlandSymphony:C:Users:Pc:" />
-                <A VALUE="FarlandSymphony:C:Users:Pc:Documents:GameDev:Projects:" />
                 <A VALUE="FarlandSymphony:" />
             </ARRAY>
             <STATE NAME="SHOW_TABLE" TYPE="boolean" VALUE="false" />

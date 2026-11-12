@@ -4,7 +4,7 @@ usage:
   python fstool.py scr export  [--src DIR] [--out DIR]
   python fstool.py scr compile [--src DIR] [--json DIR] [--out DIR]
   python fstool.py dat export  [--src DIR_OR_FILE] [--out DIR]
-  python fstool.py dat compile [--src DIR] [--json DIR_OR_FILE] [--out DIR] [--item-field-capacities]
+  python fstool.py dat compile [--src DIR] [--json DIR_OR_FILE] [--out DIR] [--dat-field-capacities]
 
 Defaults are relative to "Farland Symphony": Script/Data -> Export/Script|Dat.
 """
@@ -36,6 +36,13 @@ FONT_DATS = {"fnt12x12.dat", "fnt16x16.dat", "fnt18x18.dat", "fnt20x20.dat"}
 DAT_TEXT_MIN_LEN = 3
 ITEM_RECORD_SIZE = 416
 ITEM_TEXT_LIMITS = {0: 31, 160: 126}
+DAT_TEXT_FIELDS = {
+    "item.dat": (416, {0: 31, 160: 255}),
+    "magic.dat": (300, {0: 15, 44: 255}),
+    "object.dat": (276, {0: 31, 32: 15}),
+    "tech.dat": (260, {0: 255}),
+}
+DAT_DESCRIPTION_FIELDS = {("item.dat", 160), ("magic.dat", 44), ("tech.dat", 0)}
 
 
 def encode_game_text(value, encoding="cp932"):
@@ -272,26 +279,26 @@ def dat_export(src, out):
         print(f"[DAT EXPORT] {p.name}: {len(entries)} strings")
 
 
-def item_translation_limit(raw, entry, seen_offsets):
+def dat_translation_limit(raw, entry, seen_offsets, record_size, fields):
     offset = entry["offset"]
     original_length = entry["max_length"]
     if not isinstance(offset, int) or isinstance(offset, bool) or offset < 0:
-        raise ValueError("invalid item offset")
+        raise ValueError("invalid text offset")
     if not isinstance(original_length, int) or isinstance(original_length, bool) or original_length < 0:
         raise ValueError("invalid original length")
-    if len(raw) % ITEM_RECORD_SIZE:
-        raise ValueError("item.dat is not a whole number of 416-byte records")
-    limit = ITEM_TEXT_LIMITS.get(offset % ITEM_RECORD_SIZE)
-    if limit is None or offset + ITEM_RECORD_SIZE - offset % ITEM_RECORD_SIZE > len(raw):
-        raise ValueError("offset is not an item name or description field")
+    if len(raw) % record_size:
+        raise ValueError(f"file is not a whole number of {record_size}-byte records")
+    limit = fields.get(offset % record_size)
+    if limit is None or offset + record_size - offset % record_size > len(raw):
+        raise ValueError("offset is not a supported text field")
     if offset in seen_offsets:
-        raise ValueError("duplicate item field offset")
+        raise ValueError("duplicate text field offset")
     seen_offsets.add(offset)
     if original_length > limit:
-        raise ValueError("original length exceeds the supported item field limit")
+        raise ValueError("original length exceeds the supported text field limit")
     end = offset + original_length
     if raw[end] != 0 or decode_game_text(raw[offset:end]) != entry.get("original"):
-        raise ValueError("original text does not match the source item.dat")
+        raise ValueError("original text does not match the source DAT")
     return limit
 
 
@@ -303,7 +310,7 @@ def item_description_lines(encoded):
     return sum(max(1, (len(line) + 41) // 42) for line in encoded.split(b"\\n"))
 
 
-def dat_compile(src, json_dir, out, item_field_capacities=False):
+def dat_compile(src, json_dir, out, item_field_capacities=False, dat_field_capacities=False):
     if json_dir.is_file():
         json_paths = [json_dir]
     elif json_dir.is_dir():
@@ -318,9 +325,14 @@ def dat_compile(src, json_dir, out, item_field_capacities=False):
         raw = bytearray(original.read_bytes())
         entries = json.loads(jp.read_text(encoding="utf-8"))
         file_errors = 0
-        item_fields = item_field_capacities and original.name.lower() == "item.dat"
+        name = original.name.lower()
+        item_fields = (item_field_capacities or dat_field_capacities) and name == "item.dat"
+        field_layout = DAT_TEXT_FIELDS.get(name) if dat_field_capacities else None
+        if item_fields and not dat_field_capacities:
+            field_layout = (ITEM_RECORD_SIZE, ITEM_TEXT_LIMITS)
         seen_offsets = set()
         skipped_markers = 0
+        clipped_descriptions = 0
 
         for e in entries:
             translation = e.get("translation", "")
@@ -328,16 +340,20 @@ def dat_compile(src, json_dir, out, item_field_capacities=False):
                 continue
             offset, limit = e["offset"], e["max_length"]
             encoded = encode_game_text(translation, "cp1254")
-            if item_fields:
+            if field_layout:
                 try:
-                    limit = item_translation_limit(raw, e, seen_offsets)
+                    record_size, fields = field_layout
+                    limit = dat_translation_limit(raw, e, seen_offsets, record_size, fields)
                     if b"\x00" in encoded:
                         raise ValueError("translation contains a NUL byte")
                     if b"\n" in encoded or b"\r" in encoded:
                         raise ValueError("use the literal sequence \\n for line breaks")
-                    if offset % ITEM_RECORD_SIZE == 160 and item_description_lines(encoded) > 3:
+                    is_description = (name, offset % record_size) in DAT_DESCRIPTION_FIELDS
+                    if item_fields and not dat_field_capacities and is_description and item_description_lines(encoded) > 3:
                         raise ValueError("description exceeds the three-line display")
-                    if offset % ITEM_RECORD_SIZE == 0:
+                    if dat_field_capacities and is_description and item_description_lines(encoded) > 3:
+                        clipped_descriptions += 1
+                    if item_fields and offset % record_size == 0:
                         original_bytes = bytes(raw[offset:offset + e["max_length"]])
                         if is_item_marker(original_bytes) and encoded != original_bytes:
                             skipped_markers += 1
@@ -357,13 +373,16 @@ def dat_compile(src, json_dir, out, item_field_capacities=False):
                       f"{len(encoded)} > {limit} bytes: {translation!r}")
                 file_errors += 1
                 continue
-            write_length = max(e["max_length"], len(encoded)) if item_fields else limit
+            write_length = max(e["max_length"], len(encoded)) if field_layout else limit
             raw[offset:offset + write_length] = encoded.ljust(write_length, b"\x00")
 
         errors += file_errors
         if skipped_markers:
             print(f"[DAT RESERVED] {jp.name}: preserved {skipped_markers} special item "
                   "name(s); their translations were not applied")
+        if clipped_descriptions:
+            print(f"[DAT CLIPPED] {jp.name}: {clipped_descriptions} description(s) may "
+                  "exceed the three-line display")
         if file_errors:
             print(f"[DAT SKIP] {jp.name}: {file_errors} overflowing string(s); not written")
             continue
@@ -386,9 +405,13 @@ def main():
     parser.add_argument("--out", type=Path, help="output folder")
     parser.add_argument("--item-field-capacities", action="store_true",
                         help="use existing item.dat field capacity when compiling DAT JSON")
+    parser.add_argument("--dat-field-capacities", action="store_true",
+                        help="use existing item, magic, object and tech DAT field capacities")
     args = parser.parse_args()
-    if args.item_field_capacities and (args.kind != "dat" or args.action != "compile"):
-        parser.error("--item-field-capacities requires dat compile")
+    if (args.item_field_capacities or args.dat_field_capacities) and (args.kind != "dat" or args.action != "compile"):
+        parser.error("field-capacity options require dat compile")
+    if args.item_field_capacities and args.dat_field_capacities:
+        parser.error("choose only one field-capacity option")
 
     sub = "Script" if args.kind == "scr" else "Data"
     export_dir = GAME_DIR / "Export" / ("Script" if args.kind == "scr" else "Dat")
@@ -403,7 +426,8 @@ def main():
     if args.kind == "scr":
         scr_compile(src, json_dir, out)
         return 0
-    return 1 if dat_compile(src, json_dir, out, args.item_field_capacities) else 0
+    return 1 if dat_compile(src, json_dir, out, args.item_field_capacities,
+                            args.dat_field_capacities) else 0
 
 
 if __name__ == "__main__":
