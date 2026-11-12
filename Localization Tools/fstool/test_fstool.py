@@ -1,11 +1,72 @@
 import contextlib
 import io
 import json
+import struct
 import tempfile
 import unittest
 from pathlib import Path
 
 import fstool
+
+
+class ScrSourceValidationTests(unittest.TestCase):
+    def test_relocates_forward_and_backward_script_jumps(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            payload = b"\x81\x67Hello\x81\x68"
+            dialogue = fstool.SCR_OPCODE + struct.pack("<I", len(payload)) + payload
+            original_target = 7 + len(dialogue)
+            source_data = (b"\x02\x13\x00" + struct.pack("<I", original_target)
+                           + dialogue + b"\x02\x0f\x00" + struct.pack("<I", 0))
+            source = root / "scene.scr"
+            source.write_bytes(source_data)
+            dialogues = root / "dialogues.json"
+            dialogues.write_text(json.dumps([{
+                "opcode_offset": "0x7", "translation": "Longer translation"
+            }]), encoding="utf-8")
+            output = root / "output.scr"
+            with contextlib.redirect_stdout(io.StringIO()):
+                fstool.rebuild_scr(source, dialogues, output)
+            result = output.read_bytes()
+            target = struct.unpack_from("<I", result, 3)[0]
+            self.assertEqual(target, original_target + len("Longer translation") - len("Hello"))
+            self.assertEqual(result[target:target + 3], b"\x02\x0f\x00")
+            self.assertEqual(struct.unpack_from("<I", result, target + 3)[0], 0)
+
+    def test_rejects_mismatched_dialogue_offset_without_writing_output(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            source = root / "scene.scr"
+            source.write_bytes(b"not a matching script")
+            dialogues = root / "dialogues.json"
+            dialogues.write_text(json.dumps([{"opcode_offset": "0x0"}]), encoding="utf-8")
+            output = root / "output.scr"
+            with self.assertRaisesRegex(ValueError, "dialogue offsets do not match"):
+                fstool.rebuild_scr(source, dialogues, output)
+            self.assertFalse(output.exists())
+
+    def test_batch_skips_mismatched_script_and_compiles_next(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            source = root / "src"
+            dialogues = root / "json"
+            output = root / "out"
+            source.mkdir()
+            dialogues.mkdir()
+            output.mkdir()
+            (source / "a.scr").write_bytes(b"not a matching script")
+            (source / "b.scr").write_bytes(b"valid script")
+            (dialogues / "a_dialogues.json").write_text(
+                json.dumps([{"opcode_offset": "0x0"}]), encoding="utf-8"
+            )
+            (dialogues / "b_dialogues.json").write_text("[]", encoding="utf-8")
+            (output / "a.scr").write_bytes(b"existing output")
+            log = io.StringIO()
+            with contextlib.redirect_stdout(log):
+                fstool.scr_compile(source, dialogues, output)
+            self.assertIn("[SCR SKIP]", log.getvalue())
+            self.assertEqual((output / "a.scr").read_bytes(), b"existing output")
+            self.assertEqual((output / "b.scr").read_bytes(), b"valid script")
 
 
 class ItemFieldCapacityTests(unittest.TestCase):

@@ -67,6 +67,10 @@ def write_json(path, data):
 
 # --------------------------------------------------------------------- SCR
 
+class ScrSourceMismatchError(ValueError):
+    pass
+
+
 def extract_dialogues(scr_path, output_json):
     data = Path(scr_path).read_bytes()
     dialogues = []
@@ -131,15 +135,26 @@ def rebuild_scr(original_scr_path, json_path, output_scr_path, encoding="cp932")
 
     new_data = bytearray()
     last_pos = 0
+    code_ranges = []
+    payload_ranges = []
+    size_changes = []
     diag_map = {int(d["opcode_offset"], 16): d for d in dialogues}
+    invalid_offsets = [pos for pos in diag_map if data[pos:pos + 4] != SCR_OPCODE]
+    if invalid_offsets:
+        raise ScrSourceMismatchError(
+            f"{json_path}: {len(invalid_offsets)} dialogue offsets do not match "
+            f"{original_scr_path}; use the original script used for export"
+        )
 
     offset = 0
     while True:
         pos = data.find(SCR_OPCODE, offset)
         if pos == -1:
+            code_ranges.append((last_pos, len(data)))
             new_data.extend(data[last_pos:])
             break
 
+        code_ranges.append((last_pos, pos))
         new_data.extend(data[last_pos:pos])
 
         length_offset = pos + 4
@@ -147,6 +162,7 @@ def rebuild_scr(original_scr_path, json_path, output_scr_path, encoding="cp932")
         payload_start = length_offset + 4
         payload_end = payload_start + block_len
         payload = data[payload_start:payload_end]
+        payload_ranges.append((payload_start, payload_end))
 
         if pos in diag_map:
             entry = diag_map[pos]
@@ -190,9 +206,23 @@ def rebuild_scr(original_scr_path, json_path, output_scr_path, encoding="cp932")
         new_data.extend(SCR_OPCODE)
         new_data.extend(struct.pack("<I", len(new_payload)))
         new_data.extend(new_payload)
+        if len(new_payload) != block_len:
+            size_changes.append((payload_end, len(new_payload) - block_len))
 
         last_pos = payload_end
         offset = pos + 4
+
+    def relocated(position):
+        return position + sum(change for end, change in size_changes if end <= position)
+
+    for start, end in code_ranges:
+        for opcode in (b"\x02\x0f\x00", b"\x02\x13\x00"):
+            pos = data.find(opcode, start, end)
+            while pos != -1 and pos + 7 <= end:
+                target = struct.unpack_from("<I", data, pos + 3)[0]
+                if target < len(data) and not any(first <= target < last for first, last in payload_ranges):
+                    struct.pack_into("<I", new_data, relocated(pos) + 3, relocated(target))
+                pos = data.find(opcode, pos + 7, end)
 
     out = Path(output_scr_path)
     out.parent.mkdir(parents=True, exist_ok=True)
@@ -218,7 +248,10 @@ def scr_compile(src, json_dir, out):
         if not original.is_file():
             print(f"[SKIP] missing source script: {original}")
             continue
-        rebuild_scr(original, jp, out / f"{name}.scr")
+        try:
+            rebuild_scr(original, jp, out / f"{name}.scr")
+        except ScrSourceMismatchError as exc:
+            print(f"[SCR SKIP] {exc}")
 
 
 # --------------------------------------------------------------------- DAT
