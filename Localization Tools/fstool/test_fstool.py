@@ -1,0 +1,160 @@
+import contextlib
+import io
+import json
+import tempfile
+import unittest
+from pathlib import Path
+
+import fstool
+
+
+class ItemFieldCapacityTests(unittest.TestCase):
+    def setUp(self):
+        self.temp = tempfile.TemporaryDirectory()
+        self.addCleanup(self.temp.cleanup)
+        self.root = Path(self.temp.name)
+        self.src = self.root / "src"
+        self.json_dir = self.root / "json"
+        self.out = self.root / "out"
+        self.src.mkdir()
+        self.json_dir.mkdir()
+        self.record = bytearray(416)
+        self.record[:5] = b"Herb\0"
+        self.record[32:36] = b"\x08\0\0\0"
+        self.record[160:165] = b"Heal\0"
+
+    def compile(self, entries, enabled=True):
+        (self.src / "item.dat").write_bytes(self.record)
+        (self.json_dir / "item.json").write_text(json.dumps(entries), encoding="utf-8")
+        with contextlib.redirect_stdout(io.StringIO()):
+            errors = fstool.dat_compile(
+                self.src, self.json_dir, self.out, item_field_capacities=enabled
+            )
+        output = self.out / "item.dat"
+        return errors, output.read_bytes() if output.exists() else None
+
+    def entry(self, offset, original, translation):
+        return {
+            "id": 1,
+            "offset": offset,
+            "max_length": len(original),
+            "original": original,
+            "translation": translation,
+        }
+
+    def test_expands_name_and_description_without_touching_other_bytes(self):
+        entries = [
+            self.entry(0, "Herb", "N" * 31),
+            self.entry(160, "Heal", "D" * 126),
+        ]
+        errors, output = self.compile(entries)
+        self.assertEqual(errors, 0)
+        self.assertEqual(len(output), len(self.record))
+        self.assertEqual(output[:32], b"N" * 31 + b"\0")
+        self.assertEqual(output[32:160], self.record[32:160])
+        self.assertEqual(output[160:287], b"D" * 126 + b"\0")
+        self.assertEqual(output[287:], self.record[287:])
+
+    def test_rejects_strings_past_each_limit(self):
+        for offset, original, translation in [
+            (0, "Herb", "N" * 32),
+            (160, "Heal", "D" * 127),
+        ]:
+            with self.subTest(offset=offset):
+                errors, output = self.compile([self.entry(offset, original, translation)])
+                self.assertEqual(errors, 1)
+                self.assertIsNone(output)
+
+    def test_default_preserves_original_length_limit(self):
+        errors, output = self.compile([self.entry(0, "Herb", "Herbal")], enabled=False)
+        self.assertEqual(errors, 1)
+        self.assertIsNone(output)
+
+    def test_rejects_mismatched_original_and_occupied_padding(self):
+        errors, output = self.compile([self.entry(0, "Other", "Longer")])
+        self.assertEqual(errors, 1)
+        self.assertIsNone(output)
+        self.record[6] = 1
+        errors, output = self.compile([self.entry(0, "Herb", "Longer")])
+        self.assertEqual(errors, 1)
+        self.assertIsNone(output)
+
+    def test_rejects_invalid_record_offsets_and_embedded_nul(self):
+        for entry in [
+            self.entry(1, "erb", "Name"),
+            self.entry(0, "Herb", "New\0name"),
+        ]:
+            with self.subTest(entry=entry):
+                errors, output = self.compile([entry])
+                self.assertEqual(errors, 1)
+                self.assertIsNone(output)
+
+    def test_single_json_file_and_encoded_turkish_bytes(self):
+        (self.src / "item.dat").write_bytes(self.record)
+        json_path = self.json_dir / "item.json"
+        json_path.write_text(
+            json.dumps([self.entry(0, "Herb", "ç" * 31)]), encoding="utf-8"
+        )
+        with contextlib.redirect_stdout(io.StringIO()):
+            errors = fstool.dat_compile(
+                self.src, json_path, self.out, item_field_capacities=True
+            )
+        self.assertEqual(errors, 0)
+        self.assertEqual((self.out / "item.dat").read_bytes()[:32], b"\xa0" * 31 + b"\0")
+
+    def test_other_dat_files_keep_original_limit(self):
+        (self.src / "magic.dat").write_bytes(self.record)
+        (self.json_dir / "magic.json").write_text(
+            json.dumps([self.entry(0, "Herb", "Herbal")]), encoding="utf-8"
+        )
+        with contextlib.redirect_stdout(io.StringIO()):
+            errors = fstool.dat_compile(
+                self.src, self.json_dir, self.out, item_field_capacities=True
+            )
+        self.assertEqual(errors, 1)
+        self.assertFalse((self.out / "magic.dat").exists())
+
+    def test_preserves_reserved_names_and_reports_skipped_translations(self):
+        for original in ("None", "Reserve", "Reserved placeholder"):
+            with self.subTest(original=original):
+                self.record[:32] = b"\0" * 32
+                self.record[:len(original)] = original.encode("ascii")
+                (self.src / "item.dat").write_bytes(self.record)
+                (self.json_dir / "item.json").write_text(
+                    json.dumps([self.entry(0, original, "Other")]), encoding="utf-8"
+                )
+                output = io.StringIO()
+                with contextlib.redirect_stdout(output):
+                    errors = fstool.dat_compile(
+                        self.src, self.json_dir, self.out, item_field_capacities=True
+                    )
+                self.assertEqual(errors, 0)
+                self.assertEqual((self.out / "item.dat").read_bytes(), self.record)
+                self.assertIn("[DAT RESERVED]", output.getvalue())
+
+    def test_rejects_creating_reserved_names(self):
+        for translation in ("None", "Reserve", "Reserved"):
+            with self.subTest(translation=translation):
+                errors, output = self.compile([self.entry(0, "Herb", translation)])
+                self.assertEqual(errors, 1)
+                self.assertIsNone(output)
+
+    def test_description_line_breaks_respect_three_line_display(self):
+        examples = [
+            ("A" * 40 + "\\n" + "B" * 40 + "\\n" + "C" * 40, 0),
+            ("A" * 40 + "\\n" + "B" * 40 + "\\n" + "C" * 41, 0),
+            ("A" * 10 + "\\n" + "B" * 10 + "\\n" + "C" * 90, 1),
+            ("A" * 10 + "\n" + "B" * 10, 1),
+        ]
+        for translation, expected_errors in examples:
+            with self.subTest(translation=translation):
+                output_path = self.out / "item.dat"
+                if output_path.exists():
+                    output_path.unlink()
+                errors, output = self.compile([self.entry(160, "Heal", translation)])
+                self.assertEqual(errors, expected_errors)
+                self.assertEqual(output is None, bool(expected_errors))
+
+
+if __name__ == "__main__":
+    unittest.main()
