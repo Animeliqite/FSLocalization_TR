@@ -32,3 +32,22 @@ The output is `Exported Data\Dat\item-test\item.dat`; the game data is not
 replaced automatically. Back up the current game data before testing it in
 game. This does not patch the executable, remove its text limits, or change
 the rendering color depth.
+
+## Display compatibility
+
+The game folder includes [cnc-ddraw v7.1.0.0](https://github.com/FunkyFr3sh/cnc-ddraw/releases/tag/v7.1.0.0),
+an MIT-licensed DirectDraw compatibility wrapper. Its `ddraw.dll` loads
+automatically when the game starts; no separate launcher is needed. The
+wrapper presents the game's 16-bit rendering on a modern desktop. It does not
+convert the game's internal renderer or artwork to true 32-bit color.
+
+Keep the game's own display setting on fullscreen and use **Alt+Enter** or
+**F4** to switch between the wrapper's windowed and borderless fullscreen
+modes. The game's own display menu does not control the wrapper and may not
+switch modes on a 32-bit desktop. The wrapper saves its last windowed state in
+`ddraw.ini`. To remove the wrapper, close the game and remove `ddraw.dll` and
+`ddraw.ini` from the game folder; the executable itself is unchanged.
+
+The wrapper license is in `Farland Symphony\cnc-ddraw-LICENSE.txt`. The
+official v7.1.0.0 release DLL has SHA-256
+`85e0f7d530dfda134793a57cb3e76b0287dcc96892ee57162dd68f47283b03a9`.
