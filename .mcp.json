@@ -1,0 +1,18 @@
+{
+  "servers": {
+    "ghidra": {
+      "type": "stdio",
+      "command": "uvx",
+      "args": [
+        "--from",
+        "git+https://github.com/LaurieWired/GhidraMCP",
+        "ghidra-mcp",
+        "--ghidra-server",
+        "http://127.0.0.1:8080/"
+      ],
+      "tools": [
+        "*"
+      ]
+    }
+  }
+}
