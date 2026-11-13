@@ -4,14 +4,15 @@ import re
 import struct
 import sys
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "dattool"))
-from dattool import PROJECT_TURKISH_ENCODE  # noqa: E402
+# Same slots as fstool: the font maps the free single-byte range 0xA0-0xAB to these glyphs.
+TURKISH_CHAR_ORDER = "çıüöşğÇİÜÖŞĞ"
+TURKISH_ENCODE = {ch: 0xA0 + i for i, ch in enumerate(TURKISH_CHAR_ORDER)}
 
-# Region of the exe's data section that holds the English text.
-REGIONS = ((0x8D000, 0x93000), (0x97000, 0x97B00))
+# Regions of the exe's data section that hold game text (CRT and import tables in between are skipped).
+REGIONS = ((0x60000, 0x77000), (0x8A000, 0x93000), (0x97000, 0x97B00))
 STRING_PATTERN = re.compile(rb"[\x20-\x7e\n\r\t\x80-\xfc]{3,}")
 TEXT_PATTERN = re.compile(r"[A-Za-z]{3,}")
-FILE_NAME_PATTERN = re.compile(r"^[\w%]+\.(wav|ass|bmp|dat|pac|scr|mpg|ini|txt)$", re.IGNORECASE)
+FILE_NAME_PATTERN = re.compile(r"^(?:[\w%.]+[\\/])*[\w%]+\.(wav|ass|bmp|dat|pac|scr|mpg|ini|txt)$|^wav\\%s$", re.IGNORECASE)
 SECTION_NAME = b".trk\x00\x00\x00\x00"
 # Characters the game stores as Shift-JIS two-byte sequences.
 SJIS_CHARACTERS = "\u201c\u201d\u2018\u2019"
@@ -30,7 +31,7 @@ def project_root() -> Path:
 def encode_text(value: str) -> bytes:
     output = bytearray()
     for ch in value:
-        slot = PROJECT_TURKISH_ENCODE.get(ch)
+        slot = TURKISH_ENCODE.get(ch)
         if slot is not None:
             output.append(slot)
         elif ch in SJIS_CHARACTERS:
@@ -55,6 +56,11 @@ def dump(exe_path: Path, output_json: Path) -> None:
             while end < len(data) and data[end] == 0:
                 end += 1
             rows.append({"offset": match.start(), "maxBytes": end - match.start() - 1, "text": text})
+    if output_json.exists():
+        # Existing rows may hold translations, so they win over freshly dumped text.
+        merged = {row["offset"]: row for row in rows}
+        merged.update({row["offset"]: row for row in json.loads(output_json.read_text(encoding="utf-8"))})
+        rows = [merged[offset] for offset in sorted(merged)]
     output_json.parent.mkdir(parents=True, exist_ok=True)
     output_json.write_text(json.dumps(rows, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"dumped {len(rows)} strings to {output_json}")

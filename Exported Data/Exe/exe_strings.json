@@ -1,5 +1,1425 @@
 [
  {
+  "offset": 393456,
+  "maxBytes": 31,
+  "text": "Silvaridae Ormanı "
+ },
+ {
+  "offset": 393492,
+  "maxBytes": 31,
+  "text": "Dünya Haritasına"
+ },
+ {
+  "offset": 393540,
+  "maxBytes": 31,
+  "text": "Talis'in Evi "
+ },
+ {
+  "offset": 393588,
+  "maxBytes": 31,
+  "text": "Mo'nun Evi"
+ },
+ {
+  "offset": 393636,
+  "maxBytes": 31,
+  "text": "Antrenman Sahası "
+ },
+ {
+  "offset": 393684,
+  "maxBytes": 31,
+  "text": "Av Sahası"
+ },
+ {
+  "offset": 393732,
+  "maxBytes": 31,
+  "text": "Tanınmadık Alan "
+ },
+ {
+  "offset": 393780,
+  "maxBytes": 31,
+  "text": "Tanınmadık Alan "
+ },
+ {
+  "offset": 393828,
+  "maxBytes": 31,
+  "text": "Mogpon Dünyası"
+ },
+ {
+  "offset": 393876,
+  "maxBytes": 31,
+  "text": "Selria"
+ },
+ {
+  "offset": 393912,
+  "maxBytes": 31,
+  "text": "Dünya Haritasına"
+ },
+ {
+  "offset": 393960,
+  "maxBytes": 31,
+  "text": "Han "
+ },
+ {
+  "offset": 394008,
+  "maxBytes": 31,
+  "text": "Silah/Zırh Dükkanı "
+ },
+ {
+  "offset": 394056,
+  "maxBytes": 31,
+  "text": "Eşya Dükkanı "
+ },
+ {
+  "offset": 394104,
+  "maxBytes": 31,
+  "text": "Aisha'nın Dükkanı "
+ },
+ {
+  "offset": 394152,
+  "maxBytes": 31,
+  "text": "Manpukudou Dükkanı Merkez Ofisi"
+ },
+ {
+  "offset": 394296,
+  "maxBytes": 31,
+  "text": "Barnia"
+ },
+ {
+  "offset": 394332,
+  "maxBytes": 31,
+  "text": "Dünya Haritasına"
+ },
+ {
+  "offset": 394380,
+  "maxBytes": 31,
+  "text": "Han "
+ },
+ {
+  "offset": 394428,
+  "maxBytes": 31,
+  "text": "Silah/Zırh Dükkanı "
+ },
+ {
+  "offset": 394476,
+  "maxBytes": 31,
+  "text": "Eşya Dükkanı "
+ },
+ {
+  "offset": 394524,
+  "maxBytes": 31,
+  "text": "Birahane "
+ },
+ {
+  "offset": 394572,
+  "maxBytes": 31,
+  "text": "Üçüncü Manpukudou Dükkanı"
+ },
+ {
+  "offset": 394716,
+  "maxBytes": 31,
+  "text": "Sarı Köy"
+ },
+ {
+  "offset": 394752,
+  "maxBytes": 31,
+  "text": "Dünya Haritasına"
+ },
+ {
+  "offset": 394800,
+  "maxBytes": 31,
+  "text": "Han "
+ },
+ {
+  "offset": 394848,
+  "maxBytes": 31,
+  "text": "Silah/Zırh Dükkanı "
+ },
+ {
+  "offset": 394896,
+  "maxBytes": 31,
+  "text": "Eşya Dükkanı "
+ },
+ {
+  "offset": 394944,
+  "maxBytes": 31,
+  "text": "Yaşlıların Evi "
+ },
+ {
+  "offset": 394992,
+  "maxBytes": 31,
+  "text": "Beşinci Manpukudou Dükkanı"
+ },
+ {
+  "offset": 395136,
+  "maxBytes": 31,
+  "text": "Cailun Liman Şehri"
+ },
+ {
+  "offset": 395172,
+  "maxBytes": 31,
+  "text": "Dünya Haritasına"
+ },
+ {
+  "offset": 395220,
+  "maxBytes": 31,
+  "text": "Han "
+ },
+ {
+  "offset": 395268,
+  "maxBytes": 31,
+  "text": "Silah/Zırh Dükkanı "
+ },
+ {
+  "offset": 395316,
+  "maxBytes": 31,
+  "text": "Eşya Dükkanı "
+ },
+ {
+  "offset": 395364,
+  "maxBytes": 31,
+  "text": "Liman"
+ },
+ {
+  "offset": 395412,
+  "maxBytes": 31,
+  "text": "Altıncı Manpukudou Dükkanı"
+ },
+ {
+  "offset": 395556,
+  "maxBytes": 31,
+  "text": "Mavi Köy"
+ },
+ {
+  "offset": 395592,
+  "maxBytes": 31,
+  "text": "Dünya Haritasına"
+ },
+ {
+  "offset": 395640,
+  "maxBytes": 31,
+  "text": "Han "
+ },
+ {
+  "offset": 395688,
+  "maxBytes": 31,
+  "text": "Silah/Zırh Dükkanı "
+ },
+ {
+  "offset": 395736,
+  "maxBytes": 31,
+  "text": "Eşya Dükkanı "
+ },
+ {
+  "offset": 395784,
+  "maxBytes": 31,
+  "text": "Genel Eşyalar Dükkanı "
+ },
+ {
+  "offset": 395832,
+  "maxBytes": 31,
+  "text": "Dördüncü Manpukudou Dükkanı "
+ },
+ {
+  "offset": 395976,
+  "maxBytes": 31,
+  "text": "Kaplıca"
+ },
+ {
+  "offset": 396012,
+  "maxBytes": 31,
+  "text": "Dünya Haritasına"
+ },
+ {
+  "offset": 396060,
+  "maxBytes": 31,
+  "text": "Eşya Dükkanı "
+ },
+ {
+  "offset": 396108,
+  "maxBytes": 31,
+  "text": "İkinci Manpukudou Dükkanı "
+ },
+ {
+  "offset": 396396,
+  "maxBytes": 31,
+  "text": "Kırmızı Köy "
+ },
+ {
+  "offset": 396432,
+  "maxBytes": 31,
+  "text": "Dünya Haritasına"
+ },
+ {
+  "offset": 396480,
+  "maxBytes": 32,
+  "text": "Han "
+ },
+ {
+  "offset": 396528,
+  "maxBytes": 31,
+  "text": "Genel Eşyalar Dükkanı "
+ },
+ {
+  "offset": 396576,
+  "maxBytes": 31,
+  "text": "Birinci Manpukudou Store"
+ },
+ {
+  "offset": 396816,
+  "maxBytes": 31,
+  "text": "Mavi Köy"
+ },
+ {
+  "offset": 396852,
+  "maxBytes": 31,
+  "text": "Dünya Haritasına"
+ },
+ {
+  "offset": 396900,
+  "maxBytes": 31,
+  "text": "Han "
+ },
+ {
+  "offset": 396948,
+  "maxBytes": 31,
+  "text": "Silah/Zırh Dükkanı "
+ },
+ {
+  "offset": 396996,
+  "maxBytes": 31,
+  "text": "Eşya Dükkanı "
+ },
+ {
+  "offset": 397044,
+  "maxBytes": 31,
+  "text": "Genel Eşyalar Dükkanı "
+ },
+ {
+  "offset": 397092,
+  "maxBytes": 31,
+  "text": "Dördüncü Manpukudou Dükkanı "
+ },
+ {
+  "offset": 397236,
+  "maxBytes": 31,
+  "text": "Kırmızı Köy "
+ },
+ {
+  "offset": 397272,
+  "maxBytes": 31,
+  "text": "Dünya Haritasına"
+ },
+ {
+  "offset": 397320,
+  "maxBytes": 31,
+  "text": "Birinci Manpukudou Dükkanı "
+ },
+ {
+  "offset": 397656,
+  "maxBytes": 31,
+  "text": "Selria (Ateş) "
+ },
+ {
+  "offset": 397692,
+  "maxBytes": 31,
+  "text": "Dünya Haritasına"
+ },
+ {
+  "offset": 397740,
+  "maxBytes": 31,
+  "text": "Han "
+ },
+ {
+  "offset": 397788,
+  "maxBytes": 31,
+  "text": "Eşya Dükkanı "
+ },
+ {
+  "offset": 397836,
+  "maxBytes": 31,
+  "text": "Aisha'nın Dükkanı "
+ },
+ {
+  "offset": 397884,
+  "maxBytes": 31,
+  "text": "Manpukudou Store Head Office"
+ },
+ {
+  "offset": 398176,
+  "maxBytes": 19,
+  "text": "Dünya Haritasına"
+ },
+ {
+  "offset": 398444,
+  "maxBytes": 23,
+  "text": "Ha? (SeqPlayer_Tech)\n"
+ },
+ {
+  "offset": 398468,
+  "maxBytes": 7,
+  "text": "Ha?\n"
+ },
+ {
+  "offset": 399440,
+  "maxBytes": 39,
+  "text": "指定entry_no と obj_noが一致しない。\n"
+ },
+ {
+  "offset": 399536,
+  "maxBytes": 15,
+  "text": "VER %d.%02dO"
+ },
+ {
+  "offset": 399552,
+  "maxBytes": 23,
+  "text": "FPS     : %3d(%d:%d)"
+ },
+ {
+  "offset": 399576,
+  "maxBytes": 7,
+  "text": "0:CLEAR"
+ },
+ {
+  "offset": 399584,
+  "maxBytes": 19,
+  "text": "7:FREEZE    8:STONE"
+ },
+ {
+  "offset": 399604,
+  "maxBytes": 19,
+  "text": "5:CONFUSION 6:SLEEP"
+ },
+ {
+  "offset": 399624,
+  "maxBytes": 19,
+  "text": "3:SILENCE   4:BURN"
+ },
+ {
+  "offset": 399644,
+  "maxBytes": 23,
+  "text": "1:POISON    2:PARALYSIS"
+ },
+ {
+  "offset": 399668,
+  "maxBytes": 19,
+  "text": "- BAD STATUS KEY -"
+ },
+ {
+  "offset": 399692,
+  "maxBytes": 7,
+  "text": "MANPUKU"
+ },
+ {
+  "offset": 399700,
+  "maxBytes": 7,
+  "text": "GOLEM"
+ },
+ {
+  "offset": 399708,
+  "maxBytes": 15,
+  "text": "BLACK DRAGON"
+ },
+ {
+  "offset": 399724,
+  "maxBytes": 15,
+  "text": "- OMAKE MODE-"
+ },
+ {
+  "offset": 399740,
+  "maxBytes": 11,
+  "text": "GOLD   : %d"
+ },
+ {
+  "offset": 399752,
+  "maxBytes": 11,
+  "text": "EXP    : %d"
+ },
+ {
+  "offset": 399776,
+  "maxBytes": 11,
+  "text": "RANK   : %d"
+ },
+ {
+  "offset": 399788,
+  "maxBytes": 11,
+  "text": "MAP NO : %d"
+ },
+ {
+  "offset": 399800,
+  "maxBytes": 19,
+  "text": "- RANDOM BATTLE -"
+ },
+ {
+  "offset": 399820,
+  "maxBytes": 15,
+  "text": "- PARTY LIST -"
+ },
+ {
+  "offset": 399848,
+  "maxBytes": 15,
+  "text": "- SCRIPT LIST -"
+ },
+ {
+  "offset": 399864,
+  "maxBytes": 15,
+  "text": "FACE    : %s"
+ },
+ {
+  "offset": 399892,
+  "maxBytes": 23,
+  "text": "MAP_POS : %04d(%03d:)"
+ },
+ {
+  "offset": 399916,
+  "maxBytes": 23,
+  "text": "CURSOR  :(%3d,%3d,%2d)"
+ },
+ {
+  "offset": 399940,
+  "maxBytes": 15,
+  "text": "SCENE   : %d-%d"
+ },
+ {
+  "offset": 399956,
+  "maxBytes": 15,
+  "text": "- GAME INFO -"
+ },
+ {
+  "offset": 399972,
+  "maxBytes": 19,
+  "text": "INSTALL TYPE : FULL"
+ },
+ {
+  "offset": 399992,
+  "maxBytes": 19,
+  "text": "CD-ROM DRIVE : %s"
+ },
+ {
+  "offset": 400012,
+  "maxBytes": 23,
+  "text": "INSTALL TYPE : NORMAL"
+ },
+ {
+  "offset": 400036,
+  "maxBytes": 19,
+  "text": "DISP CENTER LINE"
+ },
+ {
+  "offset": 400056,
+  "maxBytes": 19,
+  "text": "STATIC  NUM : %3d"
+ },
+ {
+  "offset": 400076,
+  "maxBytes": 19,
+  "text": "DYNAMIC NUM : %3d"
+ },
+ {
+  "offset": 400096,
+  "maxBytes": 19,
+  "text": "SPRITE  NUM : %3d"
+ },
+ {
+  "offset": 400116,
+  "maxBytes": 15,
+  "text": "- SPRITE_INFO -"
+ },
+ {
+  "offset": 400132,
+  "maxBytes": 19,
+  "text": "SUPPORT SIMD : %s"
+ },
+ {
+  "offset": 400152,
+  "maxBytes": 19,
+  "text": "SUPPORT MMX  : %s"
+ },
+ {
+  "offset": 400172,
+  "maxBytes": 7,
+  "text": "ENABLE"
+ },
+ {
+  "offset": 400180,
+  "maxBytes": 7,
+  "text": "DISABLE"
+ },
+ {
+  "offset": 400188,
+  "maxBytes": 19,
+  "text": "CPU ID       : %04X"
+ },
+ {
+  "offset": 400208,
+  "maxBytes": 19,
+  "text": "- PROCESSOR TYPE -"
+ },
+ {
+  "offset": 400228,
+  "maxBytes": 7,
+  "text": "VANITY"
+ },
+ {
+  "offset": 400236,
+  "maxBytes": 7,
+  "text": "TALLIS"
+ },
+ {
+  "offset": 400244,
+  "maxBytes": 7,
+  "text": "SHIFA"
+ },
+ {
+  "offset": 400252,
+  "maxBytes": 7,
+  "text": "FILS"
+ },
+ {
+  "offset": 400260,
+  "maxBytes": 7,
+  "text": "LAVI"
+ },
+ {
+  "offset": 400268,
+  "maxBytes": 3,
+  "text": "MOU"
+ },
+ {
+  "offset": 400272,
+  "maxBytes": 7,
+  "text": "SAIA"
+ },
+ {
+  "offset": 400280,
+  "maxBytes": 7,
+  "text": "ADDIE"
+ },
+ {
+  "offset": 400440,
+  "maxBytes": 15,
+  "text": "vis45"
+ },
+ {
+  "offset": 400488,
+  "maxBytes": 15,
+  "text": "vis46"
+ },
+ {
+  "offset": 400536,
+  "maxBytes": 15,
+  "text": "vis47"
+ },
+ {
+  "offset": 400584,
+  "maxBytes": 15,
+  "text": "vis48"
+ },
+ {
+  "offset": 400616,
+  "maxBytes": 15,
+  "text": "vis49"
+ },
+ {
+  "offset": 400696,
+  "maxBytes": 15,
+  "text": "vis50"
+ },
+ {
+  "offset": 400712,
+  "maxBytes": 15,
+  "text": "vis51"
+ },
+ {
+  "offset": 400728,
+  "maxBytes": 15,
+  "text": "vis52"
+ },
+ {
+  "offset": 400744,
+  "maxBytes": 15,
+  "text": "vis80"
+ },
+ {
+  "offset": 400760,
+  "maxBytes": 15,
+  "text": "vis89"
+ },
+ {
+  "offset": 403504,
+  "maxBytes": 19,
+  "text": "...is complete.\n"
+ },
+ {
+  "offset": 403532,
+  "maxBytes": 7,
+  "text": "ImgLoad"
+ },
+ {
+  "offset": 404504,
+  "maxBytes": 63,
+  "text": "EOD"
+ },
+ {
+  "offset": 405112,
+  "maxBytes": 479,
+  "text": "EOD"
+ },
+ {
+  "offset": 405880,
+  "maxBytes": 735,
+  "text": "EOD"
+ },
+ {
+  "offset": 407096,
+  "maxBytes": 543,
+  "text": "EOD"
+ },
+ {
+  "offset": 408088,
+  "maxBytes": 575,
+  "text": "EOD"
+ },
+ {
+  "offset": 409016,
+  "maxBytes": 671,
+  "text": "EOD"
+ },
+ {
+  "offset": 409976,
+  "maxBytes": 735,
+  "text": "EOD"
+ },
+ {
+  "offset": 411224,
+  "maxBytes": 511,
+  "text": "EOD"
+ },
+ {
+  "offset": 412024,
+  "maxBytes": 735,
+  "text": "EOD"
+ },
+ {
+  "offset": 412824,
+  "maxBytes": 959,
+  "text": "EOD"
+ },
+ {
+  "offset": 413880,
+  "maxBytes": 927,
+  "text": "EOD"
+ },
+ {
+  "offset": 415000,
+  "maxBytes": 831,
+  "text": "EOD"
+ },
+ {
+  "offset": 416024,
+  "maxBytes": 831,
+  "text": "EOD"
+ },
+ {
+  "offset": 416952,
+  "maxBytes": 927,
+  "text": "EOD"
+ },
+ {
+  "offset": 417976,
+  "maxBytes": 931,
+  "text": "EOD"
+ },
+ {
+  "offset": 419168,
+  "maxBytes": 3,
+  "text": "EOD"
+ },
+ {
+  "offset": 419192,
+  "maxBytes": 15,
+  "text": "Release:Face\n"
+ },
+ {
+  "offset": 419208,
+  "maxBytes": 11,
+  "text": "Load:Face\n"
+ },
+ {
+  "offset": 419240,
+  "maxBytes": 7,
+  "text": "NO FACE"
+ },
+ {
+  "offset": 419556,
+  "maxBytes": 31,
+  "text": "引数がおかしい(GAME_ChangeSeq)\n"
+ },
+ {
+  "offset": 419616,
+  "maxBytes": 7,
+  "text": "Reserve"
+ },
+ {
+  "offset": 419624,
+  "maxBytes": 7,
+  "text": "None"
+ },
+ {
+  "offset": 421472,
+  "maxBytes": 23,
+  "text": "No target\n"
+ },
+ {
+  "offset": 422920,
+  "maxBytes": 71,
+  "text": "Bu nedir?"
+ },
+ {
+  "offset": 423252,
+  "maxBytes": 71,
+  "text": "Bu nedir?"
+ },
+ {
+  "offset": 423584,
+  "maxBytes": 71,
+  "text": "Bu nedir?"
+ },
+ {
+  "offset": 423916,
+  "maxBytes": 71,
+  "text": "Bu nedir?"
+ },
+ {
+  "offset": 424248,
+  "maxBytes": 71,
+  "text": "Bu nedir?"
+ },
+ {
+  "offset": 424580,
+  "maxBytes": 71,
+  "text": "Bu nedir?"
+ },
+ {
+  "offset": 424912,
+  "maxBytes": 71,
+  "text": "Bu nedir?"
+ },
+ {
+  "offset": 425244,
+  "maxBytes": 71,
+  "text": "Bu nedir?"
+ },
+ {
+  "offset": 425576,
+  "maxBytes": 71,
+  "text": "Bu nedir?"
+ },
+ {
+  "offset": 425908,
+  "maxBytes": 71,
+  "text": "Bu nedir?"
+ },
+ {
+  "offset": 426240,
+  "maxBytes": 71,
+  "text": "Bu nedir?"
+ },
+ {
+  "offset": 426572,
+  "maxBytes": 71,
+  "text": "Bu nedir?"
+ },
+ {
+  "offset": 426904,
+  "maxBytes": 71,
+  "text": "Bu nedir?"
+ },
+ {
+  "offset": 427236,
+  "maxBytes": 71,
+  "text": "Bu nedir?"
+ },
+ {
+  "offset": 427568,
+  "maxBytes": 71,
+  "text": "Bu nedir?"
+ },
+ {
+  "offset": 427900,
+  "maxBytes": 71,
+  "text": "Bu nedir?"
+ },
+ {
+  "offset": 428232,
+  "maxBytes": 71,
+  "text": "Bu nedir?"
+ },
+ {
+  "offset": 428564,
+  "maxBytes": 71,
+  "text": "Bu nedir?"
+ },
+ {
+  "offset": 428896,
+  "maxBytes": 71,
+  "text": "Bu nedir?"
+ },
+ {
+  "offset": 429228,
+  "maxBytes": 71,
+  "text": "Bu nedir?"
+ },
+ {
+  "offset": 429560,
+  "maxBytes": 71,
+  "text": "Bu nedir?"
+ },
+ {
+  "offset": 429892,
+  "maxBytes": 71,
+  "text": "Bu nedir?"
+ },
+ {
+  "offset": 430224,
+  "maxBytes": 71,
+  "text": "Bu nedir?"
+ },
+ {
+  "offset": 430556,
+  "maxBytes": 71,
+  "text": "Bu nedir?"
+ },
+ {
+  "offset": 430888,
+  "maxBytes": 71,
+  "text": "Bu nedir?"
+ },
+ {
+  "offset": 431220,
+  "maxBytes": 75,
+  "text": "Bu nedir?"
+ },
+ {
+  "offset": 483336,
+  "maxBytes": 7,
+  "text": "NORMAL"
+ },
+ {
+  "offset": 483344,
+  "maxBytes": 7,
+  "text": "INSTALL"
+ },
+ {
+  "offset": 483484,
+  "maxBytes": 19,
+  "text": "data\\Fnt16x16.fnt"
+ },
+ {
+  "offset": 483504,
+  "maxBytes": 19,
+  "text": "data\\Fnt20x20.fnt"
+ },
+ {
+  "offset": 483524,
+  "maxBytes": 19,
+  "text": "data\\Fnt18x18.fnt"
+ },
+ {
+  "offset": 483544,
+  "maxBytes": 19,
+  "text": "data\\Fnt12x12.fnt"
+ },
+ {
+  "offset": 483616,
+  "maxBytes": 19,
+  "text": "Load: Map[%04d]\n"
+ },
+ {
+  "offset": 483636,
+  "maxBytes": 11,
+  "text": "map%04d.map"
+ },
+ {
+  "offset": 483684,
+  "maxBytes": 31,
+  "text": "Not a map file."
+ },
+ {
+  "offset": 483716,
+  "maxBytes": 7,
+  "text": "Error"
+ },
+ {
+  "offset": 483724,
+  "maxBytes": 7,
+  "text": "%s.img"
+ },
+ {
+  "offset": 483796,
+  "maxBytes": 31,
+  "text": "引数が異常です。(MSG_SetText)\n"
+ },
+ {
+  "offset": 483876,
+  "maxBytes": 51,
+  "text": "Oyunu sonlandırıp ana menüye dönmek ister misin?"
+ },
+ {
+  "offset": 484196,
+  "maxBytes": 39,
+  "text": "%s eno:%d obj_no:%d x:%d y:%d z:%d\n"
+ },
+ {
+  "offset": 484533,
+  "maxBytes": 8,
+  "text": "OXS燦ｾ[訐"
+ },
+ {
+  "offset": 484684,
+  "maxBytes": 23,
+  "text": "Object creation failed"
+ },
+ {
+  "offset": 484708,
+  "maxBytes": 35,
+  "text": "Memory cannot be reserved."
+ },
+ {
+  "offset": 484744,
+  "maxBytes": 19,
+  "text": "%s eşyasını elde ettin!!"
+ },
+ {
+  "offset": 484804,
+  "maxBytes": 19,
+  "text": "Ha? (WalkRoot)\n"
+ },
+ {
+  "offset": 484824,
+  "maxBytes": 31,
+  "text": "NULL Pointer. (OBJ_Check)\n"
+ },
+ {
+  "offset": 484856,
+  "maxBytes": 27,
+  "text": "Illegal entry number\n"
+ },
+ {
+  "offset": 484968,
+  "maxBytes": 11,
+  "text": "fs%02d.sav"
+ },
+ {
+  "offset": 485024,
+  "maxBytes": 19,
+  "text": "Kaydedilsin mi?"
+ },
+ {
+  "offset": 485044,
+  "maxBytes": 19,
+  "text": "Yüklensin mi?"
+ },
+ {
+  "offset": 485152,
+  "maxBytes": 11,
+  "text": "script\\%s"
+ },
+ {
+  "offset": 485168,
+  "maxBytes": 31,
+  "text": "Out-of-support function. (&d)"
+ },
+ {
+  "offset": 485200,
+  "maxBytes": 15,
+  "text": "LoadScript:%s\n"
+ },
+ {
+  "offset": 568504,
+  "maxBytes": 7,
+  "text": "Tezgahtar"
+ },
+ {
+  "offset": 568520,
+  "maxBytes": 7,
+  "text": "Dom"
+ },
+ {
+  "offset": 568528,
+  "maxBytes": 23,
+  "text": "Afro#&#Wife#Afro"
+ },
+ {
+  "offset": 568552,
+  "maxBytes": 7,
+  "text": "Oiso"
+ },
+ {
+  "offset": 568560,
+  "maxBytes": 11,
+  "text": "Takanobu"
+ },
+ {
+  "offset": 570692,
+  "maxBytes": 51,
+  "text": "ERROR: Items from shop limit exceeded (%d)\n"
+ },
+ {
+  "offset": 571312,
+  "maxBytes": 11,
+  "text": "0 div\n"
+ },
+ {
+  "offset": 574072,
+  "maxBytes": 31,
+  "text": "Igni Kılıcı"
+ },
+ {
+  "offset": 574122,
+  "maxBytes": 31,
+  "text": "Aquae Kılıcı"
+ },
+ {
+  "offset": 574172,
+  "maxBytes": 31,
+  "text": "Terrae Kılıcı"
+ },
+ {
+  "offset": 574222,
+  "maxBytes": 31,
+  "text": "Silvaridae Kılıcı"
+ },
+ {
+  "offset": 574272,
+  "maxBytes": 31,
+  "text": "Hait Kılıcı"
+ },
+ {
+  "offset": 574322,
+  "maxBytes": 31,
+  "text": "Yükselen Kılıç"
+ },
+ {
+  "offset": 574372,
+  "maxBytes": 31,
+  "text": "Reflect"
+ },
+ {
+  "offset": 574422,
+  "maxBytes": 31,
+  "text": "Implact"
+ },
+ {
+  "offset": 574472,
+  "maxBytes": 31,
+  "text": "Gunandrum"
+ },
+ {
+  "offset": 574522,
+  "maxBytes": 31,
+  "text": "Şiddetli Kasırga"
+ },
+ {
+  "offset": 574572,
+  "maxBytes": 31,
+  "text": "Kemikezer"
+ },
+ {
+  "offset": 574622,
+  "maxBytes": 31,
+  "text": "Son Hücum"
+ },
+ {
+  "offset": 574672,
+  "maxBytes": 31,
+  "text": "Ölümcül Fırtına"
+ },
+ {
+  "offset": 574722,
+  "maxBytes": 31,
+  "text": "Ezici Darbe"
+ },
+ {
+  "offset": 574772,
+  "maxBytes": 49,
+  "text": "Yok Edildi"
+ },
+ {
+  "offset": 574822,
+  "maxBytes": 31,
+  "text": "Parlayan Mızrak"
+ },
+ {
+  "offset": 574872,
+  "maxBytes": 31,
+  "text": "Saplama"
+ },
+ {
+  "offset": 574922,
+  "maxBytes": 31,
+  "text": "Seri Atış"
+ },
+ {
+  "offset": 574972,
+  "maxBytes": 31,
+  "text": "Yağmur Oku"
+ },
+ {
+  "offset": 575022,
+  "maxBytes": 49,
+  "text": "Yok Edildi"
+ },
+ {
+  "offset": 575072,
+  "maxBytes": 31,
+  "text": "Bağlayıcı Ok"
+ },
+ {
+  "offset": 575122,
+  "maxBytes": 33,
+  "text": "Golem Çağır"
+ },
+ {
+  "offset": 575172,
+  "maxBytes": 33,
+  "text": "Golem Çağır"
+ },
+ {
+  "offset": 575222,
+  "maxBytes": 35,
+  "text": "Golem Çağır"
+ },
+ {
+  "offset": 575272,
+  "maxBytes": 33,
+  "text": "Golem Çağır"
+ },
+ {
+  "offset": 575322,
+  "maxBytes": 31,
+  "text": "Labi Tırmalaması"
+ },
+ {
+  "offset": 575372,
+  "maxBytes": 31,
+  "text": "Labi Şaplağı"
+ },
+ {
+  "offset": 575422,
+  "maxBytes": 31,
+  "text": "Labi Cebi"
+ },
+ {
+  "offset": 575472,
+  "maxBytes": 49,
+  "text": "Yok Edildi"
+ },
+ {
+  "offset": 575522,
+  "maxBytes": 49,
+  "text": "Yok Edildi"
+ },
+ {
+  "offset": 575572,
+  "maxBytes": 31,
+  "text": "Alevli Miraç"
+ },
+ {
+  "offset": 575622,
+  "maxBytes": 31,
+  "text": "Ateş Kırıcı"
+ },
+ {
+  "offset": 575672,
+  "maxBytes": 49,
+  "text": "Yok Edildi"
+ },
+ {
+  "offset": 575722,
+  "maxBytes": 31,
+  "text": "Yanan Deprem"
+ },
+ {
+  "offset": 575772,
+  "maxBytes": 31,
+  "text": "Alev Zırhı"
+ },
+ {
+  "offset": 575822,
+  "maxBytes": 31,
+  "text": "Parlayan Bıçak"
+ },
+ {
+  "offset": 575872,
+  "maxBytes": 49,
+  "text": "Yok Edildi"
+ },
+ {
+  "offset": 575922,
+  "maxBytes": 31,
+  "text": "Acımasız Kılıç"
+ },
+ {
+  "offset": 575972,
+  "maxBytes": 31,
+  "text": "Mahvolmuş Kader"
+ },
+ {
+  "offset": 576022,
+  "maxBytes": 49,
+  "text": "Yok Edildi"
+ },
+ {
+  "offset": 576072,
+  "maxBytes": 31,
+  "text": "Taş Doğrama"
+ },
+ {
+  "offset": 576122,
+  "maxBytes": 31,
+  "text": "Çılgın Bağlama"
+ },
+ {
+  "offset": 576172,
+  "maxBytes": 31,
+  "text": "Yeşilin Bereketi"
+ },
+ {
+  "offset": 576222,
+  "maxBytes": 31,
+  "text": "Alev Topu"
+ },
+ {
+  "offset": 576272,
+  "maxBytes": 31,
+  "text": "Taş Doğrama"
+ },
+ {
+  "offset": 576322,
+  "maxBytes": 31,
+  "text": "Çılgın Bağlama"
+ },
+ {
+  "offset": 576372,
+  "maxBytes": 31,
+  "text": "Yeşilin Bereketi"
+ },
+ {
+  "offset": 576422,
+  "maxBytes": 31,
+  "text": "Alev Topu"
+ },
+ {
+  "offset": 576472,
+  "maxBytes": 31,
+  "text": "Yükleme"
+ },
+ {
+  "offset": 576522,
+  "maxBytes": 31,
+  "text": "Yükleme"
+ },
+ {
+  "offset": 576572,
+  "maxBytes": 31,
+  "text": "Implact"
+ },
+ {
+  "offset": 576622,
+  "maxBytes": 31,
+  "text": "Çift Saldırı"
+ },
+ {
+  "offset": 576672,
+  "maxBytes": 31,
+  "text": "Çift Saldırı"
+ },
+ {
+  "offset": 576722,
+  "maxBytes": 31,
+  "text": "Çift Saldırı"
+ },
+ {
+  "offset": 576772,
+  "maxBytes": 31,
+  "text": "Çift Saldırı"
+ },
+ {
+  "offset": 576822,
+  "maxBytes": 31,
+  "text": "Üçlü Saldırı"
+ },
+ {
+  "offset": 576872,
+  "maxBytes": 31,
+  "text": "Terra Nefesi"
+ },
+ {
+  "offset": 576922,
+  "maxBytes": 31,
+  "text": "Yıldırım Nefesi"
+ },
+ {
+  "offset": 576972,
+  "maxBytes": 31,
+  "text": "Fırtına Nefesi"
+ },
+ {
+  "offset": 577022,
+  "maxBytes": 31,
+  "text": "Su Nefesi"
+ },
+ {
+  "offset": 577072,
+  "maxBytes": 31,
+  "text": "Alev Nefesi"
+ },
+ {
+  "offset": 577122,
+  "maxBytes": 33,
+  "text": "Golem Çağır"
+ },
+ {
+  "offset": 577172,
+  "maxBytes": 33,
+  "text": "Golem Çağır"
+ },
+ {
+  "offset": 577222,
+  "maxBytes": 35,
+  "text": "Golem Çağır"
+ },
+ {
+  "offset": 577272,
+  "maxBytes": 33,
+  "text": "Golem Çağır"
+ },
+ {
+  "offset": 577322,
+  "maxBytes": 31,
+  "text": "Labi Tırmalaması"
+ },
+ {
+  "offset": 577372,
+  "maxBytes": 31,
+  "text": "Labi Şaplağı"
+ },
+ {
+  "offset": 577422,
+  "maxBytes": 31,
+  "text": "Labi Cebi"
+ },
+ {
+  "offset": 577472,
+  "maxBytes": 31,
+  "text": "Ateş Kırıcı"
+ },
+ {
+  "offset": 577522,
+  "maxBytes": 31,
+  "text": "Yanan Deprem"
+ },
+ {
   "offset": 577572,
   "maxBytes": 31,
   "text": "Ateş Zırhı"
@@ -23,6 +1443,11 @@
   "offset": 577772,
   "maxBytes": 31,
   "text": "Çift Saldırı"
+ },
+ {
+  "offset": 577948,
+  "maxBytes": 27,
+  "text": "引数がおかしい(TECH_Use)\n"
  },
  {
   "offset": 577976,
@@ -375,9 +1800,19 @@
   "text": "gift.ass"
  },
  {
+  "offset": 588248,
+  "maxBytes": 127,
+  "text": "yaiko"
+ },
+ {
   "offset": 588376,
   "maxBytes": 19,
   "text": "Farland Symphony"
+ },
+ {
+  "offset": 588396,
+  "maxBytes": 15,
+  "text": "CLASS_Win-35"
  },
  {
   "offset": 588412,
@@ -400,9 +1835,19 @@
   "text": "Uyarı"
  },
  {
+  "offset": 589156,
+  "maxBytes": 11,
+  "text": "PAC_FILE"
+ },
+ {
   "offset": 589168,
   "maxBytes": 43,
   "text": "(%s:%s) dosyasi bulunamiyor.\n"
+ },
+ {
+  "offset": 589212,
+  "maxBytes": 7,
+  "text": "IEL1"
  },
  {
   "offset": 589268,
@@ -500,6 +1945,16 @@
   "text": "film acildi....(%s)\n"
  },
  {
+  "offset": 598196,
+  "maxBytes": 11,
+  "text": "DWWL_Init\n"
+ },
+ {
+  "offset": 598208,
+  "maxBytes": 15,
+  "text": "DWWL_Term\n"
+ },
+ {
   "offset": 598480,
   "maxBytes": 19,
   "text": "Katman basarisiz oldu.\n"
@@ -530,6 +1985,21 @@
   "text": "Anormal aniEnd\n"
  },
  {
+  "offset": 598636,
+  "maxBytes": 7,
+  "text": "Main"
+ },
+ {
+  "offset": 598644,
+  "maxBytes": 7,
+  "text": "FSYM"
+ },
+ {
+  "offset": 598652,
+  "maxBytes": 3,
+  "text": "TGL"
+ },
+ {
   "offset": 598656,
   "maxBytes": 15,
   "text": "Software\\%s\\%s"
@@ -553,6 +2023,21 @@
   "offset": 598776,
   "maxBytes": 19,
   "text": "bgm oynatiliyor.....%s\n"
+ },
+ {
+  "offset": 598880,
+  "maxBytes": 3,
+  "text": "wzE"
+ },
+ {
+  "offset": 598896,
+  "maxBytes": 31,
+  "text": "XvJ"
+ },
+ {
+  "offset": 598960,
+  "maxBytes": 123,
+  "text": "pvJ"
  },
  {
   "offset": 618496,
@@ -597,12 +2082,12 @@
  {
   "offset": 618737,
   "maxBytes": 11,
-  "text": "Store#Owner"
+  "text": "Dükkan#Sahibi"
  },
  {
   "offset": 618749,
   "maxBytes": 14,
-  "text": "Battler#Banzai"
+  "text": "Savaşçı#Banzai"
  },
  {
   "offset": 618764,
@@ -652,7 +2137,7 @@
  {
   "offset": 619004,
   "maxBytes": 13,
-  "text": "“Welcome～”"
+  "text": "“Hoş geldiniz～”"
  },
  {
   "offset": 619018,
