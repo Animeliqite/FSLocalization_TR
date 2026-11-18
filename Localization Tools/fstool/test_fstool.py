@@ -10,6 +10,27 @@ import fstool
 
 
 class ScrSourceValidationTests(unittest.TestCase):
+    def test_relocates_conditional_jump_past_translated_dialogue(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            payload = b"\x81\x67Hello\x81\x68"
+            dialogue = fstool.SCR_OPCODE + struct.pack("<I", len(payload)) + payload
+            original_target = 7 + len(dialogue)
+            source = root / "scene.scr"
+            source.write_bytes(b"\x02\x12\x00" + struct.pack("<I", original_target)
+                               + dialogue + b"\x07\x5d\x00\x01")
+            dialogues = root / "dialogues.json"
+            dialogues.write_text(json.dumps([{
+                "opcode_offset": "0x7", "translation": "Longer translation"
+            }]), encoding="utf-8")
+            output = root / "output.scr"
+            with contextlib.redirect_stdout(io.StringIO()):
+                fstool.rebuild_scr(source, dialogues, output)
+            result = output.read_bytes()
+            target = struct.unpack_from("<I", result, 3)[0]
+            self.assertEqual(target, original_target + len("Longer translation") - len("Hello"))
+            self.assertEqual(result[target:target + 4], b"\x07\x5d\x00\x01")
+
     def test_relocates_forward_and_backward_script_jumps(self):
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)

@@ -216,7 +216,7 @@ def rebuild_scr(original_scr_path, json_path, output_scr_path, encoding="cp932")
         return position + sum(change for end, change in size_changes if end <= position)
 
     for start, end in code_ranges:
-        for opcode in (b"\x02\x0f\x00", b"\x02\x13\x00"):
+        for opcode in (b"\x02\x0f\x00", b"\x02\x12\x00", b"\x02\x13\x00"):
             pos = data.find(opcode, start, end)
             while pos != -1 and pos + 7 <= end:
                 target = struct.unpack_from("<I", data, pos + 3)[0]
