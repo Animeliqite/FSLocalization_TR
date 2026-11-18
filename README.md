@@ -1,6 +1,29 @@
 # FarlandSymphonyLocalization
 Turkish localization project for the abandonware game Farland Symphony, released in 2001.
 
+## Save editing (experimental)
+
+The save tool lists party members and edits a **new copy** of a save. Close the
+game first and keep a backup. From the repository root, for example:
+
+```powershell
+python "Localization Tools\savetool\savetool.py" show "Farland Symphony\fs02.sav"
+python "Localization Tools\savetool\savetool.py" edit "Farland Symphony\fs02.sav" "Farland Symphony\fs03.sav" --character 1 --level 10 --max-hp 150 --int 30
+```
+
+Character indices come from `show` and start at zero. Supported fields are
+`--level`, `--max-hp`, `--str`, `--con`, `--dex`, `--int`, and `--luk`.
+The tool rejects existing output files and limits values conservatively:
+level and attributes 1–99, maximum HP 1–999. It does not recalculate other
+stats when changing level. On load the game resets current HP to maximum HP;
+editing maximum HP also sets current HP to match.
+
+The layout was identified from the included English executable and saves;
+other versions and gameplay effects have not been verified. In-game
+equipment bonuses can make displayed stats differ from saved base values.
+After making a copy, load it in game and verify it before continuing. Save
+changes made in the game may overwrite the edited slot.
+
 ## Testing longer item translations
 
 The JSON DAT compiler normally limits translations to the original string length.
