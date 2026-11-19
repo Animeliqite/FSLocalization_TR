@@ -1309,6 +1309,182 @@
     "translation": ""
   },
   {
+    "id": 153,
+    "opcode_offset": "0x301a",
+    "text_offset": "0x3033",
+    "original_length": 21,
+    "voice": "#120086",
+    "speaker": "Luke",
+    "speaker_translation": "",
+    "original": "We are like brothers.",
+    "translation": ""
+  },
+  {
+    "id": 154,
+    "opcode_offset": "0x304b",
+    "text_offset": "0x3063",
+    "original_length": 34,
+    "voice": "#010663",
+    "speaker": "Adi",
+    "speaker_translation": "",
+    "original": "... Both sides of the same coin...",
+    "translation": ""
+  },
+  {
+    "id": 155,
+    "opcode_offset": "0x30a0",
+    "text_offset": "0x30b9",
+    "original_length": 59,
+    "voice": "#120087",
+    "speaker": "Luke",
+    "speaker_translation": "",
+    "original": "Yes, and we sometimes see each other's\\nlife in our dreams.",
+    "translation": ""
+  },
+  {
+    "id": 156,
+    "opcode_offset": "0x30f7",
+    "text_offset": "0x310f",
+    "original_length": 39,
+    "voice": "#010664",
+    "speaker": "Adi",
+    "speaker_translation": "",
+    "original": "Through our dreams, we know each other.",
+    "translation": ""
+  },
+  {
+    "id": 157,
+    "opcode_offset": "0x3139",
+    "text_offset": "0x3152",
+    "original_length": 10,
+    "voice": "#120088",
+    "speaker": "Luke",
+    "speaker_translation": "",
+    "original": "... Right.",
+    "translation": ""
+  },
+  {
+    "id": 158,
+    "opcode_offset": "0x3177",
+    "text_offset": "0x318f",
+    "original_length": 55,
+    "voice": "#010665",
+    "speaker": "Adi",
+    "speaker_translation": "",
+    "original": "Then you were always in that dark prison-\\nlike room...",
+    "translation": ""
+  },
+  {
+    "id": 159,
+    "opcode_offset": "0x3205",
+    "text_offset": "0x321e",
+    "original_length": 3,
+    "voice": "#120089",
+    "speaker": "Luke",
+    "speaker_translation": "",
+    "original": "...",
+    "translation": ""
+  },
+  {
+    "id": 160,
+    "opcode_offset": "0x323c",
+    "text_offset": "0x3255",
+    "original_length": 47,
+    "voice": "#120090",
+    "speaker": "Luke",
+    "speaker_translation": "",
+    "original": "... I dream about being loved and\\nprotected...",
+    "translation": ""
+  },
+  {
+    "id": 161,
+    "opcode_offset": "0x3287",
+    "text_offset": "0x329f",
+    "original_length": 3,
+    "voice": "#010666",
+    "speaker": "Adi",
+    "speaker_translation": "",
+    "original": "...",
+    "translation": ""
+  },
+  {
+    "id": 162,
+    "opcode_offset": "0x32a5",
+    "text_offset": "0x32be",
+    "original_length": 64,
+    "voice": "#120091",
+    "speaker": "Luke",
+    "speaker_translation": "",
+    "original": "A dream of you having everything I don't\\nhave and want to have.",
+    "translation": ""
+  },
+  {
+    "id": 163,
+    "opcode_offset": "0x3319",
+    "text_offset": "0x3331",
+    "original_length": 11,
+    "voice": "#010667",
+    "speaker": "Adi",
+    "speaker_translation": "",
+    "original": "... Luke...",
+    "translation": ""
+  },
+  {
+    "id": 164,
+    "opcode_offset": "0x333f",
+    "text_offset": "0x3358",
+    "original_length": 71,
+    "voice": "#120092",
+    "speaker": "Luke",
+    "speaker_translation": "",
+    "original": "No matter how much I wish for it,\\nI will never be able to obtain it...",
+    "translation": ""
+  },
+  {
+    "id": 165,
+    "opcode_offset": "0x33a2",
+    "text_offset": "0x33bb",
+    "original_length": 74,
+    "voice": "#120093",
+    "speaker": "Luke",
+    "speaker_translation": "",
+    "original": "... You are always in the light,\\nso you will never understand how I feel!",
+    "translation": ""
+  },
+  {
+    "id": 166,
+    "opcode_offset": "0x3453",
+    "text_offset": "0x346b",
+    "original_length": 3,
+    "voice": "#010668",
+    "speaker": "Adi",
+    "speaker_translation": "",
+    "original": "...",
+    "translation": ""
+  },
+  {
+    "id": 167,
+    "opcode_offset": "0x3471",
+    "text_offset": "0x3489",
+    "original_length": 36,
+    "voice": "#010669",
+    "speaker": "Adi",
+    "speaker_translation": "",
+    "original": "... That may be true...\\nBut Luke...",
+    "translation": ""
+  },
+  {
+    "id": 168,
+    "opcode_offset": "0x34b0",
+    "text_offset": "0x34c8",
+    "original_length": 46,
+    "voice": "#010670",
+    "speaker": "Adi",
+    "speaker_translation": "",
+    "original": "... I...\\nI cannot lose to you no matter what!",
+    "translation": ""
+  },
+  {
     "id": 120,
     "opcode_offset": "0x350e",
     "text_offset": "0x352e",
@@ -1614,6 +1790,39 @@
     "speaker": "Saia",
     "speaker_translation": "",
     "original": "Ah!",
+    "translation": ""
+  },
+  {
+    "id": 169,
+    "opcode_offset": "0x3f0f",
+    "text_offset": "0x3f2f",
+    "original_length": 51,
+    "voice": "#020320",
+    "speaker": "Saia",
+    "speaker_translation": "",
+    "original": "Tia... She must be an important person for\\nLuke...",
+    "translation": ""
+  },
+  {
+    "id": 170,
+    "opcode_offset": "0x3f65",
+    "text_offset": "0x3f85",
+    "original_length": 32,
+    "voice": "#020321",
+    "speaker": "Saia",
+    "speaker_translation": "",
+    "original": "What is it? I feel weird inside.",
+    "translation": ""
+  },
+  {
+    "id": 171,
+    "opcode_offset": "0x3fa8",
+    "text_offset": "0x3fc8",
+    "original_length": 21,
+    "voice": "#020322",
+    "speaker": "Saia",
+    "speaker_translation": "",
+    "original": "What is this feeling?",
     "translation": ""
   },
   {

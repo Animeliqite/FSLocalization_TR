@@ -151,7 +151,7 @@
     "speaker": "Saia",
     "speaker_translation": "",
     "original": "Geez, what is it,\\nscreaming when you see my face...",
-    "translation": "Tanrım, böyle yüzümü\\ngörünce çığlık attın ya, ne oldu?"
+    "translation": "Tanrım, böyle yüzümü görünce\\nçığlık attın ya, ne oldu?"
   },
   {
     "id": 15,
@@ -184,7 +184,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "... A dream where this big monster\\ngrabbed me.",
-    "translation": "... Büyük canavarın\\nbeni koca elleriyle tuttuğu rüya."
+    "translation": "... Büyük canavarın beni koca\\nelleriyle tuttuğu rüya."
   },
   {
     "id": 18,
@@ -228,7 +228,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "D-Don't laugh!\\nJust because you're a little older doesn't\\nmean you can act like a big sister.",
-    "translation": "G-Gülme!\\nBenden azıcık da olsa büyük olman bana ablammış\\ngibi davranabileceğin anlamına gelmiyor."
+    "translation": "G-Gülme! Benden azıcık da olsa\\nbüyük olman bana ablammış gibi\\ndavranabileceğin anlamına gelmiyor."
   },
   {
     "id": 22,
@@ -239,7 +239,7 @@
     "speaker": "Saia",
     "speaker_translation": "",
     "original": "But I am your big sister.\\nEven if not by blood,\\nyou're my cute little bro~",
-    "translation": "Ama ben senin ablanım.\\nKan bağımız olmasa da,\\nsen benim sevimli küçük kardeşimsin~"
+    "translation": "Ama ben senin ablanım.\\nKan bağımız olmasa da, sen benim\\nsevimli küçük kardeşimsin~"
   },
   {
     "id": 23,
@@ -261,7 +261,7 @@
     "speaker": "Saia",
     "speaker_translation": "",
     "original": "... Although you may be a brat.",
-    "translation": "... Tabii bazen veletlik de yapmıyor değilsin."
+    "translation": "... Tabii bazen veletlik de yapmıyor\\ndeğilsin."
   },
   {
     "id": 25,
@@ -360,7 +360,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "Ugh... More practice, I guess.",
-    "translation": "Off... Daha fazla antrenman yapacağım, sanırım."
+    "translation": "Off... Daha fazla antrenman yapacağım\\nsanırım."
   },
   {
     "id": 34,
@@ -459,7 +459,7 @@
     "speaker": "Talis",
     "speaker_translation": "",
     "original": "Not enough?\\nThen you get to do 5000 strikes per day\\nfrom today.",
-    "translation": "Yetersiz mi diyecektin?\\nO zaman bugünden itibaren 5000 atış yapıyorsun."
+    "translation": "Yetersiz mi diyecektin?\\nO zaman bugünden itibaren 5000 atış\\nyapıyorsun."
   },
   {
     "id": 43,
@@ -473,6 +473,17 @@
     "translation": "Eh!?"
   },
   {
+    "id": 181,
+    "opcode_offset": "0x1277",
+    "text_offset": "0x128f",
+    "original_length": 70,
+    "voice": "#010020",
+    "speaker": "Adi",
+    "speaker_translation": "",
+    "original": "First of all, why is my magic teacher\\nteaching me how to use a sword?",
+    "translation": "Öncelikle, neden büyü hocam bana\\nkılıç kullanmayı öğretiyor?"
+  },
+  {
     "id": 44,
     "opcode_offset": "0x12d8",
     "text_offset": "0x12f2",
@@ -481,7 +492,7 @@
     "speaker": "Talis",
     "speaker_translation": "",
     "original": "Hm? You were thinking why a magus like me\\nis teaching you how to use swords, right?",
-    "translation": "Hım? Benim gibi bir büyücünün sana\\nnasıl kılıç kullanman gerektiğini öğretmemin nedenini merak ediyordun, değil mi?"
+    "translation": "Hım? Benim gibi bir büyücünün sana nasıl\\n kılıç kullanman gerektiğini öğretmemin\\nnedenini merak ediyordun, değil mi?"
   },
   {
     "id": 45,
@@ -756,7 +767,7 @@
     "speaker": "Saia",
     "speaker_translation": "",
     "original": "... Brother,\\naren't you being a little hard on Adi?",
-    "translation": "... Abi,\\nsence Adi'ye biraz fazla katı davranmıyor musun?"
+    "translation": "... Abi, sence Adi'ye biraz fazla katı\\ndavranmıyor musun?"
   },
   {
     "id": 70,
@@ -932,7 +943,7 @@
     "speaker": "Saia",
     "speaker_translation": "",
     "original": "Haha, Adi,\\nyou really like Mo's vegetables,\\ndon't you?",
-    "translation": "Haha, Adi,\\nsen Mo'nun sebzelerini gerçekten seviyorsun,\\ndeğil mi?"
+    "translation": "Haha, Adi, sen Mo'nun sebzelerini\\ngerçekten seviyorsun, değil mi?"
   },
   {
     "id": 86,
@@ -965,7 +976,7 @@
     "speaker": "Saia",
     "speaker_translation": "",
     "original": "And he told us to hunt some wild boars.",
-    "translation": "Bir de dedi ki biraz yaban domuzu avlamalıyız."
+    "translation": "Bir de dedi ki biraz yaban domuzu\\navlamalıyız."
   },
   {
     "id": 89,
@@ -987,7 +998,7 @@
     "speaker": "Saia",
     "speaker_translation": "",
     "original": "He said there's too many of them this year\\nand they're smashing up the farm.\\nHe said they should make a good gift.",
-    "translation": "Dediğine göre bu yıl çok fazla varmış ve çiftliği mahvediyormuş.\\nİyi bir hediye olarak iş görebileceğini söyledi."
+    "translation": "Dediğine göre bu yıl çok fazla varmış ve\\nçiftliği mahvediyormuş. İyi bir hediye\\nolarak iş görebileceğini söyledi."
   },
   {
     "id": 91,
@@ -1045,6 +1056,17 @@
     "translation": "Hım!\\nGüçsüz bir kıza bunları söylediğin için\\nböyle de haddini bildiririm işte!"
   },
   {
+    "id": 182,
+    "opcode_offset": "0x27f1",
+    "text_offset": "0x2811",
+    "original_length": 6,
+    "voice": "#010043",
+    "speaker": "Adi",
+    "speaker_translation": "",
+    "original": "Frail?",
+    "translation": "Güçsüz mü?"
+  },
+  {
     "id": 96,
     "opcode_offset": "0x2844",
     "text_offset": "0x2865",
@@ -1086,7 +1108,7 @@
     "speaker": "Saia",
     "speaker_translation": "",
     "original": "Aren't there too many?\\nWill we be all right by ourselves?",
-    "translation": "Çok fazla değiller mi?\\nSence üstesinden sağ sağlim çıkabilecek miyiz?"
+    "translation": "Çok fazla değiller mi?\\nSence üstesinden sağ sağlim çıkabilecek\\nmiyiz?"
   },
   {
     "id": 100,
@@ -1097,7 +1119,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "It's all right.\\nI'm not training every day for nothing.",
-    "translation": "Sıkıntı yok.\\nHiçbir şey için her gün antrenman yapmadım."
+    "translation": "Sıkıntı yok.\\nBoşuna her gün antrenman yapmadım."
   },
   {
     "id": 101,
@@ -1108,7 +1130,7 @@
     "speaker": "Saia",
     "speaker_translation": "",
     "original": "Hehe, then I guess I'll see.",
-    "translation": "Hehe, o zaman nasıl biri olduğunu göreceğim."
+    "translation": "Hehe, o zaman ne kadar ilerlediğini\\ngöreceğim."
   },
   {
     "id": 102,
@@ -1702,7 +1724,7 @@
     "speaker": "Mo",
     "speaker_translation": "",
     "original": "You carry too much of a burden by\\nyourself.\\nTell me if there's anything I can do.",
-    "translation": "Tüm yükü kendin üzerinde\\ntaşıyorsun.\\nEğer yapabileceğim bir şey varsa söyle."
+    "translation": "Tüm yükü kendin üzerinde taşıyorsun.\\nEğer yapabileceğim bir şey varsa söyle."
   },
   {
     "id": 156,
@@ -1922,7 +1944,7 @@
     "speaker": "Luke",
     "speaker_translation": "",
     "original": "... How many more would I have to kill\\njust so I can kill my other half?",
-    "translation": "... Bedenimden geriye kalanı da öldürmek için\\ndaha ne kadar kişi öldürmeliyim?"
+    "translation": "... Bedenimden geriye kalanı da öldürmek\\niçin daha ne kadar kişi öldürmeliyim?"
   },
   {
     "id": 176,

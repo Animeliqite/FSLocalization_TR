@@ -836,6 +836,28 @@
     "translation": "Ben mi? Ben gezgin bir ozanım."
   },
   {
+    "id": 251,
+    "opcode_offset": "0x3c74",
+    "text_offset": "0x3c99",
+    "original_length": 8,
+    "voice": "#040061",
+    "speaker": "Labi",
+    "speaker_translation": "",
+    "original": "B-a-r-d?",
+    "translation": "O-z-a-n?"
+  },
+  {
+    "id": 252,
+    "opcode_offset": "0x3cce",
+    "text_offset": "0x3cee",
+    "original_length": 5,
+    "voice": "#020139",
+    "speaker": "Saia",
+    "speaker_translation": "",
+    "original": "Bard?",
+    "translation": ""
+  },
+  {
     "id": 77,
     "opcode_offset": "0x3d36",
     "text_offset": "0x3d58",
@@ -944,6 +966,17 @@
     "speaker_translation": "",
     "original": "I'm Labi!",
     "translation": "Ben Labi!"
+  },
+  {
+    "id": 253,
+    "opcode_offset": "0x4154",
+    "text_offset": "0x4176",
+    "original_length": 29,
+    "voice": "#050027",
+    "speaker": "Firrus",
+    "speaker_translation": "",
+    "original": "... She looks like Felicia...",
+    "translation": "... Felicia'ya benziyor..."
   },
   {
     "id": 87,
@@ -1659,6 +1692,17 @@
     "speaker_translation": "",
     "original": "I guess I have a bad reputation.\\nThis is a good time. Get them!",
     "translation": "Sanırım kötü bir üne sahibim.\\nBu iyi bir zaman. Onlara saldırın!"
+  },
+  {
+    "id": 254,
+    "opcode_offset": "0x7a5d",
+    "text_offset": "0x7a80",
+    "original_length": 34,
+    "voice": "#080033",
+    "speaker": "Vanity",
+    "speaker_translation": "",
+    "original": "That boy... The one from before...",
+    "translation": "O çocuk... Önceden gördüğüm kişi..."
   },
   {
     "id": 152,

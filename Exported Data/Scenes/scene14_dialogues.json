@@ -1254,6 +1254,17 @@
     "translation": ""
   },
   {
+    "id": 377,
+    "opcode_offset": "0x3b9d",
+    "text_offset": "0x3bbf",
+    "original_length": 50,
+    "voice": "#070169",
+    "speaker": "Talis",
+    "speaker_translation": "",
+    "original": "Heh, he's gotten stronger since I last saw\\nhim...",
+    "translation": ""
+  },
+  {
     "id": 115,
     "opcode_offset": "0x3c47",
     "text_offset": "0x3c67",
@@ -2340,6 +2351,39 @@
     "speaker": "Vanity",
     "speaker_translation": "",
     "original": "Adi, Adi!",
+    "translation": ""
+  },
+  {
+    "id": 378,
+    "opcode_offset": "0x70cb",
+    "text_offset": "0x70e6",
+    "original_length": 31,
+    "voice": "#080184",
+    "speaker": "Vanity",
+    "speaker_translation": "",
+    "original": "I was called by Master Ulras...",
+    "translation": ""
+  },
+  {
+    "id": 379,
+    "opcode_offset": "0x711b",
+    "text_offset": "0x7136",
+    "original_length": 15,
+    "voice": "#080185",
+    "speaker": "Vanity",
+    "speaker_translation": "",
+    "original": "... A puppet...",
+    "translation": ""
+  },
+  {
+    "id": 380,
+    "opcode_offset": "0x7148",
+    "text_offset": "0x7163",
+    "original_length": 7,
+    "voice": "#080186",
+    "speaker": "Vanity",
+    "speaker_translation": "",
+    "original": "N-No...",
     "translation": ""
   },
   {
@@ -3528,6 +3572,17 @@
     "speaker": "Talis",
     "speaker_translation": "",
     "original": "Is it super healing!?",
+    "translation": ""
+  },
+  {
+    "id": 381,
+    "opcode_offset": "0x9f91",
+    "text_offset": "0x9fb4",
+    "original_length": 41,
+    "voice": "#070206",
+    "speaker": "Talis",
+    "speaker_translation": "",
+    "original": "He certainly is like a small demon god...",
     "translation": ""
   },
   {

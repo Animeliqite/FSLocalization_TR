@@ -275,6 +275,17 @@
     "translation": ""
   },
   {
+    "id": 338,
+    "opcode_offset": "0x37c0",
+    "text_offset": "0x37e1",
+    "original_length": 48,
+    "voice": "#040087",
+    "speaker": "Labi",
+    "speaker_translation": "",
+    "original": "Firry...\\nHe doesn't know he's bad at singing...",
+    "translation": ""
+  },
+  {
     "id": 26,
     "opcode_offset": "0x38dc",
     "text_offset": "0x38fc",
@@ -360,6 +371,17 @@
     "speaker": "Firrus",
     "speaker_translation": "",
     "original": "Oh, Adi!! My buddy.\\nIt seems that you're the only one who can\\nunderstand what art is.",
+    "translation": ""
+  },
+  {
+    "id": 339,
+    "opcode_offset": "0x3d4c",
+    "text_offset": "0x3d6d",
+    "original_length": 71,
+    "voice": "#020196",
+    "speaker": "Saia",
+    "speaker_translation": "",
+    "original": "Come to think of it, Brother,\\nyou didn't teach Adi anything about art.",
     "translation": ""
   },
   {
@@ -836,6 +858,50 @@
     "translation": ""
   },
   {
+    "id": 340,
+    "opcode_offset": "0x5aaf",
+    "text_offset": "0x5ad2",
+    "original_length": 28,
+    "voice": "#060001",
+    "speaker": "?????",
+    "speaker_translation": "",
+    "original": "Those dishes look delicious.",
+    "translation": ""
+  },
+  {
+    "id": 341,
+    "opcode_offset": "0x5af1",
+    "text_offset": "0x5b14",
+    "original_length": 41,
+    "voice": "#060002",
+    "speaker": "?????",
+    "speaker_translation": "",
+    "original": "... I regret that I left my purse behind.",
+    "translation": ""
+  },
+  {
+    "id": 342,
+    "opcode_offset": "0x5b40",
+    "text_offset": "0x5b63",
+    "original_length": 37,
+    "voice": "#060003",
+    "speaker": "?????",
+    "speaker_translation": "",
+    "original": "It was careless of me, of all people.",
+    "translation": ""
+  },
+  {
+    "id": 343,
+    "opcode_offset": "0x5ba0",
+    "text_offset": "0x5bc1",
+    "original_length": 22,
+    "voice": "#060004",
+    "speaker": "?????",
+    "speaker_translation": "",
+    "original": "But, I sure am hungry.",
+    "translation": ""
+  },
+  {
     "id": 77,
     "opcode_offset": "0x5c04",
     "text_offset": "0x5c2b",
@@ -910,6 +976,28 @@
     "speaker": "?????",
     "speaker_translation": "",
     "original": "... O-Okay.\\nI shall allow you to eat with me.",
+    "translation": ""
+  },
+  {
+    "id": 344,
+    "opcode_offset": "0x60d2",
+    "text_offset": "0x60f9",
+    "original_length": 35,
+    "voice": "#010337",
+    "speaker": "Adi",
+    "speaker_translation": "",
+    "original": "S-She seems to have a big attitude.",
+    "translation": ""
+  },
+  {
+    "id": 345,
+    "opcode_offset": "0x611f",
+    "text_offset": "0x6140",
+    "original_length": 26,
+    "voice": "#020208",
+    "speaker": "Saia",
+    "speaker_translation": "",
+    "original": "Yeah, she's a bit strange.",
     "translation": ""
   },
   {
@@ -1969,6 +2057,50 @@
     "translation": ""
   },
   {
+    "id": 346,
+    "opcode_offset": "0xa07e",
+    "text_offset": "0xa0a5",
+    "original_length": 38,
+    "voice": "#010360",
+    "speaker": "Adi",
+    "speaker_translation": "",
+    "original": "She's apologizing like she's the boss.",
+    "translation": ""
+  },
+  {
+    "id": 347,
+    "opcode_offset": "0xa0ce",
+    "text_offset": "0xa0ef",
+    "original_length": 26,
+    "voice": "#020221",
+    "speaker": "Saia",
+    "speaker_translation": "",
+    "original": "Well, she is the princess.",
+    "translation": ""
+  },
+  {
+    "id": 348,
+    "opcode_offset": "0xa10c",
+    "text_offset": "0xa12d",
+    "original_length": 40,
+    "voice": "#040102",
+    "speaker": "Labi",
+    "speaker_translation": "",
+    "original": "... You can't judge a book by its cover.",
+    "translation": ""
+  },
+  {
+    "id": 349,
+    "opcode_offset": "0xa158",
+    "text_offset": "0xa17e",
+    "original_length": 6,
+    "voice": "#050104",
+    "speaker": "Firrus",
+    "speaker_translation": "",
+    "original": "Right.",
+    "translation": ""
+  },
+  {
     "id": 180,
     "opcode_offset": "0xa1a9",
     "text_offset": "0xa1cb",
@@ -2442,6 +2574,17 @@
     "translation": ""
   },
   {
+    "id": 350,
+    "opcode_offset": "0xb86d",
+    "text_offset": "0xb890",
+    "original_length": 52,
+    "voice": "#010370",
+    "speaker": "Adi",
+    "speaker_translation": "",
+    "original": "Tia?\\n... I've seen that person somewhere\\nbefore...",
+    "translation": ""
+  },
+  {
     "id": 223,
     "opcode_offset": "0xb901",
     "text_offset": "0xb927",
@@ -2461,6 +2604,17 @@
     "speaker": "Luke",
     "speaker_translation": "",
     "original": "... Saia, was it? This is our destiny.",
+    "translation": ""
+  },
+  {
+    "id": 351,
+    "opcode_offset": "0xbad7",
+    "text_offset": "0xbafa",
+    "original_length": 97,
+    "voice": "#010371",
+    "speaker": "Adi",
+    "speaker_translation": "",
+    "original": "A dream... Yes,\\nI saw that person in my dream. That person\\nwas being kind to me in a dark room.",
     "translation": ""
   },
   {
@@ -2637,6 +2791,17 @@
     "speaker": "Luke",
     "speaker_translation": "",
     "original": "... !\\nThe Artifact must have been activated!",
+    "translation": ""
+  },
+  {
+    "id": 352,
+    "opcode_offset": "0xca39",
+    "text_offset": "0xca5c",
+    "original_length": 36,
+    "voice": "#010374",
+    "speaker": "Adi",
+    "speaker_translation": "",
+    "original": "Huh? I know how to use this thing...",
     "translation": ""
   },
   {
@@ -3014,6 +3179,17 @@
     "translation": ""
   },
   {
+    "id": 353,
+    "opcode_offset": "0xd990",
+    "text_offset": "0xd9b1",
+    "original_length": 33,
+    "voice": "#060070",
+    "speaker": "Shifa",
+    "speaker_translation": "",
+    "original": "Hmm, he seems to have a reason...",
+    "translation": ""
+  },
+  {
     "id": 275,
     "opcode_offset": "0xd9d5",
     "text_offset": "0xd9f6",
@@ -3341,6 +3517,17 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "Yeah, and I want to ask her about what to\\ndo now too.",
+    "translation": ""
+  },
+  {
+    "id": 354,
+    "opcode_offset": "0xe731",
+    "text_offset": "0xe751",
+    "original_length": 36,
+    "voice": "#010389",
+    "speaker": "Adi",
+    "speaker_translation": "",
+    "original": "And, why I could use the Artifact...",
     "translation": ""
   },
   {

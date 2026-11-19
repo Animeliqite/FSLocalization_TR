@@ -110,6 +110,50 @@
     "translation": ""
   },
   {
+    "id": 353,
+    "opcode_offset": "0xb75",
+    "text_offset": "0xb95",
+    "original_length": 31,
+    "voice": "#010466",
+    "speaker": "Adi",
+    "speaker_translation": "",
+    "original": "Vanity... She had red hair too.",
+    "translation": ""
+  },
+  {
+    "id": 354,
+    "opcode_offset": "0xbb7",
+    "text_offset": "0xbd7",
+    "original_length": 15,
+    "voice": "#010467",
+    "speaker": "Adi",
+    "speaker_translation": "",
+    "original": "At that time...",
+    "translation": ""
+  },
+  {
+    "id": 355,
+    "opcode_offset": "0xc2e",
+    "text_offset": "0xc4e",
+    "original_length": 22,
+    "voice": "#010468",
+    "speaker": "Adi",
+    "speaker_translation": "",
+    "original": "Is Vanity one of them?",
+    "translation": ""
+  },
+  {
+    "id": 356,
+    "opcode_offset": "0xc67",
+    "text_offset": "0xc87",
+    "original_length": 25,
+    "voice": "#010469",
+    "speaker": "Adi",
+    "speaker_translation": "",
+    "original": "... But she was crying...",
+    "translation": ""
+  },
+  {
     "id": 11,
     "opcode_offset": "0xcd6",
     "text_offset": "0xcfb",
@@ -385,6 +429,17 @@
     "translation": ""
   },
   {
+    "id": 357,
+    "opcode_offset": "0x1e67",
+    "text_offset": "0x1e89",
+    "original_length": 53,
+    "voice": "#050167",
+    "speaker": "Firrus",
+    "speaker_translation": "",
+    "original": "... What is it?\\nIt feels like someone's watching us.",
+    "translation": ""
+  },
+  {
     "id": 36,
     "opcode_offset": "0x1f07",
     "text_offset": "0x1f24",
@@ -426,6 +481,17 @@
     "speaker": "???",
     "speaker_translation": "",
     "original": "Ah!",
+    "translation": ""
+  },
+  {
+    "id": 358,
+    "opcode_offset": "0x2115",
+    "text_offset": "0x2138",
+    "original_length": 27,
+    "voice": "#050169",
+    "speaker": "Firrus",
+    "speaker_translation": "",
+    "original": "... She looks like Felicia.",
     "translation": ""
   },
   {
@@ -1991,6 +2057,17 @@
     "translation": ""
   },
   {
+    "id": 359,
+    "opcode_offset": "0x62aa",
+    "text_offset": "0x62cd",
+    "original_length": 63,
+    "voice": "#050224",
+    "speaker": "Firrus",
+    "speaker_translation": "",
+    "original": "What are they talking about? Monk?\\nDo they mean the Dark Monk?",
+    "translation": ""
+  },
+  {
     "id": 182,
     "opcode_offset": "0x630f",
     "text_offset": "0x632e",
@@ -2703,6 +2780,28 @@
     "speaker": "Lia",
     "speaker_translation": "",
     "original": "Thanks... for being kind to me...",
+    "translation": ""
+  },
+  {
+    "id": 360,
+    "opcode_offset": "0x8652",
+    "text_offset": "0x866a",
+    "original_length": 63,
+    "voice": "#150066",
+    "speaker": "Lia",
+    "speaker_translation": "",
+    "original": "It's all right...\\nThis town was already gone a long time\\nago.",
+    "translation": ""
+  },
+  {
+    "id": 361,
+    "opcode_offset": "0x86ac",
+    "text_offset": "0x86c4",
+    "original_length": 52,
+    "voice": "#150067",
+    "speaker": "Lia",
+    "speaker_translation": "",
+    "original": "So... it's all right...\\nThank you... Mister Firrus.",
     "translation": ""
   },
   {
@@ -3814,6 +3913,28 @@
     "speaker": "Firrus",
     "speaker_translation": "",
     "original": "Well...",
+    "translation": ""
+  },
+  {
+    "id": 362,
+    "opcode_offset": "0xcd39",
+    "text_offset": "0xcd5d",
+    "original_length": 52,
+    "voice": "#050261",
+    "speaker": "Firrus",
+    "speaker_translation": "",
+    "original": "I won't be able to get away with this\\nwound anyway.",
+    "translation": ""
+  },
+  {
+    "id": 363,
+    "opcode_offset": "0xcd94",
+    "text_offset": "0xcdb8",
+    "original_length": 35,
+    "voice": "#050262",
+    "speaker": "Firrus",
+    "speaker_translation": "",
+    "original": "Adi...\\nAt least you guys get away.",
     "translation": ""
   },
   {

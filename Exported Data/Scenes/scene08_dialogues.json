@@ -1111,6 +1111,17 @@
     "translation": ""
   },
   {
+    "id": 260,
+    "opcode_offset": "0x2fcf",
+    "text_offset": "0x2ff2",
+    "original_length": 53,
+    "voice": "#160098",
+    "speaker": "Aisha",
+    "speaker_translation": "",
+    "original": "Then he really must be that one from 15\\nyears ago...",
+    "translation": ""
+  },
+  {
     "id": 102,
     "opcode_offset": "0x3070",
     "text_offset": "0x3093",
@@ -1328,6 +1339,39 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "Oh, wait up!",
+    "translation": ""
+  },
+  {
+    "id": 261,
+    "opcode_offset": "0x3730",
+    "text_offset": "0x3753",
+    "original_length": 45,
+    "voice": "#160108",
+    "speaker": "Aisha",
+    "speaker_translation": "",
+    "original": "Sir Talis,\\nmay I tell the truth to that boy?",
+    "translation": ""
+  },
+  {
+    "id": 262,
+    "opcode_offset": "0x3783",
+    "text_offset": "0x37a6",
+    "original_length": 18,
+    "voice": "#160109",
+    "speaker": "Aisha",
+    "speaker_translation": "",
+    "original": "The cruel truth...",
+    "translation": ""
+  },
+  {
+    "id": 263,
+    "opcode_offset": "0x37bb",
+    "text_offset": "0x37de",
+    "original_length": 31,
+    "voice": "#160110",
+    "speaker": "Aisha",
+    "speaker_translation": "",
+    "original": "And he's such a good boy too...",
     "translation": ""
   },
   {
@@ -1581,6 +1625,17 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "Really?\\nI didn't know because I can't fly.",
+    "translation": ""
+  },
+  {
+    "id": 264,
+    "opcode_offset": "0x45b9",
+    "text_offset": "0x45db",
+    "original_length": 93,
+    "voice": "#050126",
+    "speaker": "Firrus",
+    "speaker_translation": "",
+    "original": "Adi, if flying was more tiring than\\nwalking, I would have just walked.\\nYou sure are simple.",
     "translation": ""
   },
   {
@@ -2002,6 +2057,28 @@
     "translation": ""
   },
   {
+    "id": 265,
+    "opcode_offset": "0x58ee",
+    "text_offset": "0x590e",
+    "original_length": 39,
+    "voice": "#020260",
+    "speaker": "Saia",
+    "speaker_translation": "",
+    "original": "Then do you want to hear Firrus's song?",
+    "translation": ""
+  },
+  {
+    "id": 266,
+    "opcode_offset": "0x5962",
+    "text_offset": "0x5983",
+    "original_length": 3,
+    "voice": "#040124",
+    "speaker": "Labi",
+    "speaker_translation": "",
+    "original": "...",
+    "translation": ""
+  },
+  {
     "id": 183,
     "opcode_offset": "0x599e",
     "text_offset": "0x59bf",
@@ -2010,6 +2087,17 @@
     "speaker": "Shifa",
     "speaker_translation": "",
     "original": "Oh yeah, you are a bard, right?\\nI would like to hear a song.",
+    "translation": ""
+  },
+  {
+    "id": 267,
+    "opcode_offset": "0x5ad8",
+    "text_offset": "0x5af8",
+    "original_length": 35,
+    "voice": "#040125",
+    "speaker": "Labi",
+    "speaker_translation": "",
+    "original": "Shifa!! Don't say needless things!!",
     "translation": ""
   },
   {
@@ -2054,6 +2142,61 @@
     "speaker": "Firrus",
     "speaker_translation": "",
     "original": "La~lala~, that courage is shining~~",
+    "translation": ""
+  },
+  {
+    "id": 268,
+    "opcode_offset": "0x5d70",
+    "text_offset": "0x5d8a",
+    "original_length": 12,
+    "voice": "#060099",
+    "speaker": "Shifa",
+    "speaker_translation": "",
+    "original": "T-This is...",
+    "translation": ""
+  },
+  {
+    "id": 269,
+    "opcode_offset": "0x5d99",
+    "text_offset": "0x5db2",
+    "original_length": 19,
+    "voice": "#020261",
+    "speaker": "Saia",
+    "speaker_translation": "",
+    "original": "Ugh, it's terrible.",
+    "translation": ""
+  },
+  {
+    "id": 270,
+    "opcode_offset": "0x5dc8",
+    "text_offset": "0x5de2",
+    "original_length": 15,
+    "voice": "#060100",
+    "speaker": "Shifa",
+    "speaker_translation": "",
+    "original": "This is a song?",
+    "translation": ""
+  },
+  {
+    "id": 271,
+    "opcode_offset": "0x5df4",
+    "text_offset": "0x5e0d",
+    "original_length": 41,
+    "voice": "#040126",
+    "speaker": "Labi",
+    "speaker_translation": "",
+    "original": "It's because you said a needless thing...",
+    "translation": ""
+  },
+  {
+    "id": 272,
+    "opcode_offset": "0x5e39",
+    "text_offset": "0x5e53",
+    "original_length": 33,
+    "voice": "#060101",
+    "speaker": "Shifa",
+    "speaker_translation": "",
+    "original": "S-Sorry. I've learned my lesson!!",
     "translation": ""
   },
   {
@@ -2142,6 +2285,39 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "What!? I wanna go in too!\\nI don't like baths,\\nbut I wanna get this sweat off of me.",
+    "translation": ""
+  },
+  {
+    "id": 273,
+    "opcode_offset": "0x666a",
+    "text_offset": "0x668c",
+    "original_length": 47,
+    "voice": "#050140",
+    "speaker": "Firrus",
+    "speaker_translation": "",
+    "original": "Adi,\\nbear this and something good will happen.",
+    "translation": ""
+  },
+  {
+    "id": 274,
+    "opcode_offset": "0x66be",
+    "text_offset": "0x66dd",
+    "original_length": 15,
+    "voice": "#010447",
+    "speaker": "Adi",
+    "speaker_translation": "",
+    "original": "Something good?",
+    "translation": ""
+  },
+  {
+    "id": 275,
+    "opcode_offset": "0x66ef",
+    "text_offset": "0x6711",
+    "original_length": 21,
+    "voice": "#050141",
+    "speaker": "Firrus",
+    "speaker_translation": "",
+    "original": "Yeah, leave it to me.",
     "translation": ""
   },
   {
@@ -2508,6 +2684,94 @@
     "translation": ""
   },
   {
+    "id": 276,
+    "opcode_offset": "0x734b",
+    "text_offset": "0x736d",
+    "original_length": 9,
+    "voice": "#050154",
+    "speaker": "Firrus",
+    "speaker_translation": "",
+    "original": "... Ohhh.",
+    "translation": ""
+  },
+  {
+    "id": 277,
+    "opcode_offset": "0x7379",
+    "text_offset": "0x7398",
+    "original_length": 3,
+    "voice": "#010457",
+    "speaker": "Adi",
+    "speaker_translation": "",
+    "original": "...",
+    "translation": ""
+  },
+  {
+    "id": 278,
+    "opcode_offset": "0x739e",
+    "text_offset": "0x73c0",
+    "original_length": 50,
+    "voice": "#050155",
+    "speaker": "Firrus",
+    "speaker_translation": "",
+    "original": "Everyone's beautiful.\\nThey're like angels, right?",
+    "translation": ""
+  },
+  {
+    "id": 279,
+    "opcode_offset": "0x73f5",
+    "text_offset": "0x7414",
+    "original_length": 3,
+    "voice": "#010458",
+    "speaker": "Adi",
+    "speaker_translation": "",
+    "original": "...",
+    "translation": ""
+  },
+  {
+    "id": 280,
+    "opcode_offset": "0x742d",
+    "text_offset": "0x7453",
+    "original_length": 18,
+    "voice": "#050156",
+    "speaker": "Firrus",
+    "speaker_translation": "",
+    "original": "What's wrong, Adi?",
+    "translation": ""
+  },
+  {
+    "id": 281,
+    "opcode_offset": "0x747b",
+    "text_offset": "0x749a",
+    "original_length": 10,
+    "voice": "#010459",
+    "speaker": "Adi",
+    "speaker_translation": "",
+    "original": "... Hmg...",
+    "translation": ""
+  },
+  {
+    "id": 282,
+    "opcode_offset": "0x74bc",
+    "text_offset": "0x74df",
+    "original_length": 36,
+    "voice": "#050157",
+    "speaker": "Firrus",
+    "speaker_translation": "",
+    "original": "Oh man, he's bleeding from his nose.",
+    "translation": ""
+  },
+  {
+    "id": 283,
+    "opcode_offset": "0x7543",
+    "text_offset": "0x7562",
+    "original_length": 8,
+    "voice": "#010460",
+    "speaker": "Adi",
+    "speaker_translation": "",
+    "original": "... Aww!",
+    "translation": ""
+  },
+  {
     "id": 229,
     "opcode_offset": "0x7582",
     "text_offset": "0x759b",
@@ -2516,6 +2780,17 @@
     "speaker": "Saia",
     "speaker_translation": "",
     "original": "Is someone there!?",
+    "translation": ""
+  },
+  {
+    "id": 284,
+    "opcode_offset": "0x75c5",
+    "text_offset": "0x75e8",
+    "original_length": 6,
+    "voice": "#050158",
+    "speaker": "Firrus",
+    "speaker_translation": "",
+    "original": "Crap!!",
     "translation": ""
   },
   {

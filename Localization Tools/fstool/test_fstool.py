@@ -9,6 +9,91 @@ from pathlib import Path
 import fstool
 
 
+class ScrDialogueExportTests(unittest.TestCase):
+    def setUp(self):
+        self.temp = tempfile.TemporaryDirectory()
+        self.addCleanup(self.temp.cleanup)
+        self.root = Path(self.temp.name)
+        self.source = self.root / "scene.scr"
+        self.output = self.root / "scene_dialogues.json"
+
+    @staticmethod
+    def block(payload):
+        return fstool.SCR_OPCODE + struct.pack("<I", len(payload)) + payload
+
+    def export(self):
+        with contextlib.redirect_stdout(io.StringIO()):
+            fstool.extract_dialogues(self.source, self.output)
+        return json.loads(self.output.read_text(encoding="utf-8"))
+
+    def test_preserves_existing_entries_and_extracts_thoughts(self):
+        normal = self.block(b"#001\x81@Adi\x81@\x81gHello\x81h")
+        thought = self.block(b"#002\x81@Adi\x81@\x81iWhy?\x81j")
+        self.source.write_bytes(normal + thought)
+        old = {
+            "id": 42, "opcode_offset": "0x0", "text_offset": "0x15",
+            "original_length": 5, "voice": "#001", "speaker": "Adi",
+            "speaker_translation": "Adi translated", "original": "Hello",
+            "translation": "Merhaba", "custom": "kept",
+        }
+        self.output.write_text(json.dumps([old]), encoding="utf-8")
+        rows = self.export()
+        self.assertEqual(rows[0], old)
+        self.assertEqual(rows[1]["id"], 43)
+        self.assertEqual(rows[1]["original"], "Why?")
+        self.assertEqual(rows[1]["speaker"], "Adi")
+        before = self.output.read_bytes()
+        self.export()
+        self.assertEqual(self.output.read_bytes(), before)
+
+        rows[1]["translation"] = "Neden?"
+        self.output.write_text(json.dumps(rows), encoding="utf-8")
+        rebuilt = self.root / "rebuilt.scr"
+        with contextlib.redirect_stdout(io.StringIO()):
+            fstool.rebuild_scr(self.source, self.output, rebuilt)
+        result = rebuilt.read_bytes()
+        self.assertIn(b"\x81gMerhaba\x81h", result)
+        self.assertIn(b"\x81iNeden?\x81j", result)
+        self.assertIn(b"Adi translated", result)
+
+    def test_unclosed_dialogue_preserves_missing_closing_marker(self):
+        payload = b"#001\x81@Adi\x81@\x81gHello"
+        self.source.write_bytes(self.block(payload))
+        rows = self.export()
+        self.assertEqual(rows[0]["original"], "Hello")
+        rows[0]["translation"] = "Merhaba"
+        self.output.write_text(json.dumps(rows), encoding="utf-8")
+        rebuilt = self.root / "rebuilt.scr"
+        with contextlib.redirect_stdout(io.StringIO()):
+            fstool.rebuild_scr(self.source, self.output, rebuilt)
+        self.assertEqual(rebuilt.read_bytes(), self.block(payload[:-5] + b"Merhaba"))
+
+    def test_existing_id_is_kept_when_new_dialogue_precedes_it(self):
+        thought = self.block(b"\x81iThought\x81j")
+        normal = self.block(b"\x81gHello\x81h")
+        self.source.write_bytes(thought + normal)
+        old = {
+            "id": 1, "opcode_offset": hex(len(thought)),
+            "text_offset": hex(len(thought) + 10),
+            "original": "Hello", "translation": "Merhaba",
+        }
+        self.output.write_text(json.dumps([old]), encoding="utf-8")
+        rows = self.export()
+        self.assertEqual(rows[0]["id"], 2)
+        self.assertEqual(rows[1], old)
+
+    def test_mismatched_source_does_not_overwrite_translations(self):
+        self.source.write_bytes(self.block(b"\x81gOther\x81h"))
+        original = json.dumps([{
+            "id": 1, "opcode_offset": "0x0", "text_offset": "0xa",
+            "original": "Hello", "translation": "Merhaba",
+        }]).encode("utf-8")
+        self.output.write_bytes(original)
+        with self.assertRaises(fstool.ScrSourceMismatchError):
+            self.export()
+        self.assertEqual(self.output.read_bytes(), original)
+
+
 class ScrSourceValidationTests(unittest.TestCase):
     def test_relocates_conditional_jump_past_translated_dialogue(self):
         with tempfile.TemporaryDirectory() as temp:

@@ -2068,6 +2068,17 @@
     "translation": ""
   },
   {
+    "id": 287,
+    "opcode_offset": "0x6747",
+    "text_offset": "0x6768",
+    "original_length": 28,
+    "voice": "#030227",
+    "speaker": "Mo",
+    "speaker_translation": "",
+    "original": "... Are you all right, Labi?",
+    "translation": ""
+  },
+  {
     "id": 189,
     "opcode_offset": "0x6785",
     "text_offset": "0x67a6",

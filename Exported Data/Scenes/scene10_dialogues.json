@@ -88,6 +88,17 @@
     "translation": ""
   },
   {
+    "id": 233,
+    "opcode_offset": "0x6ff",
+    "text_offset": "0x727",
+    "original_length": 66,
+    "voice": "#080052",
+    "speaker": "Vanity",
+    "speaker_translation": "",
+    "original": "He doesn't seem to have any serious\\ninjuries... Thank goodness...",
+    "translation": ""
+  },
+  {
     "id": 9,
     "opcode_offset": "0x76c",
     "text_offset": "0x785",
@@ -96,6 +107,17 @@
     "speaker": "Myuo",
     "speaker_translation": "",
     "original": "Is he there, Vani!?",
+    "translation": ""
+  },
+  {
+    "id": 234,
+    "opcode_offset": "0x811",
+    "text_offset": "0x834",
+    "original_length": 32,
+    "voice": "#080053",
+    "speaker": "Vanity",
+    "speaker_translation": "",
+    "original": "... Brother... What should I do?",
     "translation": ""
   },
   {
@@ -143,6 +165,39 @@
     "translation": ""
   },
   {
+    "id": 235,
+    "opcode_offset": "0x9a2",
+    "text_offset": "0x9c6",
+    "original_length": 15,
+    "voice": "#080056",
+    "speaker": "Vanity",
+    "speaker_translation": "",
+    "original": "Sorry, Brother.",
+    "translation": ""
+  },
+  {
+    "id": 236,
+    "opcode_offset": "0x9eb",
+    "text_offset": "0xa0e",
+    "original_length": 38,
+    "voice": "#080057",
+    "speaker": "Vanity",
+    "speaker_translation": "",
+    "original": "... But he'll be found at this rate...",
+    "translation": ""
+  },
+  {
+    "id": 237,
+    "opcode_offset": "0xaf6",
+    "text_offset": "0xb19",
+    "original_length": 29,
+    "voice": "#080058",
+    "speaker": "Vanity",
+    "speaker_translation": "",
+    "original": "... A cave... That should do!",
+    "translation": ""
+  },
+  {
     "id": 14,
     "opcode_offset": "0xc25",
     "text_offset": "0xc49",
@@ -151,6 +206,17 @@
     "speaker": "Vanity",
     "speaker_translation": "",
     "original": "Ugggh.",
+    "translation": ""
+  },
+  {
+    "id": 238,
+    "opcode_offset": "0xf0d",
+    "text_offset": "0xf30",
+    "original_length": 58,
+    "voice": "#080060",
+    "speaker": "Vanity",
+    "speaker_translation": "",
+    "original": "... The ground is a bit unstable.\\nI'll have to watch out.",
     "translation": ""
   },
   {
@@ -1463,6 +1529,50 @@
     "translation": ""
   },
   {
+    "id": 239,
+    "opcode_offset": "0x39e3",
+    "text_offset": "0x3a06",
+    "original_length": 14,
+    "voice": "#080116",
+    "speaker": "Vanity",
+    "speaker_translation": "",
+    "original": "Straight eyes?",
+    "translation": ""
+  },
+  {
+    "id": 240,
+    "opcode_offset": "0x3a17",
+    "text_offset": "0x3a3b",
+    "original_length": 58,
+    "voice": "#080117",
+    "speaker": "Vanity",
+    "speaker_translation": "",
+    "original": "Adi...\\nAt that time,\\nI thought your eyes were like that.",
+    "translation": ""
+  },
+  {
+    "id": 241,
+    "opcode_offset": "0x3a78",
+    "text_offset": "0x3a9c",
+    "original_length": 74,
+    "voice": "#080118",
+    "speaker": "Vanity",
+    "speaker_translation": "",
+    "original": "He looked at me,\\nsomeone of the Red Tribe,\\nwith cheerful, straight eyes.",
+    "translation": ""
+  },
+  {
+    "id": 242,
+    "opcode_offset": "0x3ae9",
+    "text_offset": "0x3b11",
+    "original_length": 23,
+    "voice": "#080119",
+    "speaker": "Vanity",
+    "speaker_translation": "",
+    "original": "And you smiled at me...",
+    "translation": ""
+  },
+  {
     "id": 134,
     "opcode_offset": "0x3b40",
     "text_offset": "0x3b5d",
@@ -2186,6 +2296,17 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "As long as we're alive,\\nwe should be able to do anything!",
+    "translation": ""
+  },
+  {
+    "id": 243,
+    "opcode_offset": "0x564d",
+    "text_offset": "0x566d",
+    "original_length": 43,
+    "voice": "#020299",
+    "speaker": "Saia",
+    "speaker_translation": "",
+    "original": "Adi...\\nSince when did he become so strong?",
     "translation": ""
   },
   {

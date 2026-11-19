@@ -96,7 +96,7 @@
     "speaker": "Talis",
     "speaker_translation": "",
     "original": "There is no training in this world that is\\nnot strict.",
-    "translation": "Katı olmayan antrenmanlar bu dünyada yoktur."
+    "translation": "Katı olmayan antrenmanlar bu dünyada\\nyoktur."
   },
   {
     "id": 10,
@@ -206,7 +206,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "But why do I have to train so hard?",
-    "translation": "Ama neden bu kadar katı bir şekilde antrenman yapmam lazım?"
+    "translation": "Ama neden bu kadar katı bir şekilde\\nantrenman yapmam lazım?"
   },
   {
     "id": 20,
@@ -327,7 +327,7 @@
     "speaker": "Mo",
     "speaker_translation": "",
     "original": "Hahaha, you're always hungry. Here.",
-    "translation": "Hahaha, senin de hep karnın aç. İşte burada."
+    "translation": "Hahaha, senin de hep karnın aç.\\nİşte burada."
   },
   {
     "id": 31,
@@ -536,7 +536,7 @@
     "speaker": "Mo",
     "speaker_translation": "",
     "original": "If Talis tells you to do something,\\nthere's always a meaning behind it.",
-    "translation": "Eğer Talis senden bir şey yapmanı istiyorsa,\\nbunun her zaman bir anlamı vardır."
+    "translation": "Eğer Talis senden bir şey yapmanı\\nistiyorsa, bunun her zaman bir\\nanlamı vardır."
   },
   {
     "id": 50,
@@ -657,7 +657,7 @@
     "speaker": "Mo",
     "speaker_translation": "",
     "original": "Hahaha. Don't scold him so much.",
-    "translation": "Hahaha. Onu bu kadar azarlamayın."
+    "translation": "Hahaha. Onu bu kadar azarlama."
   },
   {
     "id": 61,
@@ -712,7 +712,7 @@
     "speaker": "Saia",
     "speaker_translation": "",
     "original": "I've never been to town,\\nbut I've heard it's huge.",
-    "translation": "Hiç kasabaya uğramadım,\\ama duyduğuma göre kocaman bir yermiş."
+    "translation": "Hiç kasabaya uğramadım, ama duyduğuma göre\\nkocaman bir yermiş."
   },
   {
     "id": 66,
@@ -767,7 +767,7 @@
     "speaker": "Mo",
     "speaker_translation": "",
     "original": "Of course.\\nThe town of Selria is pretty close by.",
-    "translation": "Tabii.\\nSelria kasabası bayağı yakın."
+    "translation": "Tabii. Selria kasabası bayağı yakın."
   },
   {
     "id": 71,
@@ -932,7 +932,7 @@
     "speaker": "Mo",
     "speaker_translation": "",
     "original": "Hey, you guys.\\nI don't know why you guys are doing this,\\nbut can you stop now and go home?",
-    "translation": "Hey, sizler.\\nBunu neden yapıyorsunuz bilmiyorum,\\nama buna bir son verip eve gidebilir misiniz?"
+    "translation": "Hey, sizler. Bunu neden yapıyorsunuz\\nbilmiyorum, ama buna bir son verip\\neve gidebilir misiniz?"
   },
   {
     "id": 86,
@@ -1120,6 +1120,17 @@
     "speaker_translation": "",
     "original": "Got it!",
     "translation": "Tamamdır!"
+  },
+  {
+    "id": 188,
+    "opcode_offset": "0x32da",
+    "text_offset": "0x32f8",
+    "original_length": 53,
+    "voice": "#100002",
+    "speaker": "??",
+    "speaker_translation": "",
+    "original": "Those children... There's a response...\\nCould it be?",
+    "translation": "O çocuklar... Bir tepki var...\\nAcaba...?"
   },
   {
     "id": 103,
@@ -1680,7 +1691,7 @@
     "speaker": "Saia",
     "speaker_translation": "",
     "original": "... Well, of course I'm worried, but...",
-    "translation": "... Yani, tabii ki de endişeleniyorum, ama..."
+    "translation": "... Yani, tabii ki de endişeleniyorum,\\nama..."
   },
   {
     "id": 154,
@@ -1955,7 +1966,7 @@
     "speaker": "?????",
     "speaker_translation": "",
     "original": "... Fine, do what you want then, Luke.",
-    "translation": "... Peki, ne yapmak istiyorsan onu yap o zaman, Luke."
+    "translation": "... Peki, ne yapmak istiyorsan onu yap\\no zaman, Luke."
   },
   {
     "id": 179,

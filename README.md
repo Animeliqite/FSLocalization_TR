@@ -1,6 +1,21 @@
 # FarlandSymphonyLocalization
 Turkish localization project for the abandonware game Farland Symphony, released in 2001.
 
+## Exporting script dialogues
+
+Export from the unchanged original scripts to preserve existing translations:
+
+```powershell
+python "Localization Tools\fstool\fstool.py" scr export --src "Exported Data\Scenes\Original" --out "Exported Data\Scenes"
+```
+
+Existing entries, IDs, translations, speaker edits and other fields are kept;
+new dialogues are inserted in script order with new IDs. The export refuses to
+overwrite a JSON file if its existing entries do not match the source script.
+Use the same original scripts when compiling; previously compiled scripts can
+have different offsets. Some original dialogues lack a closing quote marker;
+their original marker layout is preserved when compiling.
+
 ## Save editing (experimental)
 
 The save tool lists party members and edits a **new copy** of a save. Close the

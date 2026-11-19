@@ -1672,6 +1672,28 @@
     "translation": ""
   },
   {
+    "id": 241,
+    "opcode_offset": "0x5791",
+    "text_offset": "0x57b2",
+    "original_length": 46,
+    "voice": "#160135",
+    "speaker": "Aisha",
+    "speaker_translation": "",
+    "original": "Children don't stay as children forever,\\nhuh.",
+    "translation": ""
+  },
+  {
+    "id": 242,
+    "opcode_offset": "0x57e3",
+    "text_offset": "0x5804",
+    "original_length": 67,
+    "voice": "#160136",
+    "speaker": "Aisha",
+    "speaker_translation": "",
+    "original": "It still feels like she came to live in my\\nhouse just yesterday...",
+    "translation": ""
+  },
+  {
     "id": 153,
     "opcode_offset": "0x584a",
     "text_offset": "0x586f",
@@ -2035,6 +2057,17 @@
     "translation": ""
   },
   {
+    "id": 243,
+    "opcode_offset": "0x7511",
+    "text_offset": "0x7531",
+    "original_length": 69,
+    "voice": "#090071",
+    "speaker": "Myuo",
+    "speaker_translation": "",
+    "original": "The arrow that shot my sword...\\nI guess the title isn't for nothing.",
+    "translation": ""
+  },
+  {
     "id": 186,
     "opcode_offset": "0x75aa",
     "text_offset": "0x75cd",
@@ -2197,6 +2230,28 @@
     "speaker": "Firrus",
     "speaker_translation": "",
     "original": "Don't rush yourself.\\nA true hero arrives late!",
+    "translation": ""
+  },
+  {
+    "id": 244,
+    "opcode_offset": "0x7dbb",
+    "text_offset": "0x7ddb",
+    "original_length": 37,
+    "voice": "#090074",
+    "speaker": "Myuo",
+    "speaker_translation": "",
+    "original": "I can't block his arrows from here...",
+    "translation": ""
+  },
+  {
+    "id": 245,
+    "opcode_offset": "0x7e18",
+    "text_offset": "0x7e38",
+    "original_length": 63,
+    "voice": "#090075",
+    "speaker": "Myuo",
+    "speaker_translation": "",
+    "original": "I guess I'll retreat...\\nI've completed enough of my objective.",
     "translation": ""
   },
   {

@@ -781,6 +781,17 @@
     "translation": "Usta dedi ki, kızlara kötü davranan insanlar\\nçok kötüdür."
   },
   {
+    "id": 256,
+    "opcode_offset": "0x356e",
+    "text_offset": "0x3591",
+    "original_length": 16,
+    "voice": "#080004",
+    "speaker": "??????",
+    "speaker_translation": "",
+    "original": "He's helping me?",
+    "translation": "Bana yardım mı ediyor o?"
+  },
+  {
     "id": 72,
     "opcode_offset": "0x35b9",
     "text_offset": "0x35d7",
@@ -1098,6 +1109,17 @@
     "speaker_translation": "",
     "original": "What's that? Never heard of it.",
     "translation": "O da ne? Hiç duymadım."
+  },
+  {
+    "id": 257,
+    "opcode_offset": "0x41c0",
+    "text_offset": "0x41e3",
+    "original_length": 30,
+    "voice": "#080017",
+    "speaker": "??????",
+    "speaker_translation": "",
+    "original": "Bright eyes... They're honest.",
+    "translation": "Parlak gözler... Dürüst görünüyor."
   },
   {
     "id": 101,
@@ -2627,6 +2649,17 @@
     "speaker_translation": "",
     "original": "His name is Adi, right?\\nCapture him if you can.",
     "translation": "Adı Adi'ydi, değil mi?\\nYakalayabilirseniz yakalayın."
+  },
+  {
+    "id": 258,
+    "opcode_offset": "0x7d1f",
+    "text_offset": "0x7d42",
+    "original_length": 4,
+    "voice": "#080026",
+    "speaker": "Vanity",
+    "speaker_translation": "",
+    "original": "Adi?",
+    "translation": ""
   },
   {
     "id": 240,

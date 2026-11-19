@@ -374,6 +374,39 @@
     "translation": ""
   },
   {
+    "id": 253,
+    "opcode_offset": "0x195d",
+    "text_offset": "0x1980",
+    "original_length": 8,
+    "voice": "#160174",
+    "speaker": "Aisha",
+    "speaker_translation": "",
+    "original": "... Adi.",
+    "translation": ""
+  },
+  {
+    "id": 254,
+    "opcode_offset": "0x198b",
+    "text_offset": "0x19ab",
+    "original_length": 3,
+    "voice": "#020403",
+    "speaker": "Saia",
+    "speaker_translation": "",
+    "original": "...",
+    "translation": ""
+  },
+  {
+    "id": 255,
+    "opcode_offset": "0x19b1",
+    "text_offset": "0x19cf",
+    "original_length": 29,
+    "voice": "#030208",
+    "speaker": "Mo",
+    "speaker_translation": "",
+    "original": "Adi, are you going to say it?",
+    "translation": ""
+  },
+  {
     "id": 35,
     "opcode_offset": "0x1a04",
     "text_offset": "0x1a25",
@@ -1650,6 +1683,17 @@
     "translation": ""
   },
   {
+    "id": 256,
+    "opcode_offset": "0x4b19",
+    "text_offset": "0x4b3c",
+    "original_length": 35,
+    "voice": "#070290",
+    "speaker": "Talis",
+    "speaker_translation": "",
+    "original": "Adi, you really have become strong.",
+    "translation": ""
+  },
+  {
     "id": 151,
     "opcode_offset": "0x4c18",
     "text_offset": "0x4c38",
@@ -2024,6 +2068,50 @@
     "translation": ""
   },
   {
+    "id": 257,
+    "opcode_offset": "0x6071",
+    "text_offset": "0x6091",
+    "original_length": 9,
+    "voice": "#020420",
+    "speaker": "Saia",
+    "speaker_translation": "",
+    "original": "... Luke.",
+    "translation": ""
+  },
+  {
+    "id": 258,
+    "opcode_offset": "0x609d",
+    "text_offset": "0x60bd",
+    "original_length": 57,
+    "voice": "#020421",
+    "speaker": "Saia",
+    "speaker_translation": "",
+    "original": "He had lonely eyes...\\nHe said he saw me in his dreams...",
+    "translation": ""
+  },
+  {
+    "id": 259,
+    "opcode_offset": "0x60f9",
+    "text_offset": "0x6119",
+    "original_length": 33,
+    "voice": "#020422",
+    "speaker": "Saia",
+    "speaker_translation": "",
+    "original": "Luke... I wonder what he's doing?",
+    "translation": ""
+  },
+  {
+    "id": 260,
+    "opcode_offset": "0x613d",
+    "text_offset": "0x615d",
+    "original_length": 15,
+    "voice": "#020423",
+    "speaker": "Saia",
+    "speaker_translation": "",
+    "original": "Do I like Luke?",
+    "translation": ""
+  },
+  {
     "id": 185,
     "opcode_offset": "0x61cd",
     "text_offset": "0x61ed",
@@ -2142,6 +2230,28 @@
     "speaker": "Saia",
     "speaker_translation": "",
     "original": "The person that saved me,\\nthe one with those lonely eyes...\\nWhere would the man I love go!?",
+    "translation": ""
+  },
+  {
+    "id": 261,
+    "opcode_offset": "0x6632",
+    "text_offset": "0x664b",
+    "original_length": 32,
+    "voice": "#020430",
+    "speaker": "Saia",
+    "speaker_translation": "",
+    "original": "... Now, I know... I like him...",
+    "translation": ""
+  },
+  {
+    "id": 262,
+    "opcode_offset": "0x666e",
+    "text_offset": "0x6687",
+    "original_length": 14,
+    "voice": "#020431",
+    "speaker": "Saia",
+    "speaker_translation": "",
+    "original": "I love Luke...",
     "translation": ""
   },
   {
@@ -2549,6 +2659,248 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "Luke!",
+    "translation": ""
+  },
+  {
+    "id": 263,
+    "opcode_offset": "0x7365",
+    "text_offset": "0x737e",
+    "original_length": 38,
+    "voice": "#120133",
+    "speaker": "Luke",
+    "speaker_translation": "",
+    "original": "You know now, but you haven't changed.",
+    "translation": ""
+  },
+  {
+    "id": 264,
+    "opcode_offset": "0x73a7",
+    "text_offset": "0x73bf",
+    "original_length": 16,
+    "voice": "#011002",
+    "speaker": "Adi",
+    "speaker_translation": "",
+    "original": "... I am myself.",
+    "translation": ""
+  },
+  {
+    "id": 265,
+    "opcode_offset": "0x73d2",
+    "text_offset": "0x73eb",
+    "original_length": 45,
+    "voice": "#120134",
+    "speaker": "Luke",
+    "speaker_translation": "",
+    "original": "We are weapons that the four Guardians\\nmade.",
+    "translation": ""
+  },
+  {
+    "id": 266,
+    "opcode_offset": "0x74d6",
+    "text_offset": "0x74ee",
+    "original_length": 16,
+    "voice": "#011003",
+    "speaker": "Adi",
+    "speaker_translation": "",
+    "original": "No, we're human.",
+    "translation": ""
+  },
+  {
+    "id": 267,
+    "opcode_offset": "0x7501",
+    "text_offset": "0x7519",
+    "original_length": 56,
+    "voice": "#011004",
+    "speaker": "Adi",
+    "speaker_translation": "",
+    "original": "We were born because of the four\\nGuardians, that's all.",
+    "translation": ""
+  },
+  {
+    "id": 268,
+    "opcode_offset": "0x75ce",
+    "text_offset": "0x75e7",
+    "original_length": 51,
+    "voice": "#120135",
+    "speaker": "Luke",
+    "speaker_translation": "",
+    "original": "... I will kill you and become the all-\\nexistence.",
+    "translation": ""
+  },
+  {
+    "id": 269,
+    "opcode_offset": "0x770d",
+    "text_offset": "0x7725",
+    "original_length": 14,
+    "voice": "#011005",
+    "speaker": "Adi",
+    "speaker_translation": "",
+    "original": "All-existence?",
+    "translation": ""
+  },
+  {
+    "id": 270,
+    "opcode_offset": "0x7736",
+    "text_offset": "0x774f",
+    "original_length": 48,
+    "voice": "#120136",
+    "speaker": "Luke",
+    "speaker_translation": "",
+    "original": "It's what you took from me when we were\\nmade...",
+    "translation": ""
+  },
+  {
+    "id": 271,
+    "opcode_offset": "0x77fe",
+    "text_offset": "0x7817",
+    "original_length": 32,
+    "voice": "#120137",
+    "speaker": "Luke",
+    "speaker_translation": "",
+    "original": "I will take back my human heart!",
+    "translation": ""
+  },
+  {
+    "id": 272,
+    "opcode_offset": "0x797c",
+    "text_offset": "0x7994",
+    "original_length": 35,
+    "voice": "#011006",
+    "speaker": "Adi",
+    "speaker_translation": "",
+    "original": "Heart?\\nYou have a heart too, Luke.",
+    "translation": ""
+  },
+  {
+    "id": 273,
+    "opcode_offset": "0x7a8c",
+    "text_offset": "0x7aa5",
+    "original_length": 57,
+    "voice": "#120138",
+    "speaker": "Luke",
+    "speaker_translation": "",
+    "original": "I cannot cry or laugh...\\nBecause you took away my heart.",
+    "translation": ""
+  },
+  {
+    "id": 274,
+    "opcode_offset": "0x7ae1",
+    "text_offset": "0x7af9",
+    "original_length": 56,
+    "voice": "#011007",
+    "speaker": "Adi",
+    "speaker_translation": "",
+    "original": "Luke, I can feel your heart.\\n... Your furious emotions.",
+    "translation": ""
+  },
+  {
+    "id": 275,
+    "opcode_offset": "0x7b34",
+    "text_offset": "0x7b4d",
+    "original_length": 11,
+    "voice": "#120139",
+    "speaker": "Luke",
+    "speaker_translation": "",
+    "original": "Ridiculous!",
+    "translation": ""
+  },
+  {
+    "id": 276,
+    "opcode_offset": "0x7c87",
+    "text_offset": "0x7c9f",
+    "original_length": 68,
+    "voice": "#011008",
+    "speaker": "Adi",
+    "speaker_translation": "",
+    "original": "Luke, you're being tricked!\\nI'm not the one you should be fighting!",
+    "translation": ""
+  },
+  {
+    "id": 277,
+    "opcode_offset": "0x7ce6",
+    "text_offset": "0x7cff",
+    "original_length": 56,
+    "voice": "#120140",
+    "speaker": "Luke",
+    "speaker_translation": "",
+    "original": "You were raised with love.\\nWhat do you know about me...",
+    "translation": ""
+  },
+  {
+    "id": 278,
+    "opcode_offset": "0x7f0a",
+    "text_offset": "0x7f22",
+    "original_length": 62,
+    "voice": "#011009",
+    "speaker": "Adi",
+    "speaker_translation": "",
+    "original": "You can live with love even starting now!\\nCome with us, Luke!",
+    "translation": ""
+  },
+  {
+    "id": 279,
+    "opcode_offset": "0x7f63",
+    "text_offset": "0x7f7c",
+    "original_length": 25,
+    "voice": "#120141",
+    "speaker": "Luke",
+    "speaker_translation": "",
+    "original": "... That's just all talk.",
+    "translation": ""
+  },
+  {
+    "id": 280,
+    "opcode_offset": "0x7f98",
+    "text_offset": "0x7fb0",
+    "original_length": 18,
+    "voice": "#011010",
+    "speaker": "Adi",
+    "speaker_translation": "",
+    "original": "No, that's not it!",
+    "translation": ""
+  },
+  {
+    "id": 281,
+    "opcode_offset": "0x8117",
+    "text_offset": "0x8130",
+    "original_length": 58,
+    "voice": "#120142",
+    "speaker": "Luke",
+    "speaker_translation": "",
+    "original": "... We were given life as weapons against\\nthat Demon God.",
+    "translation": ""
+  },
+  {
+    "id": 282,
+    "opcode_offset": "0x816d",
+    "text_offset": "0x8185",
+    "original_length": 79,
+    "voice": "#011011",
+    "speaker": "Adi",
+    "speaker_translation": "",
+    "original": "That's something Ulras decided!\\nMaster...\\nthe Green Guardian didn't say that!",
+    "translation": ""
+  },
+  {
+    "id": 283,
+    "opcode_offset": "0x81d7",
+    "text_offset": "0x81f0",
+    "original_length": 44,
+    "voice": "#120143",
+    "speaker": "Luke",
+    "speaker_translation": "",
+    "original": "I'll destroy everything as the weapon\\nI am!",
+    "translation": ""
+  },
+  {
+    "id": 284,
+    "opcode_offset": "0x829b",
+    "text_offset": "0x82b3",
+    "original_length": 14,
+    "voice": "#011012",
+    "speaker": "Adi",
+    "speaker_translation": "",
+    "original": "You blockhead!",
     "translation": ""
   },
   {

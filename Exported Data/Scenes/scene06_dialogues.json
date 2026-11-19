@@ -275,6 +275,17 @@
     "translation": "... Burada çok canavar var.\\nDikkatli ol."
   },
   {
+    "id": 128,
+    "opcode_offset": "0x1415",
+    "text_offset": "0x142e",
+    "original_length": 17,
+    "voice": "#020172",
+    "speaker": "Saia",
+    "speaker_translation": "",
+    "original": "Wow, he's cool...",
+    "translation": "Vay be, o çok havalı..."
+  },
+  {
     "id": 26,
     "opcode_offset": "0x1442",
     "text_offset": "0x145b",
@@ -295,6 +306,17 @@
     "speaker_translation": "",
     "original": "...",
     "translation": ""
+  },
+  {
+    "id": 129,
+    "opcode_offset": "0x149a",
+    "text_offset": "0x14b3",
+    "original_length": 28,
+    "voice": "#020174",
+    "speaker": "Saia",
+    "speaker_translation": "",
+    "original": "... He's not very talkative.",
+    "translation": "... Çok konuşkan biri değil."
   },
   {
     "id": 28,
@@ -319,6 +341,17 @@
     "translation": "Eh!?"
   },
   {
+    "id": 130,
+    "opcode_offset": "0x1530",
+    "text_offset": "0x1549",
+    "original_length": 32,
+    "voice": "#020176",
+    "speaker": "Saia",
+    "speaker_translation": "",
+    "original": "W-What is he saying so suddenly?",
+    "translation": "O neyi bu kadar aniden söylüyor?"
+  },
+  {
     "id": 30,
     "opcode_offset": "0x156c",
     "text_offset": "0x1585",
@@ -328,6 +361,17 @@
     "speaker_translation": "",
     "original": "... No, it's nothing.",
     "translation": "... Hayır, boşver."
+  },
+  {
+    "id": 131,
+    "opcode_offset": "0x159d",
+    "text_offset": "0x15b6",
+    "original_length": 23,
+    "voice": "#020177",
+    "speaker": "Saia",
+    "speaker_translation": "",
+    "original": "His eyes look lonely...",
+    "translation": "Gözlerinden yalnız olduğu anlaşılabiliyor..."
   },
   {
     "id": 31,
@@ -803,6 +847,17 @@
     "translation": "Sen kimsin!?"
   },
   {
+    "id": 132,
+    "opcode_offset": "0x2fab",
+    "text_offset": "0x2fc3",
+    "original_length": 34,
+    "voice": "#010307",
+    "speaker": "Adi",
+    "speaker_translation": "",
+    "original": "Who is he? Have I met him before!?",
+    "translation": "O kim? Onunla daha önce tanışmış mıydık!?"
+  },
+  {
     "id": 74,
     "opcode_offset": "0x2fe8",
     "text_offset": "0x3001",
@@ -812,6 +867,17 @@
     "speaker_translation": "",
     "original": "... So you're Adi.",
     "translation": "... Yani sen Adi'sin."
+  },
+  {
+    "id": 133,
+    "opcode_offset": "0x3016",
+    "text_offset": "0x302f",
+    "original_length": 20,
+    "voice": "#120035",
+    "speaker": "Luke",
+    "speaker_translation": "",
+    "original": "Yes... You are me...",
+    "translation": "Evet... Sen bensin..."
   },
   {
     "id": 75,
@@ -1067,6 +1133,17 @@
     "translation": "..."
   },
   {
+    "id": 134,
+    "opcode_offset": "0x3cee",
+    "text_offset": "0x3d0e",
+    "original_length": 7,
+    "voice": "#020188",
+    "speaker": "Saia",
+    "speaker_translation": "",
+    "original": "Luke...",
+    "translation": ""
+  },
+  {
     "id": 98,
     "opcode_offset": "0x3d18",
     "text_offset": "0x3d35",
@@ -1120,6 +1197,17 @@
     "speaker_translation": "",
     "original": "... ? You're acting weird.",
     "translation": "... ? Garip davranıyorsun."
+  },
+  {
+    "id": 135,
+    "opcode_offset": "0x3e7d",
+    "text_offset": "0x3e9d",
+    "original_length": 26,
+    "voice": "#020191",
+    "speaker": "Saia",
+    "speaker_translation": "",
+    "original": "Luke, but you helped me...",
+    "translation": "Luke, ama bana yardım ettin..."
   },
   {
     "id": 103,

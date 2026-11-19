@@ -1,1 +1,13 @@
-[]
+[
+  {
+    "id": 1,
+    "opcode_offset": "0x592",
+    "text_offset": "0x5b4",
+    "original_length": 6,
+    "voice": "天の声",
+    "speaker": "「まだ・・ない。",
+    "speaker_translation": "",
+    "original": "XXX",
+    "translation": ""
+  }
+]

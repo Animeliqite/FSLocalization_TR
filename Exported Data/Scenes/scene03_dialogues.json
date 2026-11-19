@@ -85,7 +85,7 @@
     "speaker": "????",
     "speaker_translation": "",
     "original": "Labi's in a pinch!!",
-    "translation": ""
+    "translation": "Labi çok zor durumda!!"
   },
   {
     "id": 9,
@@ -149,7 +149,7 @@
     "original_length": 5,
     "voice": "#480001",
     "speaker": "Goat",
-    "speaker_translation": "",
+    "speaker_translation": "Keçi",
     "original": "Baah!",
     "translation": ""
   },
@@ -171,7 +171,7 @@
     "original_length": 5,
     "voice": "#480002",
     "speaker": "Goat",
-    "speaker_translation": "",
+    "speaker_translation": "Keçi",
     "original": "Baah!",
     "translation": ""
   },
@@ -239,7 +239,7 @@
     "speaker": "Labi",
     "speaker_translation": "",
     "original": "Ohh~, I feel like I'm lost.\\nLabi's in a pinch!",
-    "translation": "Ohh~ Sanırım kayboldum.\\n"
+    "translation": "Ohh~ Sanırım kayboldum.\\nLabi çok zor durumda!!"
   },
   {
     "id": 23,
@@ -294,7 +294,7 @@
     "speaker": "Labi",
     "speaker_translation": "",
     "original": "Pinch!!",
-    "translation": ""
+    "translation": "Dardayım!!"
   },
   {
     "id": 28,
@@ -471,6 +471,17 @@
     "speaker_translation": "",
     "original": "Yes, and that thing before,\\nit's getting dangerous.",
     "translation": "Evet, bir de o önceki şey,\\ndaha da tehlikeli hale geliyor."
+  },
+  {
+    "id": 115,
+    "opcode_offset": "0x1f45",
+    "text_offset": "0x1f63",
+    "original_length": 68,
+    "voice": "#030036",
+    "speaker": "Mo",
+    "speaker_translation": "",
+    "original": "Talis, it seems what you thought would\\nhappen is coming true now...",
+    "translation": "Talis, düşündüğün şey şimdi\\ngerçekleşiyor gibi..."
   },
   {
     "id": 44,

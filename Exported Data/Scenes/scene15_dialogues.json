@@ -220,6 +220,17 @@
     "translation": ""
   },
   {
+    "id": 282,
+    "opcode_offset": "0xecc",
+    "text_offset": "0xeef",
+    "original_length": 49,
+    "voice": "#160169",
+    "speaker": "Aisha",
+    "speaker_translation": "",
+    "original": "Sir Talis...\\nYou must be telling Adi about it...",
+    "translation": ""
+  },
+  {
     "id": 21,
     "opcode_offset": "0x1069",
     "text_offset": "0x1081",
@@ -2002,6 +2013,17 @@
     "translation": ""
   },
   {
+    "id": 283,
+    "opcode_offset": "0x5158",
+    "text_offset": "0x517a",
+    "original_length": 28,
+    "voice": "#030192",
+    "speaker": "Mo",
+    "speaker_translation": "",
+    "original": "Hmm? ... This presence is...",
+    "translation": ""
+  },
+  {
     "id": 183,
     "opcode_offset": "0x51c1",
     "text_offset": "0x51de",
@@ -2024,6 +2046,50 @@
     "translation": ""
   },
   {
+    "id": 284,
+    "opcode_offset": "0x5301",
+    "text_offset": "0x5324",
+    "original_length": 29,
+    "voice": "#080244",
+    "speaker": "Vanity",
+    "speaker_translation": "",
+    "original": "Adi... I wonder what's wrong?",
+    "translation": ""
+  },
+  {
+    "id": 285,
+    "opcode_offset": "0x5344",
+    "text_offset": "0x5367",
+    "original_length": 25,
+    "voice": "#080245",
+    "speaker": "Vanity",
+    "speaker_translation": "",
+    "original": "He looks sad, no, lonely.",
+    "translation": ""
+  },
+  {
+    "id": 286,
+    "opcode_offset": "0x5383",
+    "text_offset": "0x53a6",
+    "original_length": 83,
+    "voice": "#080246",
+    "speaker": "Vanity",
+    "speaker_translation": "",
+    "original": "I want to repay the kindness I received\\nfrom him.\\nEspecially when he's like this.",
+    "translation": ""
+  },
+  {
+    "id": 287,
+    "opcode_offset": "0x53fc",
+    "text_offset": "0x5420",
+    "original_length": 34,
+    "voice": "#080247",
+    "speaker": "Vanity",
+    "speaker_translation": "",
+    "original": "So why can't I take even one step?",
+    "translation": ""
+  },
+  {
     "id": 185,
     "opcode_offset": "0x5445",
     "text_offset": "0x5467",
@@ -2032,6 +2098,39 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "... I guess I should go back too...",
+    "translation": ""
+  },
+  {
+    "id": 288,
+    "opcode_offset": "0x54d3",
+    "text_offset": "0x54f6",
+    "original_length": 22,
+    "voice": "#080248",
+    "speaker": "Vanity",
+    "speaker_translation": "",
+    "original": "O-Oh no, he's leaving.",
+    "translation": ""
+  },
+  {
+    "id": 289,
+    "opcode_offset": "0x550f",
+    "text_offset": "0x5533",
+    "original_length": 10,
+    "voice": "#080249",
+    "speaker": "Vanity",
+    "speaker_translation": "",
+    "original": "Stupid me!",
+    "translation": ""
+  },
+  {
+    "id": 290,
+    "opcode_offset": "0x563b",
+    "text_offset": "0x565d",
+    "original_length": 6,
+    "voice": "#080250",
+    "speaker": "Vanity",
+    "speaker_translation": "",
+    "original": "... !!",
     "translation": ""
   },
   {
@@ -2428,6 +2527,17 @@
     "speaker": "Mo",
     "speaker_translation": "",
     "original": "...",
+    "translation": ""
+  },
+  {
+    "id": 291,
+    "opcode_offset": "0x653d",
+    "text_offset": "0x655d",
+    "original_length": 74,
+    "voice": "#090146",
+    "speaker": "Myuo",
+    "speaker_translation": "",
+    "original": "That guy is getting close to Vani.\\nHe doesn't know Vani's troubled by it.",
     "translation": ""
   },
   {
@@ -3088,6 +3198,28 @@
     "speaker": "Talis",
     "speaker_translation": "",
     "original": "Yeah, you're right...",
+    "translation": ""
+  },
+  {
+    "id": 292,
+    "opcode_offset": "0x790d",
+    "text_offset": "0x7927",
+    "original_length": 53,
+    "voice": "#070268",
+    "speaker": "Talis",
+    "speaker_translation": "",
+    "original": "Adi, my precious child.\\nI really love you, you know?",
+    "translation": ""
+  },
+  {
+    "id": 293,
+    "opcode_offset": "0x795f",
+    "text_offset": "0x7979",
+    "original_length": 27,
+    "voice": "#070269",
+    "speaker": "Talis",
+    "speaker_translation": "",
+    "original": "Please overcome this trial.",
     "translation": ""
   }
 ]

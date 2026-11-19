@@ -10,8 +10,10 @@ Defaults are relative to "Farland Symphony": Script/Data -> Export/Script|Dat.
 """
 import argparse
 import json
+import os
 import struct
 import sys
+import tempfile
 from pathlib import Path
 
 GAME_DIR = Path(__file__).resolve().parents[2] / "Farland Symphony"
@@ -24,6 +26,7 @@ TURKISH_GLYPH_BYTES = dict(
 TURKISH_BYTE_CHARS = {b[0]: c for c, b in TURKISH_GLYPH_BYTES.items()}
 
 SCR_OPCODE = b"\x07\x84\x03\x01"
+SCR_QUOTE_PAIRS = ((b"\x81\x67", b"\x81\x68"), (b"\x81\x69", b"\x81\x6a"))
 SHIFT_JIS_FIXES = {
     b"\x81\x60": b"~",
     b"\x81\x65": b"'",
@@ -71,6 +74,22 @@ class ScrSourceMismatchError(ValueError):
     pass
 
 
+def scr_text_bounds(payload):
+    starts = [(payload.find(opening), closing) for opening, closing in SCR_QUOTE_PAIRS]
+    starts = [(pos, closing) for pos, closing in starts if pos != -1]
+    if not starts:
+        return None
+    start, closing = min(starts, key=lambda item: item[0])
+    end = payload.rfind(closing, start + 2)
+    if end == -1:
+        end = len(payload)
+        if end == start + 2:
+            return None
+    if end < start + 2:
+        return None
+    return start, end
+
+
 def extract_dialogues(scr_path, output_json):
     data = Path(scr_path).read_bytes()
     dialogues = []
@@ -90,10 +109,9 @@ def extract_dialogues(scr_path, output_json):
 
         if payload_end <= len(data):
             payload = data[payload_start:payload_end]
-            start_quote = payload.find(b"\x81\x67")
-            end_quote = payload.rfind(b"\x81\x68")
-
-            if start_quote != -1 and end_quote != -1 and end_quote > start_quote:
+            bounds = scr_text_bounds(payload)
+            if bounds is not None:
+                start_quote, end_quote = bounds
                 header_part = payload[:start_quote]
                 text_bytes = payload[start_quote + 2:end_quote]
                 header_tokens = [t for t in header_part.split(b"\x81\x40") if t]
@@ -124,7 +142,46 @@ def extract_dialogues(scr_path, output_json):
 
         offset = pos + 4
 
-    write_json(output_json, dialogues)
+    output_json = Path(output_json)
+    if output_json.exists():
+        existing = json.loads(output_json.read_text(encoding="utf-8"))
+        extracted = {int(entry["opcode_offset"], 16): entry for entry in dialogues}
+        existing_by_offset = {}
+        for entry in existing:
+            pos = int(entry["opcode_offset"], 16)
+            match = extracted.get(pos)
+            if (pos in existing_by_offset or match is None
+                    or entry.get("original") != match["original"]
+                    or int(entry["text_offset"], 16) != int(match["text_offset"], 16)):
+                raise ScrSourceMismatchError(
+                    f"{output_json}: dialogue at 0x{pos:x} does not match {scr_path}; "
+                    "use the original script used for export"
+                )
+            existing_by_offset[pos] = entry
+
+        next_id = max((entry["id"] for entry in existing), default=0) + 1
+        for index, entry in enumerate(dialogues):
+            pos = int(entry["opcode_offset"], 16)
+            if pos in existing_by_offset:
+                dialogues[index] = existing_by_offset[pos]
+            else:
+                entry["id"] = next_id
+                next_id += 1
+        if dialogues == existing:
+            print(f"[SCR EXPORT] {len(dialogues)} dialogues (unchanged) -> {output_json}")
+            return
+
+    output_json.parent.mkdir(parents=True, exist_ok=True)
+    temporary = None
+    try:
+        with tempfile.NamedTemporaryFile(
+                mode="w", encoding="utf-8", dir=output_json.parent, delete=False) as out:
+            temporary = Path(out.name)
+            json.dump(dialogues, out, ensure_ascii=False, indent=2)
+        os.replace(temporary, output_json)
+    finally:
+        if temporary is not None and temporary.exists():
+            temporary.unlink()
     print(f"[SCR EXPORT] {len(dialogues)} dialogues -> {output_json}")
 
 
@@ -166,10 +223,10 @@ def rebuild_scr(original_scr_path, json_path, output_scr_path, encoding="cp932")
 
         if pos in diag_map:
             entry = diag_map[pos]
-            start_quote = payload.find(b"\x81\x67")
-            end_quote = payload.rfind(b"\x81\x68")
-            if start_quote == -1 or end_quote == -1:
+            bounds = scr_text_bounds(payload)
+            if bounds is None:
                 raise ValueError(f"dialogue at 0x{pos:x} has invalid text markers")
+            start_quote, end_quote = bounds
 
             header_part = payload[:start_quote]
             separator = b"\x81\x40"
@@ -196,7 +253,7 @@ def rebuild_scr(original_scr_path, json_path, output_scr_path, encoding="cp932")
             if target_text.strip():
                 target_text = target_text.replace("\r\n", "\\n").replace("\n", "\\n")
                 # The engine's newline is the literal two-byte sequence "\n"; a real LF renders as "*".
-                new_payload = (header_part + b"\x81\x67"
+                new_payload = (header_part + payload[start_quote:start_quote + 2]
                                + encode_game_text(target_text, encoding) + payload[end_quote:])
             else:
                 new_payload = header_part + payload[start_quote:]

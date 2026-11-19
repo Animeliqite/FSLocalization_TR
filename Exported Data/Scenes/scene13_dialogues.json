@@ -561,6 +561,72 @@
     "translation": ""
   },
   {
+    "id": 243,
+    "opcode_offset": "0x2540",
+    "text_offset": "0x2562",
+    "original_length": 97,
+    "voice": "#060167",
+    "speaker": "Shifa",
+    "speaker_translation": "",
+    "original": "T-This is, I mean,\\nthis person is the Green Guardian?\\nTalis of the Green... I mean, Lord Talis?",
+    "translation": ""
+  },
+  {
+    "id": 244,
+    "opcode_offset": "0x25f0",
+    "text_offset": "0x2612",
+    "original_length": 71,
+    "voice": "#060168",
+    "speaker": "Shifa",
+    "speaker_translation": "",
+    "original": "H-He's beautiful.\\nI've never seen anyone that handsome in my\\ntribe...",
+    "translation": ""
+  },
+  {
+    "id": 245,
+    "opcode_offset": "0x265c",
+    "text_offset": "0x267e",
+    "original_length": 41,
+    "voice": "#060241",
+    "speaker": "Shifa",
+    "speaker_translation": "",
+    "original": "... Is this what you would call'my type?'",
+    "translation": ""
+  },
+  {
+    "id": 246,
+    "opcode_offset": "0x26d5",
+    "text_offset": "0x26f7",
+    "original_length": 39,
+    "voice": "#060169",
+    "speaker": "Shifa",
+    "speaker_translation": "",
+    "original": "B-But Lord Talis is the Green Guardian.",
+    "translation": ""
+  },
+  {
+    "id": 247,
+    "opcode_offset": "0x274b",
+    "text_offset": "0x276d",
+    "original_length": 49,
+    "voice": "#060170",
+    "speaker": "Shifa",
+    "speaker_translation": "",
+    "original": "W-What color was it when you mix blue and\\ngreen?",
+    "translation": ""
+  },
+  {
+    "id": 248,
+    "opcode_offset": "0x27cb",
+    "text_offset": "0x27ed",
+    "original_length": 32,
+    "voice": "#060171",
+    "speaker": "Shifa",
+    "speaker_translation": "",
+    "original": "Ahh!\\nWhat am I thinking about!?",
+    "translation": ""
+  },
+  {
     "id": 52,
     "opcode_offset": "0x2825",
     "text_offset": "0x2846",
@@ -1870,6 +1936,17 @@
     "translation": ""
   },
   {
+    "id": 249,
+    "opcode_offset": "0x6101",
+    "text_offset": "0x6123",
+    "original_length": 43,
+    "voice": "#070132",
+    "speaker": "Talis",
+    "speaker_translation": "",
+    "original": "Ulras, old friend...\\nWhat happened to you?",
+    "translation": ""
+  },
+  {
     "id": 171,
     "opcode_offset": "0x6281",
     "text_offset": "0x62a3",
@@ -1991,6 +2068,17 @@
     "translation": ""
   },
   {
+    "id": 250,
+    "opcode_offset": "0x6559",
+    "text_offset": "0x6574",
+    "original_length": 39,
+    "voice": "#080148",
+    "speaker": "Vanity",
+    "speaker_translation": "",
+    "original": "W-What? My mouth is moving by itself...",
+    "translation": ""
+  },
+  {
     "id": 182,
     "opcode_offset": "0x659e",
     "text_offset": "0x65c1",
@@ -2010,6 +2098,17 @@
     "speaker": "Ulras",
     "speaker_translation": "",
     "original": "I see...\\nWhat is your relationship with that boy?",
+    "translation": ""
+  },
+  {
+    "id": 251,
+    "opcode_offset": "0x6647",
+    "text_offset": "0x6662",
+    "original_length": 7,
+    "voice": "#080150",
+    "speaker": "Vanity",
+    "speaker_translation": "",
+    "original": "N-No...",
     "translation": ""
   },
   {
