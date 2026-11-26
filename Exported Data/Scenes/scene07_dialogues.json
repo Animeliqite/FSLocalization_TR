@@ -6,9 +6,9 @@
     "original_length": 37,
     "voice": "#999999",
     "speaker": "Heavenly#Voice",
-    "speaker_translation": "",
+    "speaker_translation": "İlahi#Ses",
     "original": "There is no scenario like that. (072)",
-    "translation": ""
+    "translation": "Böyle bir senaryo yok. (072)"
   },
   {
     "id": 2,
@@ -17,9 +17,9 @@
     "original_length": 37,
     "voice": "#999999",
     "speaker": "Heavenly#Voice",
-    "speaker_translation": "",
+    "speaker_translation": "İlahi#Ses",
     "original": "There is no scenario like that. (070)",
-    "translation": ""
+    "translation": "Böyle bir senaryo yok. (070)"
   },
   {
     "id": 3,
@@ -28,9 +28,9 @@
     "original_length": 37,
     "voice": "#999999",
     "speaker": "Heavenly#Voice",
-    "speaker_translation": "",
+    "speaker_translation": "İlahi#Ses",
     "original": "There is no scenario like that. (071)",
-    "translation": ""
+    "translation": "Böyle bir senaryo yok. (071)"
   },
   {
     "id": 4,
@@ -41,7 +41,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "Wow, it's the ocean!",
-    "translation": ""
+    "translation": "Vay, okyanus!"
   },
   {
     "id": 5,
@@ -52,7 +52,7 @@
     "speaker": "Saia",
     "speaker_translation": "",
     "original": "The ocean!",
-    "translation": ""
+    "translation": "Okyanus!"
   },
   {
     "id": 6,
@@ -63,7 +63,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "Amazing. I can't see the opposite shore!",
-    "translation": ""
+    "translation": "Muhteşem. Karşı kıyıyı göremiyorum!"
   },
   {
     "id": 7,
@@ -74,7 +74,7 @@
     "speaker": "Saia",
     "speaker_translation": "",
     "original": "It's amazing!\\nI've heard about it, but it's really huge!",
-    "translation": ""
+    "translation": "Harika!\\nBunun hakkında duyduğum şeyler var,\\nama gerçekten kocamanmış!"
   },
   {
     "id": 8,
@@ -85,7 +85,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "I'm surprised!\\nSo that's what they call an ocean horizon!",
-    "translation": ""
+    "translation": "Şaşırdım açıkcası!\\nDemek ki söyledikleri okyanus ufku buymuş."
   },
   {
     "id": 9,
@@ -96,7 +96,7 @@
     "speaker": "Mo",
     "speaker_translation": "",
     "original": "Haha, you guys sure are merry.",
-    "translation": ""
+    "translation": "Haha, siz çocuklar gerçekten çok\\nneşelisiniz."
   },
   {
     "id": 10,
@@ -107,7 +107,7 @@
     "speaker": "Firrus",
     "speaker_translation": "",
     "original": "Don't these guys know about this kind of\\nstuff?",
-    "translation": ""
+    "translation": "Bunlar böyle şeylerin ne olduğunu\\nbilmiyorlar mı?"
   },
   {
     "id": 11,
@@ -118,7 +118,7 @@
     "speaker": "Labi",
     "speaker_translation": "",
     "original": "... They said they never left the forest.",
-    "translation": ""
+    "translation": "... Ormandan hiç çıkmadıklarını\\nsöylediler."
   },
   {
     "id": 12,
@@ -129,7 +129,7 @@
     "speaker": "Firrus",
     "speaker_translation": "",
     "original": "I see...",
-    "translation": ""
+    "translation": "Anladım..."
   },
   {
     "id": 13,
@@ -140,7 +140,7 @@
     "speaker": "Firrus",
     "speaker_translation": "",
     "original": "But I don't understand how you can be so\\nexcited about the ocean.",
-    "translation": ""
+    "translation": "Ama okyanus hakkında bu kadar heyecanlı\\nolmanızı anlamıyorum."
   },
   {
     "id": 14,
@@ -151,7 +151,7 @@
     "speaker": "Mo",
     "speaker_translation": "",
     "original": "Oh? You don't like the ocean?",
-    "translation": ""
+    "translation": "Oh? Okyanusu sevmiyor musun?"
   },
   {
     "id": 15,
@@ -162,7 +162,7 @@
     "speaker": "Firrus",
     "speaker_translation": "",
     "original": "... Well, it's not like I hate it...",
-    "translation": ""
+    "translation": "... Şey, nefret falan da etmiyorum\\nama..."
   },
   {
     "id": 16,
@@ -173,7 +173,7 @@
     "speaker": "Labi",
     "speaker_translation": "",
     "original": "You look like you do.",
-    "translation": ""
+    "translation": "Nefret ediyormuş gibisin ama."
   },
   {
     "id": 17,
@@ -184,7 +184,7 @@
     "speaker": "Firrus",
     "speaker_translation": "",
     "original": "... I can't swim.",
-    "translation": ""
+    "translation": "... Ben yüzemiyorum."
   },
   {
     "id": 18,
@@ -195,7 +195,7 @@
     "speaker": "Labi",
     "speaker_translation": "",
     "original": "... That's surprising.",
-    "translation": ""
+    "translation": "... Şaşırtıcı."
   },
   {
     "id": 19,
@@ -206,7 +206,7 @@
     "speaker": "Firrus",
     "speaker_translation": "",
     "original": "Isn't it?",
-    "translation": ""
+    "translation": "Öyle değil mi?"
   },
   {
     "id": 20,
@@ -217,7 +217,7 @@
     "speaker": "Mo",
     "speaker_translation": "",
     "original": "You look like you can do anything.",
-    "translation": ""
+    "translation": "Her şeyi yapabilecek güce sahip\\ngibi görünüyorsun ama."
   },
   {
     "id": 21,
@@ -228,7 +228,7 @@
     "speaker": "Firrus",
     "speaker_translation": "",
     "original": "I can't swim...\\nI shall sing about my sadness.",
-    "translation": ""
+    "translation": "Yüzemiyorum...\\nÜzüntüm hakkında şarkı söylemeliyim."
   },
   {
     "id": 22,
@@ -250,7 +250,7 @@
     "speaker": "Labi",
     "speaker_translation": "",
     "original": "S-Stop that!!!",
-    "translation": ""
+    "translation": "D-Durdur şunu!!!"
   },
   {
     "id": 24,
@@ -272,7 +272,7 @@
     "speaker": "Firrus",
     "speaker_translation": "",
     "original": "*Sob* *Sob* ... It's a good song too...",
-    "translation": ""
+    "translation": "*Ağlar* *Ağlar* ... Güzel bir şarkı da..."
   },
   {
     "id": 338,
@@ -283,7 +283,7 @@
     "speaker": "Labi",
     "speaker_translation": "",
     "original": "Firry...\\nHe doesn't know he's bad at singing...",
-    "translation": ""
+    "translation": "Firri...\\nŞarkı söylemekte kötü olduğunu bilmiyor."
   },
   {
     "id": 26,
@@ -294,7 +294,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "What are you guys doing?",
-    "translation": ""
+    "translation": "Ne yapıyorsunuz?"
   },
   {
     "id": 27,
@@ -305,7 +305,7 @@
     "speaker": "Saia",
     "speaker_translation": "",
     "original": "What is it? You're so lively.",
-    "translation": ""
+    "translation": "Ne oldu? Çok enerjiksin."
   },
   {
     "id": 28,
@@ -316,7 +316,7 @@
     "speaker": "Firrus",
     "speaker_translation": "",
     "original": "Well,\\nwe're just having an art performance...",
-    "translation": ""
+    "translation": "Şey, biz sadece bir sanat\\ngösterisi yapıyoruz..."
   },
   {
     "id": 29,
@@ -327,7 +327,7 @@
     "speaker": "Saia",
     "speaker_translation": "",
     "original": "Art?",
-    "translation": ""
+    "translation": "Sanat mı?"
   },
   {
     "id": 30,
@@ -360,7 +360,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "You must mean Firrus's song!\\nYou're so lucky, being able to sing.",
-    "translation": ""
+    "translation": "Firrus'un şarkısından bahsediyor\\nolmalısın! Şarkı söyleyebildiğin için\\nçok şanslısın."
   },
   {
     "id": 33,
@@ -371,7 +371,7 @@
     "speaker": "Firrus",
     "speaker_translation": "",
     "original": "Oh, Adi!! My buddy.\\nIt seems that you're the only one who can\\nunderstand what art is.",
-    "translation": ""
+    "translation": "Oh, Adi!! Dostum.\\nSanatın ne olduğunu anlayabilen tek kişi\\nsensin."
   },
   {
     "id": 339,
@@ -382,7 +382,7 @@
     "speaker": "Saia",
     "speaker_translation": "",
     "original": "Come to think of it, Brother,\\nyou didn't teach Adi anything about art.",
-    "translation": ""
+    "translation": "Şimdi aklıma geldi de, Abi,\\nAdi'ye sanat hakkında hiçbir şey\\nöğretmedin."
   },
   {
     "id": 34,
@@ -393,7 +393,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "By the way, where is the Blue Village?",
-    "translation": ""
+    "translation": "Bu arada, Mavi Köy nerede?"
   },
   {
     "id": 35,
@@ -404,7 +404,7 @@
     "speaker": "Saia",
     "speaker_translation": "",
     "original": "I heard that it's off the coast of this\\ntown, on the other side of the ocean.",
-    "translation": ""
+    "translation": "Duyduğuma göre bu kasabanın\\nkıyısındaymış. Yani okyanusun diğer\\ntarafı."
   },
   {
     "id": 36,
@@ -415,7 +415,7 @@
     "speaker": "Firrus",
     "speaker_translation": "",
     "original": "Then we'll need a ship.",
-    "translation": ""
+    "translation": "O zaman bir gemiye ihtiyacımız olacak."
   },
   {
     "id": 37,
@@ -426,7 +426,7 @@
     "speaker": "Labi",
     "speaker_translation": "",
     "original": "We could just swim... oh!",
-    "translation": ""
+    "translation": "Yüzebiliriz aslında... oh!"
   },
   {
     "id": 38,
@@ -448,7 +448,7 @@
     "speaker": "Mo",
     "speaker_translation": "",
     "original": "... I guess we'll take a ship.",
-    "translation": ""
+    "translation": "... Sanırım bir gemiye bineceğiz\\nanlaşılan."
   },
   {
     "id": 40,
@@ -459,7 +459,7 @@
     "speaker": "Saia",
     "speaker_translation": "",
     "original": "Excuse me.\\nWe'd like to take the ship.",
-    "translation": ""
+    "translation": "Affedersiniz.\\nGeminize binmek istiyoruz da."
   },
   {
     "id": 41,
@@ -468,9 +468,9 @@
     "original_length": 37,
     "voice": "#300001",
     "speaker": "Sailor",
-    "speaker_translation": "",
+    "speaker_translation": "Kaptan",
     "original": "The ship? We can't do that right now.",
-    "translation": ""
+    "translation": "Gemiye mi? Şu an maalesef izin\\nveremiyoruz."
   },
   {
     "id": 42,
@@ -481,7 +481,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "Eh!? Why? The ships are right there!",
-    "translation": ""
+    "translation": "Eh!? Neden ki? Gemiler tam burada!"
   },
   {
     "id": 43,
@@ -490,9 +490,9 @@
     "original_length": 28,
     "voice": "#300002",
     "speaker": "Sailor",
-    "speaker_translation": "",
+    "speaker_translation": "Kaptan",
     "original": "The sea's been rough lately.",
-    "translation": ""
+    "translation": "Deniz son zamanlarda şiddetlendi."
   },
   {
     "id": 44,
@@ -503,7 +503,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "But we need to take a ship to go to the\\nBlue Village.",
-    "translation": ""
+    "translation": "Ama Mavi Köy'e gitmek için bir gemiye\\nbinmemiz gerekiyor."
   },
   {
     "id": 45,
@@ -512,9 +512,9 @@
     "original_length": 10,
     "voice": "#300003",
     "speaker": "Sailor",
-    "speaker_translation": "",
+    "speaker_translation": "Kaptan",
     "original": "... Sorry.",
-    "translation": ""
+    "translation": "... Üzgünüm."
   },
   {
     "id": 46,
@@ -525,7 +525,7 @@
     "speaker": "Mo",
     "speaker_translation": "",
     "original": "Isn't there anything you can do?",
-    "translation": ""
+    "translation": "Yapabileceğiniz bir şey yok mu?"
   },
   {
     "id": 47,
@@ -534,9 +534,9 @@
     "original_length": 40,
     "voice": "#300004",
     "speaker": "Sailor",
-    "speaker_translation": "",
+    "speaker_translation": "Kaptan",
     "original": "Sorry, I really can't.\\nI value my life.",
-    "translation": ""
+    "translation": "Üzgünüm, gerçekten yapamam.\\nHayatımı önemsiyorum."
   },
   {
     "id": 48,
@@ -547,7 +547,7 @@
     "speaker": "Firrus",
     "speaker_translation": "",
     "original": "The sea looks calm, though.",
-    "translation": ""
+    "translation": "Ama deniz sakin görünüyor."
   },
   {
     "id": 49,
@@ -556,9 +556,9 @@
     "original_length": 41,
     "voice": "#300005",
     "speaker": "Sailor",
-    "speaker_translation": "",
+    "speaker_translation": "Kaptan",
     "original": "The sea is calm,\\nbut there are monsters.",
-    "translation": ""
+    "translation": "Deniz sakin, evet ama\\ncanavarlar var."
   },
   {
     "id": 50,
@@ -578,9 +578,9 @@
     "original_length": 32,
     "voice": "#300006",
     "speaker": "Sailor",
-    "speaker_translation": "",
+    "speaker_translation": "Kaptan",
     "original": "Sorry, but go find someone else.",
-    "translation": ""
+    "translation": "Tekrardan özür dilerim, lütfen\\nbaşkasıyla görüşün."
   },
   {
     "id": 52,
@@ -591,7 +591,7 @@
     "speaker": "Saia",
     "speaker_translation": "",
     "original": "What should we do?",
-    "translation": ""
+    "translation": "Ne yapacağız?"
   },
   {
     "id": 53,
@@ -602,7 +602,7 @@
     "speaker": "Firrus",
     "speaker_translation": "",
     "original": "If we can't take a ship, then we can't go.",
-    "translation": ""
+    "translation": "Eğer bir gemi bulamazsak, gidemeyiz."
   },
   {
     "id": 54,
@@ -613,7 +613,7 @@
     "speaker": "Saia",
     "speaker_translation": "",
     "original": "Can't Firrus fly across?",
-    "translation": ""
+    "translation": "Firrus karşıya uçamaz mı?"
   },
   {
     "id": 55,
@@ -624,7 +624,7 @@
     "speaker": "Firrus",
     "speaker_translation": "",
     "original": "Mm, my wings are that of a sea bird.\\nI'll sink if I fall into the sea.",
-    "translation": ""
+    "translation": "Mm, kanatlarım bir deniz kuşu gibi.\\nDenize düşersem batarım."
   },
   {
     "id": 56,
@@ -635,7 +635,7 @@
     "speaker": "Saia",
     "speaker_translation": "",
     "original": "... Firrus, are you scared of the ocean?",
-    "translation": ""
+    "translation": "... Firrus, yoksa okyanustan mı\\nkorkuyorsun?"
   },
   {
     "id": 57,
@@ -646,7 +646,7 @@
     "speaker": "Firrus",
     "speaker_translation": "",
     "original": "Everyone has something they don't like.",
-    "translation": ""
+    "translation": "Herkesin sevmediği bir şey vardır."
   },
   {
     "id": 58,
@@ -657,7 +657,7 @@
     "speaker": "Labi",
     "speaker_translation": "",
     "original": "... Heehee, Firry's really cute!",
-    "translation": ""
+    "translation": "... Hihii, Firry gerçekten çok sevimli!"
   },
   {
     "id": 59,
@@ -668,7 +668,7 @@
     "speaker": "Firrus",
     "speaker_translation": "",
     "original": "... Thanks a lot.",
-    "translation": ""
+    "translation": "... Çok teşekkürler."
   },
   {
     "id": 60,
@@ -679,7 +679,7 @@
     "speaker": "Mo",
     "speaker_translation": "",
     "original": "Hahaha...",
-    "translation": ""
+    "translation": "Hahaha..."
   },
   {
     "id": 61,
@@ -690,7 +690,7 @@
     "speaker": "Saia",
     "speaker_translation": "",
     "original": "But what should we do?",
-    "translation": ""
+    "translation": "Peki ne yapacağız?"
   },
   {
     "id": 62,
@@ -701,7 +701,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "Delicious!\\nThe fish are delicious,\\nas expected from a port city.",
-    "translation": ""
+    "translation": "Lezzetliymiş!\\nLiman şehrinden beklendiği gibi,\\nbalıkları da lezzetli."
   },
   {
     "id": 63,
@@ -712,7 +712,7 @@
     "speaker": "Saia",
     "speaker_translation": "",
     "original": "Geez, Adi.",
-    "translation": ""
+    "translation": "Of, Adi."
   },
   {
     "id": 64,
@@ -723,7 +723,7 @@
     "speaker": "Firrus",
     "speaker_translation": "",
     "original": "Adi,\\nyour appetite really takes precedence.",
-    "translation": ""
+    "translation": "Adi, iştahını gerçekten\\nön planda tutuyorsun."
   },
   {
     "id": 65,
@@ -734,7 +734,7 @@
     "speaker": "Firrus",
     "speaker_translation": "",
     "original": "Can't you eat more peacefully?",
-    "translation": ""
+    "translation": "Biraz daha sakin bir şekilde\\nyiyemez misin?"
   },
   {
     "id": 66,
@@ -756,7 +756,7 @@
     "speaker": "Firrus",
     "speaker_translation": "",
     "original": "Oh, you're fine.\\nDon't worry and eat all you want.",
-    "translation": ""
+    "translation": "Ah, sana demiyorum.\\nEndişelenme, yiyebildiğin kadar ye."
   },
   {
     "id": 68,
@@ -767,7 +767,7 @@
     "speaker": "Labi",
     "speaker_translation": "",
     "original": "I will!",
-    "translation": ""
+    "translation": "Tamam!"
   },
   {
     "id": 69,
@@ -778,7 +778,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "You're treating her differently.",
-    "translation": ""
+    "translation": "Ona çok farklı davranıyorsun."
   },
   {
     "id": 70,
@@ -789,7 +789,7 @@
     "speaker": "Firrus",
     "speaker_translation": "",
     "original": "Of course. She's a girl.",
-    "translation": ""
+    "translation": "Tabii ki. O bir kız."
   },
   {
     "id": 71,
@@ -800,7 +800,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "Aw...",
-    "translation": ""
+    "translation": "Avv..."
   },
   {
     "id": 72,
@@ -811,7 +811,7 @@
     "speaker": "Mo",
     "speaker_translation": "",
     "original": "Man, it sure is cheerful.",
-    "translation": ""
+    "translation": "Vay be, gerçekten neşeli bir\\nortamdayız, ha?"
   },
   {
     "id": 73,
@@ -833,7 +833,7 @@
     "speaker": "Saia",
     "speaker_translation": "",
     "original": "Adi, don't look around!!\\nYou'll spill it.",
-    "translation": ""
+    "translation": "Adi, etrafına bakınma!!\\nYemeği etrafa dökeceksin."
   },
   {
     "id": 75,
@@ -844,7 +844,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "... That girl.",
-    "translation": ""
+    "translation": "... O kız."
   },
   {
     "id": 76,
@@ -866,7 +866,7 @@
     "speaker": "?????",
     "speaker_translation": "",
     "original": "Those dishes look delicious.",
-    "translation": ""
+    "translation": "Buradaki yemekler çok lezzetli görünüyor."
   },
   {
     "id": 341,
@@ -877,7 +877,7 @@
     "speaker": "?????",
     "speaker_translation": "",
     "original": "... I regret that I left my purse behind.",
-    "translation": ""
+    "translation": "... Keşke çantamı arkada bırakmasaydım."
   },
   {
     "id": 342,
@@ -888,7 +888,7 @@
     "speaker": "?????",
     "speaker_translation": "",
     "original": "It was careless of me, of all people.",
-    "translation": ""
+    "translation": "Benim gibi birinin de dikkatsizliği bu."
   },
   {
     "id": 343,
@@ -899,7 +899,7 @@
     "speaker": "?????",
     "speaker_translation": "",
     "original": "But, I sure am hungry.",
-    "translation": ""
+    "translation": "Ama, gerçekten çok açım."
   },
   {
     "id": 77,
@@ -910,7 +910,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "She's drooling...",
-    "translation": ""
+    "translation": "Ağzı sulanıyor..."
   },
   {
     "id": 78,
@@ -921,7 +921,7 @@
     "speaker": "Saia",
     "speaker_translation": "",
     "original": "... She must be really hungry.",
-    "translation": ""
+    "translation": "... Gerçekten çok aç olmalı."
   },
   {
     "id": 79,
@@ -943,7 +943,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "Yeah, come over here.",
-    "translation": ""
+    "translation": "Evet, buraya gel."
   },
   {
     "id": 81,
@@ -954,7 +954,7 @@
     "speaker": "?????",
     "speaker_translation": "",
     "original": "Did you call for me?",
-    "translation": ""
+    "translation": "Beni mi çağırdınız?"
   },
   {
     "id": 82,
@@ -965,7 +965,7 @@
     "speaker": "Saia",
     "speaker_translation": "",
     "original": "You're hungry, right?\\nWould you like to eat with us?",
-    "translation": ""
+    "translation": "Açsın, değil mi?\\nBizimle yemek ister misin?"
   },
   {
     "id": 83,
@@ -976,7 +976,7 @@
     "speaker": "?????",
     "speaker_translation": "",
     "original": "... O-Okay.\\nI shall allow you to eat with me.",
-    "translation": ""
+    "translation": "... T-Tamam.\\nBenimle yemenize izin vereceğim."
   },
   {
     "id": 344,
@@ -987,7 +987,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "S-She seems to have a big attitude.",
-    "translation": ""
+    "translation": "G-Gerçekten çok küstah davranıyor."
   },
   {
     "id": 345,
@@ -998,7 +998,7 @@
     "speaker": "Saia",
     "speaker_translation": "",
     "original": "Yeah, she's a bit strange.",
-    "translation": ""
+    "translation": "Evet, o biraz garip."
   },
   {
     "id": 84,
@@ -1009,7 +1009,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "I'm Adi. And you?",
-    "translation": ""
+    "translation": "Ben Adi. Ya sen?"
   },
   {
     "id": 85,
@@ -1020,7 +1020,7 @@
     "speaker": "?????",
     "speaker_translation": "",
     "original": "I am called Shifa.",
-    "translation": ""
+    "translation": "Adım Shifa."
   },
   {
     "id": 86,
@@ -1031,7 +1031,7 @@
     "speaker": "Saia",
     "speaker_translation": "",
     "original": "I'm Saia.",
-    "translation": ""
+    "translation": "Ben Saia."
   },
   {
     "id": 87,
@@ -1064,7 +1064,7 @@
     "speaker": "Mo",
     "speaker_translation": "",
     "original": "I'm Mo.",
-    "translation": ""
+    "translation": "Ben Mo."
   },
   {
     "id": 90,
@@ -1075,7 +1075,7 @@
     "speaker": "Shifa",
     "speaker_translation": "",
     "original": "All right. Then I guess I will be treated.",
-    "translation": ""
+    "translation": "Tamamdır. O zaman sanırım ben de muamele\\ngöreceğim."
   },
   {
     "id": 91,
@@ -1086,7 +1086,7 @@
     "speaker": "Shifa",
     "speaker_translation": "",
     "original": "Yes, it's good!! It's really good!",
-    "translation": ""
+    "translation": "Evet, çok iyiymiş!! Gerçekten çok güzel!"
   },
   {
     "id": 92,
@@ -1097,7 +1097,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "Wow, she sure eats a lot.",
-    "translation": ""
+    "translation": "Vay be, bayağı da iştahlıymış."
   },
   {
     "id": 93,
@@ -1108,7 +1108,7 @@
     "speaker": "Shifa",
     "speaker_translation": "",
     "original": "*Munch* *Munch*",
-    "translation": ""
+    "translation": "*Çiğner* *Çiğner*"
   },
   {
     "id": 94,
@@ -1119,7 +1119,7 @@
     "speaker": "Labi",
     "speaker_translation": "",
     "original": "Hey, that's my share!",
-    "translation": ""
+    "translation": "Hey, bu benim payım!"
   },
   {
     "id": 95,
@@ -1130,7 +1130,7 @@
     "speaker": "Shifa",
     "speaker_translation": "",
     "original": "Don't worry about small things.",
-    "translation": ""
+    "translation": "Küçük şeyler için endişelenme."
   },
   {
     "id": 96,
@@ -1141,7 +1141,7 @@
     "speaker": "Labi",
     "speaker_translation": "",
     "original": "I do!!",
-    "translation": ""
+    "translation": "Ama ben endişeleniyorum!!"
   },
   {
     "id": 97,
@@ -1152,7 +1152,7 @@
     "speaker": "Shifa",
     "speaker_translation": "",
     "original": "Ahh, that's mine!!",
-    "translation": ""
+    "translation": "Ahh, bu benim!!"
   },
   {
     "id": 98,
@@ -1163,7 +1163,7 @@
     "speaker": "Labi",
     "speaker_translation": "",
     "original": "Hehe! That's for taking mine~",
-    "translation": ""
+    "translation": "Hehe! İşte bu da benim olanı aldığın için~"
   },
   {
     "id": 99,
@@ -1174,7 +1174,7 @@
     "speaker": "Firrus",
     "speaker_translation": "",
     "original": "Now, now, don't get all fired up...",
-    "translation": ""
+    "translation": "Hey, hey, bu kadar sinirlenme..."
   },
   {
     "id": 100,
@@ -1185,7 +1185,7 @@
     "speaker": "Shifa",
     "speaker_translation": "",
     "original": "Shut-",
-    "translation": ""
+    "translation": "Kapa-"
   },
   {
     "id": 101,
@@ -1196,7 +1196,7 @@
     "speaker": "Labi",
     "speaker_translation": "",
     "original": "Up!",
-    "translation": ""
+    "translation": "Çeneni!"
   },
   {
     "id": 102,
@@ -1207,7 +1207,7 @@
     "speaker": "Firrus",
     "speaker_translation": "",
     "original": "Whoa!",
-    "translation": ""
+    "translation": "Hey!"
   },
   {
     "id": 103,
@@ -1218,7 +1218,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "Ohh, t-the restaurant!!",
-    "translation": ""
+    "translation": "Ahh, r-restoran!!"
   },
   {
     "id": 104,
@@ -1229,7 +1229,7 @@
     "speaker": "Firrus",
     "speaker_translation": "",
     "original": "It's messed up...",
-    "translation": ""
+    "translation": "Berbat olmuş..."
   },
   {
     "id": 105,
@@ -1240,7 +1240,7 @@
     "speaker": "Shifa",
     "speaker_translation": "",
     "original": "... Ugh!",
-    "translation": ""
+    "translation": "... Off!"
   },
   {
     "id": 106,
@@ -1251,7 +1251,7 @@
     "speaker": "Labi",
     "speaker_translation": "",
     "original": "... Fgh!",
-    "translation": ""
+    "translation": "... Fığh!"
   },
   {
     "id": 107,
@@ -1260,9 +1260,9 @@
     "original_length": 13,
     "voice": "#260005",
     "speaker": "Owner",
-    "speaker_translation": "",
+    "speaker_translation": "Restoran#Sahibi",
     "original": "... You guys.",
-    "translation": ""
+    "translation": "... Sizler."
   },
   {
     "id": 108,
@@ -1273,7 +1273,7 @@
     "speaker": "Saia",
     "speaker_translation": "",
     "original": "W-We're sorry!",
-    "translation": ""
+    "translation": "Ö-Özür dileriz!"
   },
   {
     "id": 109,
@@ -1284,7 +1284,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "Ugh, I couldn't finish eating everything.",
-    "translation": ""
+    "translation": "Ugh, daha hepsini yemeyi bitiremedim."
   },
   {
     "id": 110,
@@ -1295,7 +1295,7 @@
     "speaker": "Firrus",
     "speaker_translation": "",
     "original": "That's still better than me.\\nMy clothes are covered in sauce.",
-    "translation": ""
+    "translation": "Bu hala benden daha iyi.\\nKıyafetlerim sosla kaplanmış."
   },
   {
     "id": 111,
@@ -1306,7 +1306,7 @@
     "speaker": "Saia",
     "speaker_translation": "",
     "original": "I feel bad for the owner.",
-    "translation": ""
+    "translation": "Restoranın sahibine yazık oldu."
   },
   {
     "id": 112,
@@ -1317,7 +1317,7 @@
     "speaker": "Mo",
     "speaker_translation": "",
     "original": "... Geez.",
-    "translation": ""
+    "translation": "... Aman Tanrım."
   },
   {
     "id": 113,
@@ -1350,7 +1350,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "... What should we do now?",
-    "translation": ""
+    "translation": "... Şimdi ne yapacağız?"
   },
   {
     "id": 116,
@@ -1361,7 +1361,7 @@
     "speaker": "Saia",
     "speaker_translation": "",
     "original": "Let's see...\\nRight now, we'll have to find a way to get\\nto the Blue Village.",
-    "translation": ""
+    "translation": "Bakalım...\\nŞu anda Mavi Köy'e gitmenin bir yolunu\\nbulmamız gerekecek."
   },
   {
     "id": 117,
@@ -1372,7 +1372,7 @@
     "speaker": "Mo",
     "speaker_translation": "",
     "original": "Yes, but if we can't take a ship there...",
-    "translation": ""
+    "translation": "Evet, ama oraya giden bir\\ngemiye binemezsek."
   },
   {
     "id": 118,
@@ -1383,7 +1383,7 @@
     "speaker": "Shifa",
     "speaker_translation": "",
     "original": "The Blue Village?\\nDo you guys want to go there?",
-    "translation": ""
+    "translation": "Mavi Köy mü?\\nOraya gitmek mi istiyorsunuz?"
   },
   {
     "id": 119,
@@ -1394,7 +1394,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "Huh? Yeah.",
-    "translation": ""
+    "translation": "Ha? Evet."
   },
   {
     "id": 120,
@@ -1405,7 +1405,7 @@
     "speaker": "Shifa",
     "speaker_translation": "",
     "original": "... Okay.\\nSince I owe you for the meal,\\nI can lead you there.",
-    "translation": ""
+    "translation": "... Tamam.\\nYemek için size borçlu olduğumdan,\\nsizi oraya götürebilirim."
   },
   {
     "id": 121,
@@ -1416,7 +1416,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "Eh, but they said they can't take the ship\\nout right now.",
-    "translation": ""
+    "translation": "Eh, ama şu anda gemiye binemeyeceklerini\\nsöylediler."
   },
   {
     "id": 122,
@@ -1427,7 +1427,7 @@
     "speaker": "Shifa",
     "speaker_translation": "",
     "original": "There's a way to get there without taking\\na ship.",
-    "translation": ""
+    "translation": "Gemiye binmeden oraya gitmenin bir\\nyolu var."
   },
   {
     "id": 123,
@@ -1438,7 +1438,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "Eh? How?",
-    "translation": ""
+    "translation": "Eh? Nasıl?"
   },
   {
     "id": 124,
@@ -1449,7 +1449,7 @@
     "speaker": "Shifa",
     "speaker_translation": "",
     "original": "That's a secret.",
-    "translation": ""
+    "translation": "Bu bir sır."
   },
   {
     "id": 125,
@@ -1471,7 +1471,7 @@
     "speaker": "Saia",
     "speaker_translation": "",
     "original": "... Since there aren't any other ways...",
-    "translation": ""
+    "translation": "... Diğer yollar olmadığına göre..."
   },
   {
     "id": 127,
@@ -1482,7 +1482,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "Should we have her take us there?",
-    "translation": ""
+    "translation": "O bizi oraya götürsün mü?"
   },
   {
     "id": 128,
@@ -1493,7 +1493,7 @@
     "speaker": "Firrus",
     "speaker_translation": "",
     "original": "I'll take any way as long as it won't get\\nme wet.",
-    "translation": ""
+    "translation": "Sırılsıklam olmayacağım sürece her\\nyolu kabul ederim."
   },
   {
     "id": 129,
@@ -1504,7 +1504,7 @@
     "speaker": "Labi",
     "speaker_translation": "",
     "original": "I can't really trust her.",
-    "translation": ""
+    "translation": "Ona pek güvenemiyorum."
   },
   {
     "id": 130,
@@ -1515,7 +1515,7 @@
     "speaker": "Mo",
     "speaker_translation": "",
     "original": "Hey now...",
-    "translation": ""
+    "translation": "Hey ama..."
   },
   {
     "id": 131,
@@ -1526,7 +1526,7 @@
     "speaker": "Shifa",
     "speaker_translation": "",
     "original": "All right.\\nThen come to the seashore tonight.",
-    "translation": ""
+    "translation": "Tamam.\\nO zaman bu gece sahile gelin."
   },
   {
     "id": 132,
@@ -1537,7 +1537,7 @@
     "speaker": "Saia",
     "speaker_translation": "",
     "original": "... Do you think what she said is true?",
-    "translation": ""
+    "translation": "... Onun söylediklerinin doğru\\nolduğunu düşünüyor musun?"
   },
   {
     "id": 133,
@@ -1548,7 +1548,7 @@
     "speaker": "Firrus",
     "speaker_translation": "",
     "original": "It didn't seem like she was lying.",
-    "translation": ""
+    "translation": "Yalan söylüyormuş gibi de\\ngörünmüyordu."
   },
   {
     "id": 134,
@@ -1559,7 +1559,7 @@
     "speaker": "Mo",
     "speaker_translation": "",
     "original": "Well, we don't have to expect anything.",
-    "translation": ""
+    "translation": "O zaman, beklentilerimizi düşük\\ntutmalıyız."
   },
   {
     "id": 135,
@@ -1570,7 +1570,7 @@
     "speaker": "Shifa",
     "speaker_translation": "",
     "original": "You guys were late.",
-    "translation": ""
+    "translation": "Geç kaldınız."
   },
   {
     "id": 136,
@@ -1581,7 +1581,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "But, that's because you didn't say\\nanything else but'tonight.'",
-    "translation": ""
+    "translation": "Ama sen 'bu gece gelin'\\ndemek dışında hiçbir şey demedin."
   },
   {
     "id": 137,
@@ -1592,7 +1592,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "... It's the ocean.",
-    "translation": ""
+    "translation": "... Okyanus."
   },
   {
     "id": 138,
@@ -1603,7 +1603,7 @@
     "speaker": "Saia",
     "speaker_translation": "",
     "original": "... Yup.",
-    "translation": ""
+    "translation": "... Evet."
   },
   {
     "id": 139,
@@ -1614,7 +1614,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "So we're swimming after all?",
-    "translation": ""
+    "translation": "O zaman yüzüyoruz sanırım."
   },
   {
     "id": 140,
@@ -1625,7 +1625,7 @@
     "speaker": "Shifa",
     "speaker_translation": "",
     "original": "Normally,\\nyou'd have to swim or take a ship.",
-    "translation": ""
+    "translation": "Normalde yüzmek ya da\\nbir gemiyle gitmek gerekir."
   },
   {
     "id": 141,
@@ -1636,7 +1636,7 @@
     "speaker": "Shifa",
     "speaker_translation": "",
     "original": "But there's a full moon tonight.\\nAt this time, it should...",
-    "translation": ""
+    "translation": "Ama bu gece dolunay var.\\nTam da bu zamanda..."
   },
   {
     "id": 142,
@@ -1647,7 +1647,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "Huh?",
-    "translation": ""
+    "translation": "Ha?"
   },
   {
     "id": 143,
@@ -1658,7 +1658,7 @@
     "speaker": "Saia",
     "speaker_translation": "",
     "original": "There's a path in the ocean!",
-    "translation": ""
+    "translation": "Okyanusta bir yol var!"
   },
   {
     "id": 144,
@@ -1669,7 +1669,7 @@
     "speaker": "Shifa",
     "speaker_translation": "",
     "original": "The tide reveals the rocks usually hidden\\nwithin the ocean.",
-    "translation": ""
+    "translation": "Gelgit, genellikle okyanusun içinde\\ngizli olan kayaları ortaya çıkarır."
   },
   {
     "id": 145,
@@ -1680,7 +1680,7 @@
     "speaker": "Shifa",
     "speaker_translation": "",
     "original": "We don't have much time. Come quickly.",
-    "translation": ""
+    "translation": "Çok vaktimiz yok. Hızlı gelin."
   },
   {
     "id": 146,
@@ -1691,7 +1691,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "Wow, this is amazing!",
-    "translation": ""
+    "translation": "Vay, bu harika!"
   },
   {
     "id": 147,
@@ -1702,7 +1702,7 @@
     "speaker": "Labi",
     "speaker_translation": "",
     "original": "Hop, skip.",
-    "translation": ""
+    "translation": "Hop, zıp."
   },
   {
     "id": 148,
@@ -1713,7 +1713,7 @@
     "speaker": "Firrus",
     "speaker_translation": "",
     "original": "You'll fall if you play too much.",
-    "translation": ""
+    "translation": "Çok oynarsan düşersin."
   },
   {
     "id": 149,
@@ -1724,7 +1724,7 @@
     "speaker": "Mo",
     "speaker_translation": "",
     "original": "Mmm, I'm not used to this kind of thing.",
-    "translation": ""
+    "translation": "Mmm, bu tür şeylere alışkın değilim."
   },
   {
     "id": 150,
@@ -1735,7 +1735,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "It's slippery there, so be careful!",
-    "translation": ""
+    "translation": "Orası kaygan, dikkat et!"
   },
   {
     "id": 151,
@@ -1746,7 +1746,7 @@
     "speaker": "Shifa",
     "speaker_translation": "",
     "original": "Ahh!",
-    "translation": ""
+    "translation": "Ahh!"
   },
   {
     "id": 152,
@@ -1757,7 +1757,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "Are you all right? Here, hold on to me!",
-    "translation": ""
+    "translation": "İyi misin? Tutun bana!"
   },
   {
     "id": 153,
@@ -1768,7 +1768,7 @@
     "speaker": "Shifa",
     "speaker_translation": "",
     "original": "Y-Yes,\\nI shall especially allow you to hold my\\nhand.",
-    "translation": ""
+    "translation": "E-Evet, özellikle elimi tutmana\\nizin vereceğim."
   },
   {
     "id": 154,
@@ -1779,7 +1779,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "Haha, you're funny.",
-    "translation": ""
+    "translation": "Haha, komiksin."
   },
   {
     "id": 155,
@@ -1790,7 +1790,7 @@
     "speaker": "Shifa",
     "speaker_translation": "",
     "original": "What?\\nThat wasn't funny.\\nHow rude of you!",
-    "translation": ""
+    "translation": "Ne?\\nBu komik değildi.\\nNe kadar kabasın!"
   },
   {
     "id": 156,
@@ -1801,7 +1801,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "Huh!?",
-    "translation": ""
+    "translation": "Ha!?"
   },
   {
     "id": 157,
@@ -1812,7 +1812,7 @@
     "speaker": "Firrus",
     "speaker_translation": "",
     "original": "These are...",
-    "translation": ""
+    "translation": "Bunlar..."
   },
   {
     "id": 158,
@@ -1823,7 +1823,7 @@
     "speaker": "Saia",
     "speaker_translation": "",
     "original": "These must be the monsters the sailor in\\ntown spoke of!",
-    "translation": ""
+    "translation": "Bunlar, kasabadaki denizcinin\\nbahsettiği canavarlar olmalı!"
   },
   {
     "id": 159,
@@ -1834,7 +1834,7 @@
     "speaker": "Mo",
     "speaker_translation": "",
     "original": "Here they come!",
-    "translation": ""
+    "translation": "İşte geliyorlar!"
   },
   {
     "id": 160,
@@ -1845,7 +1845,7 @@
     "speaker": "Shifa",
     "speaker_translation": "",
     "original": "If we spend too much time here,\\nthe ocean path will close!",
-    "translation": ""
+    "translation": "Burada çok zaman geçirirsek,\\nokyanus yolu kapanacak!"
   },
   {
     "id": 161,
@@ -1856,7 +1856,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "Whew, that's taken care of.",
-    "translation": ""
+    "translation": "Oh be, hallettik."
   },
   {
     "id": 162,
@@ -1867,7 +1867,7 @@
     "speaker": "Saia",
     "speaker_translation": "",
     "original": "That was a close call.",
-    "translation": ""
+    "translation": "Kıl payı atlattık."
   },
   {
     "id": 163,
@@ -1878,7 +1878,7 @@
     "speaker": "Shifa",
     "speaker_translation": "",
     "original": "Just a bit further.",
-    "translation": ""
+    "translation": "Biraz daha ilerleyelim."
   },
   {
     "id": 164,
@@ -1889,7 +1889,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "Wow, it's a cave in an island.",
-    "translation": ""
+    "translation": "Vay, adadaki mağara."
   },
   {
     "id": 165,
@@ -1900,7 +1900,7 @@
     "speaker": "Saia",
     "speaker_translation": "",
     "original": "How strange. It's light even though we're\\ninside a cave.",
-    "translation": ""
+    "translation": "Ne kadar da garip. Mağaranın\\niçinde olmamıza rağmen aydınlık."
   },
   {
     "id": 166,
@@ -1911,7 +1911,7 @@
     "speaker": "Shifa",
     "speaker_translation": "",
     "original": "It's because of the light-moss.",
-    "translation": ""
+    "translation": "Işık yosunlarından dolayı."
   },
   {
     "id": 167,
@@ -1920,9 +1920,9 @@
     "original_length": 53,
     "voice": "#310001",
     "speaker": "Maid#A",
-    "speaker_translation": "",
+    "speaker_translation": "Hizmetçi#A",
     "original": "Shrine maiden princess!!\\nThank goodness you're safe!",
-    "translation": ""
+    "translation": "Tapınak rahibesi prensesi!!\\nİyi ki güvendesiniz!"
   },
   {
     "id": 168,
@@ -1933,7 +1933,7 @@
     "speaker": "Shifa",
     "speaker_translation": "",
     "original": "Yes, sorry for the trouble.",
-    "translation": ""
+    "translation": "Evet, verdiğim rahatsızlıktan\\ndolayı özür dilerim."
   },
   {
     "id": 169,
@@ -1944,7 +1944,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "Princess!? ... This!?",
-    "translation": ""
+    "translation": "Prenses mi!? ... Bu!?"
   },
   {
     "id": 170,
@@ -1955,7 +1955,7 @@
     "speaker": "Shifa",
     "speaker_translation": "",
     "original": "How rude!\\nThis? What do you mean by'this?'",
-    "translation": ""
+    "translation": "Ne kadar kabasın!\\nBu mu yani? 'Bu' derken ne\\ndemek istiyorsun?"
   },
   {
     "id": 171,
@@ -1964,9 +1964,9 @@
     "original_length": 19,
     "voice": "#320001",
     "speaker": "Maid#B",
-    "speaker_translation": "",
+    "speaker_translation": "Hizmetçi#B",
     "original": "And you people are?",
-    "translation": ""
+    "translation": "Ve siz kimsiniz?"
   },
   {
     "id": 172,
@@ -1975,9 +1975,9 @@
     "original_length": 53,
     "voice": "#310002",
     "speaker": "Maid#A",
-    "speaker_translation": "",
+    "speaker_translation": "Hizmetçi#A",
     "original": "You must have brought her here.\\nThank you very much.",
-    "translation": ""
+    "translation": "Onu buraya getirmiş olmalısınız.\\nÇok teşekkür ederim."
   },
   {
     "id": 173,
@@ -1986,9 +1986,9 @@
     "original_length": 78,
     "voice": "#310003",
     "speaker": "Maid#A",
-    "speaker_translation": "",
+    "speaker_translation": "Hizmetçi#A",
     "original": "You shouldn't be doing this, princess.\\nYou went out to eat again, didn't you?",
-    "translation": ""
+    "translation": "Bunu yapmamalısınız, prenses.\\nYine dışarı çıkıp yemek yediniz,\\ndeğil mi?"
   },
   {
     "id": 174,
@@ -1999,7 +1999,7 @@
     "speaker": "Shifa",
     "speaker_translation": "",
     "original": "Ugh, sorry!",
-    "translation": ""
+    "translation": "Ağh, özür dilerim!"
   },
   {
     "id": 175,
@@ -2008,9 +2008,9 @@
     "original_length": 17,
     "voice": "#320002",
     "speaker": "Maid#B",
-    "speaker_translation": "",
+    "speaker_translation": "Hizmetçi#B",
     "original": "It's not'sorry!!'",
-    "translation": ""
+    "translation": "Özür dilemekle olmaz!!"
   },
   {
     "id": 176,
@@ -2019,9 +2019,9 @@
     "original_length": 77,
     "voice": "#320011",
     "speaker": "Maid#B",
-    "speaker_translation": "",
+    "speaker_translation": "Hizmetçi#B",
     "original": "Why does someone such as the Blue Shrine\\nMaiden like the town food so much!?",
-    "translation": ""
+    "translation": "Neden Mavi Tapınak\\nRahibesi olan biri bu kadar\\nkasaba yemeğini seviyor!?"
   },
   {
     "id": 177,
@@ -2032,7 +2032,7 @@
     "speaker": "Shifa",
     "speaker_translation": "",
     "original": "Eating just fish gets boring.",
-    "translation": ""
+    "translation": "Sadece balık yemek sıkıcı oluyor."
   },
   {
     "id": 178,
@@ -2041,9 +2041,9 @@
     "original_length": 10,
     "voice": "#320003",
     "speaker": "Maid#B",
-    "speaker_translation": "",
+    "speaker_translation": "Hizmetçi#B",
     "original": "Princess!!",
-    "translation": ""
+    "translation": "Prenses!!"
   },
   {
     "id": 179,
@@ -2054,7 +2054,7 @@
     "speaker": "Shifa",
     "speaker_translation": "",
     "original": "Oh yeah, I do feel bad! Forgive me.",
-    "translation": ""
+    "translation": "Ah evet, gerçekten üzgünüm!\\nAffedin beni."
   },
   {
     "id": 346,
@@ -2065,7 +2065,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "She's apologizing like she's the boss.",
-    "translation": ""
+    "translation": "Sanki patronmuş gibi özür diliyor."
   },
   {
     "id": 347,
@@ -2076,7 +2076,7 @@
     "speaker": "Saia",
     "speaker_translation": "",
     "original": "Well, she is the princess.",
-    "translation": ""
+    "translation": "Eh, o prenses sonuçta."
   },
   {
     "id": 348,
@@ -2087,7 +2087,7 @@
     "speaker": "Labi",
     "speaker_translation": "",
     "original": "... You can't judge a book by its cover.",
-    "translation": ""
+    "translation": "... Dış görünüşünden yargılayamazsın\\nişte."
   },
   {
     "id": 349,
@@ -2098,7 +2098,7 @@
     "speaker": "Firrus",
     "speaker_translation": "",
     "original": "Right.",
-    "translation": ""
+    "translation": "Doğru."
   },
   {
     "id": 180,
@@ -2109,7 +2109,7 @@
     "speaker": "Shifa",
     "speaker_translation": "",
     "original": "... So,\\nwhy did you guys need to come here?",
-    "translation": ""
+    "translation": "... Peki,\\nneden buraya gelmeniz gerekiyordu?"
   },
   {
     "id": 181,
@@ -2120,7 +2120,7 @@
     "speaker": "Saia",
     "speaker_translation": "",
     "original": "Well...",
-    "translation": ""
+    "translation": "Şey..."
   },
   {
     "id": 182,
@@ -2131,7 +2131,7 @@
     "speaker": "Shifa",
     "speaker_translation": "",
     "original": "I see...\\nI have heard of Aisha.",
-    "translation": ""
+    "translation": "Anladım...\\nAisha hakkında duyumlar aldım."
   },
   {
     "id": 183,
@@ -2142,7 +2142,7 @@
     "speaker": "Shifa",
     "speaker_translation": "",
     "original": "So someone is after the Artifact?",
-    "translation": ""
+    "translation": "Yani birileri Yadigarların mı peşinde?"
   },
   {
     "id": 184,
@@ -2151,9 +2151,9 @@
     "original_length": 83,
     "voice": "#310004",
     "speaker": "Maid#A",
-    "speaker_translation": "",
+    "speaker_translation": "Hizmetçi#A",
     "original": "Sir Talis mentioned something along those\\nlines too, when he was here a while ago.",
-    "translation": ""
+    "translation": "Sör Talis de bir süre önce bunun\\nhakkında bir şeyler söyledi."
   },
   {
     "id": 185,
@@ -2164,7 +2164,7 @@
     "speaker": "Shifa",
     "speaker_translation": "",
     "original": "... Hmm? Did that even happen?",
-    "translation": ""
+    "translation": "... Hmm? Böyle bir şey\\ngerçekten yaşandı mı?"
   },
   {
     "id": 186,
@@ -2173,9 +2173,9 @@
     "original_length": 30,
     "voice": "#320004",
     "speaker": "Maid#B",
-    "speaker_translation": "",
+    "speaker_translation": "Hizmetçi#B",
     "original": "You were out eating in town...",
-    "translation": ""
+    "translation": "Sen dışarıda kasabadayken yemek yiyordun..."
   },
   {
     "id": 187,
@@ -2197,7 +2197,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "So Master was here!",
-    "translation": ""
+    "translation": "Yani Usta buradaydı!"
   },
   {
     "id": 189,
@@ -2208,7 +2208,7 @@
     "speaker": "Shifa",
     "speaker_translation": "",
     "original": "But I can't believe that there are people\\nwho are after the Artifact.",
-    "translation": ""
+    "translation": "Ama Yadigarların peşinde olan\\ninsanlar olduğuna inanamıyorum."
   },
   {
     "id": 190,
@@ -2219,7 +2219,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "But in truth,\\nthe Artifact of the Wing Tribe was taken.",
-    "translation": ""
+    "translation": "Ama şöyle ki,\\nKanatlı Kabile'nin Yadigarı çalındı."
   },
   {
     "id": 191,
@@ -2230,7 +2230,7 @@
     "speaker": "Shifa",
     "speaker_translation": "",
     "original": "... I don't understand.",
-    "translation": ""
+    "translation": "... Anlamıyorum."
   },
   {
     "id": 192,
@@ -2252,7 +2252,7 @@
     "speaker": "Shifa",
     "speaker_translation": "",
     "original": "The Artifact can only be used by a\\ndetermined guardian. There is no point\\ntaking it if you can't use it.",
-    "translation": ""
+    "translation": "Yadigarlar sadece kararlı bir\\ngardiyan tarafından kullanılabilir.\\nÖbür türlü almanın bir anlamı yok."
   },
   {
     "id": 194,
@@ -2263,7 +2263,7 @@
     "speaker": "Shifa",
     "speaker_translation": "",
     "original": "... Well, anyway,\\nthe Blue Artifact is safe.",
-    "translation": ""
+    "translation": "... Pekala, her neyse,\\nMavi Yadigar güvende."
   },
   {
     "id": 195,
@@ -2274,7 +2274,7 @@
     "speaker": "Shifa",
     "speaker_translation": "",
     "original": "I guess I'll check just in case.\\nWould you guys like to come too?",
-    "translation": ""
+    "translation": "Her ihtimale karşı kontrol\\nedeceğim. Siz de gelmek ister\\nmisiniz?"
   },
   {
     "id": 196,
@@ -2285,7 +2285,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "Oh, I wanna see it.\\nWe couldn't see Artifact Terrae.",
-    "translation": ""
+    "translation": "Oh, ben görmek istiyorum.\\nTerrae Yadigarı'nı görememiştik."
   },
   {
     "id": 197,
@@ -2296,7 +2296,7 @@
     "speaker": "Shifa",
     "speaker_translation": "",
     "original": "Then follow me.",
-    "translation": ""
+    "translation": "O zaman beni takip edin."
   },
   {
     "id": 198,
@@ -2307,7 +2307,7 @@
     "speaker": "Shifa",
     "speaker_translation": "",
     "original": "Observe.",
-    "translation": ""
+    "translation": "İzleyin."
   },
   {
     "id": 199,
@@ -2318,7 +2318,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "Wow, this is it!?",
-    "translation": ""
+    "translation": "Vay canına, bu kadar mı!?"
   },
   {
     "id": 200,
@@ -2329,7 +2329,7 @@
     "speaker": "Saia",
     "speaker_translation": "",
     "original": "It's beautiful.",
-    "translation": ""
+    "translation": "Çok güzel."
   },
   {
     "id": 201,
@@ -2340,7 +2340,7 @@
     "speaker": "Labi",
     "speaker_translation": "",
     "original": "It's like a jewel!",
-    "translation": ""
+    "translation": "Bir mücevher gibi bu!"
   },
   {
     "id": 202,
@@ -2351,7 +2351,7 @@
     "speaker": "Firrus",
     "speaker_translation": "",
     "original": "I guess all Artifacts are different.",
-    "translation": ""
+    "translation": "Sanırım tüm Yadigarlar farklı."
   },
   {
     "id": 203,
@@ -2362,7 +2362,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "It's different from Terrae?",
-    "translation": ""
+    "translation": "Terrae'den farklı mı?"
   },
   {
     "id": 204,
@@ -2373,7 +2373,7 @@
     "speaker": "Firrus",
     "speaker_translation": "",
     "original": "Yeah, the Artifact we protected wasn't\\nanything like this.",
-    "translation": ""
+    "translation": "Evet, koruduğumuz Yadigar\\nbunun gibi değildi."
   },
   {
     "id": 205,
@@ -2384,7 +2384,7 @@
     "speaker": "Shifa",
     "speaker_translation": "",
     "original": "This is Aquae, the one said to be the most\\nbeautiful of all Artifacts.\\nThis is our treasure.",
-    "translation": ""
+    "translation": "Bu Aquae, tüm Yadigarlar arasında\\nen güzel olduğu söylenir.\\nHazinemiz de bu."
   },
   {
     "id": 206,
@@ -2393,9 +2393,9 @@
     "original_length": 10,
     "voice": "#310005",
     "speaker": "Maid#A",
-    "speaker_translation": "",
+    "speaker_translation": "Hizmetçi#A",
     "original": "Princess!!",
-    "translation": ""
+    "translation": "Prenses!!"
   },
   {
     "id": 207,
@@ -2406,7 +2406,7 @@
     "speaker": "Shifa",
     "speaker_translation": "",
     "original": "What's wrong!?",
-    "translation": ""
+    "translation": "Ne oldu!?"
   },
   {
     "id": 208,
@@ -2415,9 +2415,9 @@
     "original_length": 33,
     "voice": "#310006",
     "speaker": "Maid#A",
-    "speaker_translation": "",
+    "speaker_translation": "Hizmetçi#A",
     "original": "Someone is attacking the village.",
-    "translation": ""
+    "translation": "Birileri köye saldırıyor."
   },
   {
     "id": 209,
@@ -2426,9 +2426,9 @@
     "original_length": 14,
     "voice": "#310007",
     "speaker": "Maid#A",
-    "speaker_translation": "",
+    "speaker_translation": "Hizmetçi#A",
     "original": "Please escape.",
-    "translation": ""
+    "translation": "Lütfen kaçın."
   },
   {
     "id": 210,
@@ -2450,7 +2450,7 @@
     "speaker": "Firrus",
     "speaker_translation": "",
     "original": "Yeah!",
-    "translation": ""
+    "translation": "Evet!"
   },
   {
     "id": 212,
@@ -2461,7 +2461,7 @@
     "speaker": "Mo",
     "speaker_translation": "",
     "original": "Right.",
-    "translation": ""
+    "translation": "Doğru."
   },
   {
     "id": 213,
@@ -2472,7 +2472,7 @@
     "speaker": "Saia",
     "speaker_translation": "",
     "original": "Enemies, huh.",
-    "translation": ""
+    "translation": "Düşmanlar, ha?"
   },
   {
     "id": 214,
@@ -2483,7 +2483,7 @@
     "speaker": "Labi",
     "speaker_translation": "",
     "original": "I'll beat them!",
-    "translation": ""
+    "translation": "Onları yeneceğim!"
   },
   {
     "id": 215,
@@ -2494,7 +2494,7 @@
     "speaker": "Shifa",
     "speaker_translation": "",
     "original": "I'll fight too! This is my land.\\nI will not tolerate violence!",
-    "translation": ""
+    "translation": "Ben de savaşacağım!\\nBurası benim topraklarım.\\nŞiddete tahammül etmeyeceğim!"
   },
   {
     "id": 216,
@@ -2505,7 +2505,7 @@
     "speaker": "Luke",
     "speaker_translation": "",
     "original": "So this is where you were, Adi.",
-    "translation": ""
+    "translation": "Demek buradaymışsın, Adi."
   },
   {
     "id": 217,
@@ -2516,7 +2516,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "You're Luke!!",
-    "translation": ""
+    "translation": "Sen Luke'sun!!"
   },
   {
     "id": 218,
@@ -2527,7 +2527,7 @@
     "speaker": "Luke",
     "speaker_translation": "",
     "original": "I'll kill you while I'm here to take the\\nArtifact.",
-    "translation": ""
+    "translation": "Yadigarı almak için gelmişken\\nseni de öldüreceğim."
   },
   {
     "id": 219,
@@ -2538,7 +2538,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "... Are you a servant of the Dark Monk\\ntoo?",
-    "translation": ""
+    "translation": "... Sen de mi Karanlık Keşişin\\nhizmetkarısın?"
   },
   {
     "id": 220,
@@ -2549,7 +2549,7 @@
     "speaker": "Luke",
     "speaker_translation": "",
     "original": "... Who knows.\\nBut I'm sure that I'm your enemy.",
-    "translation": ""
+    "translation": "... Kim bilir.\\nAma şundan eminim ki ben\\nsenin düşmanınım."
   },
   {
     "id": 221,
@@ -2560,7 +2560,7 @@
     "speaker": "Tia",
     "speaker_translation": "",
     "original": "Master Luke, PLEASE be careful.",
-    "translation": ""
+    "translation": "Usta Luke, LÜTFEN dikkatli olun."
   },
   {
     "id": 222,
@@ -2571,7 +2571,7 @@
     "speaker": "Luke",
     "speaker_translation": "",
     "original": "Tia, don't worry.",
-    "translation": ""
+    "translation": "Tia, endişelenme."
   },
   {
     "id": 350,
@@ -2582,7 +2582,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "Tia?\\n... I've seen that person somewhere\\nbefore...",
-    "translation": ""
+    "translation": "Tia?\\n... O kişiyi daha önce bir yerlerde\\ngördüm..."
   },
   {
     "id": 223,
@@ -2593,7 +2593,7 @@
     "speaker": "Saia",
     "speaker_translation": "",
     "original": "Luke, don't do this!\\nYou've helped me.\\nWhy are you after Adi?",
-    "translation": ""
+    "translation": "Luke, bunu yapma!\\nBana yardım ettin.\\nNeden Adi'nin peşindesin?"
   },
   {
     "id": 224,
@@ -2604,7 +2604,7 @@
     "speaker": "Luke",
     "speaker_translation": "",
     "original": "... Saia, was it? This is our destiny.",
-    "translation": ""
+    "translation": "... Saia'sın, değil mi?\\nBu bizim kaderimiz."
   },
   {
     "id": 351,
@@ -2615,7 +2615,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "A dream... Yes,\\nI saw that person in my dream. That person\\nwas being kind to me in a dark room.",
-    "translation": ""
+    "translation": "Bir rüya... Evet, ben onu\\nrüyamda gördüm. O kişi karanlık\\nbir odada bana nazik davranıyordu."
   },
   {
     "id": 225,
@@ -2626,7 +2626,7 @@
     "speaker": "Firrus",
     "speaker_translation": "",
     "original": "Adi, what are you spacing out for!?",
-    "translation": ""
+    "translation": "Adi, ne için dalıp gidiyorsun sen!?"
   },
   {
     "id": 226,
@@ -2637,7 +2637,7 @@
     "speaker": "Mo",
     "speaker_translation": "",
     "original": "He's coming!",
-    "translation": ""
+    "translation": "Geliyor!"
   },
   {
     "id": 227,
@@ -2648,7 +2648,7 @@
     "speaker": "Luke",
     "speaker_translation": "",
     "original": "I'll be taking Artifact Aquae.",
-    "translation": ""
+    "translation": "Yadigar Aquae'yi alacağım."
   },
   {
     "id": 228,
@@ -2659,7 +2659,7 @@
     "speaker": "Shifa",
     "speaker_translation": "",
     "original": "You fool!\\nThe Artifact is sealed by our ancestor\\nGuardian!",
-    "translation": ""
+    "translation": "Seni aptal!\\nYadigar bizim ata Gardiyan'ımız\\ntarafından mühürlendi."
   },
   {
     "id": 229,
@@ -2670,7 +2670,7 @@
     "speaker": "Shifa",
     "speaker_translation": "",
     "original": "Only I, the chosen activator,\\ncan take it out!",
-    "translation": ""
+    "translation": "Sadece seçilmiş olan kişi,\\nyani ben bunu çıkarabilirim!"
   },
   {
     "id": 230,
@@ -2681,7 +2681,7 @@
     "speaker": "Luke",
     "speaker_translation": "",
     "original": "Activator...\\nSo you must be the new Blue Guardian.",
-    "translation": ""
+    "translation": "Seçilmiş kişi...\\nYani yeni Mavi Gardiyan sen olmalısın."
   },
   {
     "id": 231,
@@ -2703,7 +2703,7 @@
     "speaker": "Shifa",
     "speaker_translation": "",
     "original": "N-No way!!",
-    "translation": ""
+    "translation": "Y-Yok artık!!"
   },
   {
     "id": 233,
@@ -2714,7 +2714,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "Damn!",
-    "translation": ""
+    "translation": "Kahretsin!"
   },
   {
     "id": 234,
@@ -2725,7 +2725,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "Give back the Artifact!",
-    "translation": ""
+    "translation": "Yadigarı geri ver!"
   },
   {
     "id": 235,
@@ -2736,7 +2736,7 @@
     "speaker": "Luke",
     "speaker_translation": "",
     "original": "Guh, let go!!",
-    "translation": ""
+    "translation": "Gah, elimi çek!!"
   },
   {
     "id": 236,
@@ -2747,7 +2747,7 @@
     "speaker": "Firrus",
     "speaker_translation": "",
     "original": "The Artifact is...",
-    "translation": ""
+    "translation": "Yadigar..."
   },
   {
     "id": 237,
@@ -2758,7 +2758,7 @@
     "speaker": "Saia",
     "speaker_translation": "",
     "original": "Shining!!",
-    "translation": ""
+    "translation": "Parlıyor!!"
   },
   {
     "id": 238,
@@ -2769,7 +2769,7 @@
     "speaker": "Shifa",
     "speaker_translation": "",
     "original": "W-What?",
-    "translation": ""
+    "translation": "N-Ne?"
   },
   {
     "id": 239,
@@ -2780,7 +2780,7 @@
     "speaker": "Saia",
     "speaker_translation": "",
     "original": "What's going on?",
-    "translation": ""
+    "translation": "Neler oluyor?"
   },
   {
     "id": 240,
@@ -2791,7 +2791,7 @@
     "speaker": "Luke",
     "speaker_translation": "",
     "original": "... !\\nThe Artifact must have been activated!",
-    "translation": ""
+    "translation": "... !\\nYadigar etkinleştirilmiş olmalı!"
   },
   {
     "id": 352,
@@ -2802,7 +2802,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "Huh? I know how to use this thing...",
-    "translation": ""
+    "translation": "Ha? Bunu nasıl kullanabilirim\\nbilmiyorum..."
   },
   {
     "id": 241,
@@ -2813,7 +2813,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "Artifact Aquae that rules over the giant\\nsea.\\nGive me the power to...",
-    "translation": ""
+    "translation": "Okyanusa hükmeden Yadigar Aquae,\\nbana..."
   },
   {
     "id": 242,
@@ -2824,7 +2824,7 @@
     "speaker": "Luke",
     "speaker_translation": "",
     "original": "... Adi,\\nhe must be planning to use the Artifact!!",
-    "translation": ""
+    "translation": "... Adi,\\nYadigarı kullanmaya çalışıyor olmalı!!"
   },
   {
     "id": 243,
@@ -2835,7 +2835,7 @@
     "speaker": "Tia",
     "speaker_translation": "",
     "original": "Master Luke, THIS IS DANGEROUS.",
-    "translation": ""
+    "translation": "Usta Luke, BU TEHLİKELİ."
   },
   {
     "id": 244,
@@ -2846,7 +2846,7 @@
     "speaker": "Luke",
     "speaker_translation": "",
     "original": "Tia! Retreat!",
-    "translation": ""
+    "translation": "Tia! Çekil!"
   },
   {
     "id": 245,
@@ -2857,7 +2857,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "Repel the evil!!",
-    "translation": ""
+    "translation": "Kötülüğü defetme gücü ver!!"
   },
   {
     "id": 246,
@@ -2868,7 +2868,7 @@
     "speaker": "Firrus",
     "speaker_translation": "",
     "original": "... What was that?",
-    "translation": ""
+    "translation": "... O da neydi?"
   },
   {
     "id": 247,
@@ -2879,7 +2879,7 @@
     "speaker": "Shifa",
     "speaker_translation": "",
     "original": "It is the power of the Artifact...",
-    "translation": ""
+    "translation": "Yadigarın gücü olmalı..."
   },
   {
     "id": 248,
@@ -2890,7 +2890,7 @@
     "speaker": "Saia",
     "speaker_translation": "",
     "original": "Did Adi do it?",
-    "translation": ""
+    "translation": "Adi mi yaptı?"
   },
   {
     "id": 249,
@@ -2901,7 +2901,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "I did?",
-    "translation": ""
+    "translation": "Yaptım mı?"
   },
   {
     "id": 250,
@@ -2912,7 +2912,7 @@
     "speaker": "Shifa",
     "speaker_translation": "",
     "original": "Who are you?",
-    "translation": ""
+    "translation": "Sen de kimsin?"
   },
   {
     "id": 251,
@@ -2921,9 +2921,9 @@
     "original_length": 28,
     "voice": "#310008",
     "speaker": "Maid#A",
-    "speaker_translation": "",
+    "speaker_translation": "Hizmetçi#A",
     "original": "Princess, are you all right?",
-    "translation": ""
+    "translation": "Prenses, iyi misiniz?"
   },
   {
     "id": 252,
@@ -2934,7 +2934,7 @@
     "speaker": "Shifa",
     "speaker_translation": "",
     "original": "I'm fine. How about everyone else?",
-    "translation": ""
+    "translation": "İyiyim. Diğer herkes nasıl?"
   },
   {
     "id": 253,
@@ -2943,9 +2943,9 @@
     "original_length": 50,
     "voice": "#320005",
     "speaker": "Maid#B",
-    "speaker_translation": "",
+    "speaker_translation": "Hizmetçi#B",
     "original": "There wasn't much damage.\\nHow about the Artifact?",
-    "translation": ""
+    "translation": "Çok bir hasar yoktu.\\nYadigara ne oldu?"
   },
   {
     "id": 254,
@@ -2956,7 +2956,7 @@
     "speaker": "Shifa",
     "speaker_translation": "",
     "original": "... It's safe.\\nThanks to these people.",
-    "translation": ""
+    "translation": "... Güvende.\\nOnlar sayesinde."
   },
   {
     "id": 255,
@@ -2965,9 +2965,9 @@
     "original_length": 20,
     "voice": "#320006",
     "speaker": "Maid#B",
-    "speaker_translation": "",
+    "speaker_translation": "Hizmetçi#B",
     "original": "Thank you very much.",
-    "translation": ""
+    "translation": "Çok teşekkür ederim."
   },
   {
     "id": 256,
@@ -2978,7 +2978,7 @@
     "speaker": "Shifa",
     "speaker_translation": "",
     "original": "I must thank you too.",
-    "translation": ""
+    "translation": "Size de teşekkür etmeliyim."
   },
   {
     "id": 257,
@@ -2989,7 +2989,7 @@
     "speaker": "Saia",
     "speaker_translation": "",
     "original": "Don't mention it.",
-    "translation": ""
+    "translation": "Sıkıntı yok."
   },
   {
     "id": 258,
@@ -3000,7 +3000,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "Haha, you don't need to thank us.",
-    "translation": ""
+    "translation": "Haha, bize teşekkür etmene gerek\\nyok."
   },
   {
     "id": 259,
@@ -3011,7 +3011,7 @@
     "speaker": "Shifa",
     "speaker_translation": "",
     "original": "But, it's a problem.",
-    "translation": ""
+    "translation": "Ama bu bir problem."
   },
   {
     "id": 260,
@@ -3022,7 +3022,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "What is?",
-    "translation": ""
+    "translation": "Ne problem?"
   },
   {
     "id": 261,
@@ -3033,7 +3033,7 @@
     "speaker": "Shifa",
     "speaker_translation": "",
     "original": "It's clear now that the protection here is\\nnot sufficient to protect the Artifact.",
-    "translation": ""
+    "translation": "Buradaki korumanın yadigarı korumak için\\nyeterli olmadığı artık kesin."
   },
   {
     "id": 262,
@@ -3042,9 +3042,9 @@
     "original_length": 13,
     "voice": "#310009",
     "speaker": "Maid#A",
-    "speaker_translation": "",
+    "speaker_translation": "Hizmetçi#A",
     "original": "... Princess.",
-    "translation": ""
+    "translation": "... Prenses."
   },
   {
     "id": 263,
@@ -3055,7 +3055,7 @@
     "speaker": "Shifa",
     "speaker_translation": "",
     "original": "I did not know there was someone who could\\nnullify the seal...\\nWhat should we do?",
-    "translation": ""
+    "translation": "Mührü yok edebilen birisinin olduğunu\\nbilmiyordum... Ne yapmalıyız?"
   },
   {
     "id": 264,
@@ -3066,7 +3066,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "... Um.",
-    "translation": ""
+    "translation": "... Aa."
   },
   {
     "id": 265,
@@ -3077,7 +3077,7 @@
     "speaker": "Shifa",
     "speaker_translation": "",
     "original": "Hmm?",
-    "translation": ""
+    "translation": "Hımm?"
   },
   {
     "id": 266,
@@ -3088,7 +3088,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "Then, can we protect the Artifact?",
-    "translation": ""
+    "translation": "O zaman, Yadigarı koruyabiliriz?"
   },
   {
     "id": 267,
@@ -3099,7 +3099,7 @@
     "speaker": "Shifa",
     "speaker_translation": "",
     "original": "Are you saying I should put the Artifact\\nin your hands?",
-    "translation": ""
+    "translation": "Yadigarı ellerinin üstüne\\nmi koymam gerektiğini söylüyorsun?"
   },
   {
     "id": 268,
@@ -3110,7 +3110,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "... Can we?\\nI think it'll be safer than keeping it\\nhere.",
-    "translation": ""
+    "translation": "... Yapabilir miyiz?\\nOrada tutmaktan daha çok burada\\nolması daha güvenli."
   },
   {
     "id": 269,
@@ -3121,7 +3121,7 @@
     "speaker": "Shifa",
     "speaker_translation": "",
     "original": "... Hmm. According to the letter,\\nyou are acquainted with Sir Talis.\\nI can trust you, but...",
-    "translation": ""
+    "translation": "... Hımm. Mektuba göre sen Sör\\nTalis ile tanışıksın. Sana güvenebilirim\\nama..."
   },
   {
     "id": 270,
@@ -3132,7 +3132,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "You can trust me because I know Master?",
-    "translation": ""
+    "translation": "Bana, Usta'yı tanıdığım için mi\\ngüvenebilirsin?"
   },
   {
     "id": 271,
@@ -3143,7 +3143,7 @@
     "speaker": "Shifa",
     "speaker_translation": "",
     "original": "Of course.\\nBecause Sir Talis is...",
-    "translation": ""
+    "translation": "Tabii ki.\\nÇünkü Sör Talis..."
   },
   {
     "id": 272,
@@ -3154,7 +3154,7 @@
     "speaker": "Mo",
     "speaker_translation": "",
     "original": "... Miss Shifa.",
-    "translation": ""
+    "translation": "... Bayan Shifa."
   },
   {
     "id": 273,
@@ -3165,7 +3165,7 @@
     "speaker": "Shifa",
     "speaker_translation": "",
     "original": "What is it?",
-    "translation": ""
+    "translation": "Ne oldu?"
   },
   {
     "id": 274,
@@ -3176,7 +3176,7 @@
     "speaker": "Mo",
     "speaker_translation": "",
     "original": "Can we talk about that later?",
-    "translation": ""
+    "translation": "Bunu sonra konuşabilir miyiz?"
   },
   {
     "id": 353,
@@ -3187,7 +3187,7 @@
     "speaker": "Shifa",
     "speaker_translation": "",
     "original": "Hmm, he seems to have a reason...",
-    "translation": ""
+    "translation": "Hımm, bir nedeni var gibi görünüyor..."
   },
   {
     "id": 275,
@@ -3198,7 +3198,7 @@
     "speaker": "Shifa",
     "speaker_translation": "",
     "original": "... Hmm, all right.",
-    "translation": ""
+    "translation": "... Hımm, tamam."
   },
   {
     "id": 276,
@@ -3209,7 +3209,7 @@
     "speaker": "Shifa",
     "speaker_translation": "",
     "original": "We shall trust you with the Artifact.",
-    "translation": ""
+    "translation": "Yadigarı sana emanet edeceğiz."
   },
   {
     "id": 277,
@@ -3220,7 +3220,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "Really?",
-    "translation": ""
+    "translation": "Gerçekten mi?"
   },
   {
     "id": 278,
@@ -3231,7 +3231,7 @@
     "speaker": "Shifa",
     "speaker_translation": "",
     "original": "But, I will go with you.",
-    "translation": ""
+    "translation": "Ama ben seninle geleceğim."
   },
   {
     "id": 279,
@@ -3242,7 +3242,7 @@
     "speaker": "Saia",
     "speaker_translation": "",
     "original": "What?",
-    "translation": ""
+    "translation": "Ne?"
   },
   {
     "id": 280,
@@ -3251,9 +3251,9 @@
     "original_length": 10,
     "voice": "#320007",
     "speaker": "Maid#B",
-    "speaker_translation": "",
+    "speaker_translation": "Hizmetçi#B",
     "original": "Princess!?",
-    "translation": ""
+    "translation": "Prenses!?"
   },
   {
     "id": 281,
@@ -3264,7 +3264,7 @@
     "speaker": "Shifa",
     "speaker_translation": "",
     "original": "The Shrine Maiden has to be with Aquae.",
-    "translation": ""
+    "translation": "Tapınak Rahibesi, Aquae\\nYadigarının yanında olmalı."
   },
   {
     "id": 282,
@@ -3273,9 +3273,9 @@
     "original_length": 23,
     "voice": "#320008",
     "speaker": "Maid#B",
-    "speaker_translation": "",
+    "speaker_translation": "Hizmetçi#B",
     "original": "... That's true, but...",
-    "translation": ""
+    "translation": "Bu doğru, ama..."
   },
   {
     "id": 283,
@@ -3286,7 +3286,7 @@
     "speaker": "Shifa",
     "speaker_translation": "",
     "original": "Don't worry.\\nYou guys concentrate on restoring this\\nplace.",
-    "translation": ""
+    "translation": "Endişelenmeyin.\\nSizler bu yeri restore etmeye\\nodaklanabilirsiniz."
   },
   {
     "id": 284,
@@ -3295,9 +3295,9 @@
     "original_length": 20,
     "voice": "#310065",
     "speaker": "Maid#A",
-    "speaker_translation": "",
+    "speaker_translation": "Hizmetçi#B",
     "original": "But, it's dangerous.",
-    "translation": ""
+    "translation": "Ama, bu tehlikeli değil mi?"
   },
   {
     "id": 285,
@@ -3308,7 +3308,7 @@
     "speaker": "Shifa",
     "speaker_translation": "",
     "original": "It's dangerous anywhere,\\nas long as that Dark Monk guy is alive.",
-    "translation": ""
+    "translation": "Karanlık Keşiş hayatta\\nolduğu sürece her yer tehlikelidir."
   },
   {
     "id": 286,
@@ -3317,9 +3317,9 @@
     "original_length": 27,
     "voice": "#320009",
     "speaker": "Maid#B",
-    "speaker_translation": "",
+    "speaker_translation": "Hizmetçi#B",
     "original": "Okay, who should guard you?",
-    "translation": ""
+    "translation": "Peki, sizi kim koruyacak?"
   },
   {
     "id": 287,
@@ -3330,7 +3330,7 @@
     "speaker": "Shifa",
     "speaker_translation": "",
     "original": "I don't need anyone!!\\nWho's the best magus in this village?",
-    "translation": ""
+    "translation": "Kimseye ihtiyacım yok!!\\nBu köydeki en iyi büyücü kim?"
   },
   {
     "id": 288,
@@ -3339,9 +3339,9 @@
     "original_length": 24,
     "voice": "#320010",
     "speaker": "Maid#B",
-    "speaker_translation": "",
+    "speaker_translation": "Hizmetçi#B",
     "original": "... It is you, princess.",
-    "translation": ""
+    "translation": "... Sizsiniz, prenses."
   },
   {
     "id": 289,
@@ -3352,7 +3352,7 @@
     "speaker": "Shifa",
     "speaker_translation": "",
     "original": "Right?\\nI can protect myself.",
-    "translation": ""
+    "translation": "Değil mi?\\nKendimi koruyabilirim."
   },
   {
     "id": 290,
@@ -3363,7 +3363,7 @@
     "speaker": "Shifa",
     "speaker_translation": "",
     "original": "So, I'll be joining you from now on.",
-    "translation": ""
+    "translation": "O zaman, ben bundan sonra\\nsize katılıyorum."
   },
   {
     "id": 291,
@@ -3374,7 +3374,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "... Then, you're one of us now!",
-    "translation": ""
+    "translation": "... O zaman, artık sen de bizimlesin!"
   },
   {
     "id": 292,
@@ -3385,7 +3385,7 @@
     "speaker": "Saia",
     "speaker_translation": "",
     "original": "Welcome.",
-    "translation": ""
+    "translation": "Hoş geldin."
   },
   {
     "id": 293,
@@ -3396,7 +3396,7 @@
     "speaker": "Mo",
     "speaker_translation": "",
     "original": "I'll be counting on you.",
-    "translation": ""
+    "translation": "Sana güveniyorum."
   },
   {
     "id": 294,
@@ -3407,7 +3407,7 @@
     "speaker": "Firrus",
     "speaker_translation": "",
     "original": "Nice to have you along.",
-    "translation": ""
+    "translation": "Sizi yanınıza almak ne güzel."
   },
   {
     "id": 295,
@@ -3418,7 +3418,7 @@
     "speaker": "Labi",
     "speaker_translation": "",
     "original": "... Yeah, fishie.",
-    "translation": ""
+    "translation": "... Evet, balıkçık."
   },
   {
     "id": 296,
@@ -3429,7 +3429,7 @@
     "speaker": "Shifa",
     "speaker_translation": "",
     "original": "What? Who are you calling a fish!?\\nYou beast!!",
-    "translation": ""
+    "translation": "Ne, ne? Kime balık diyorsun sen!?\\nSeni canavar!!"
   },
   {
     "id": 297,
@@ -3440,7 +3440,7 @@
     "speaker": "Labi",
     "speaker_translation": "",
     "original": "Fgh!",
-    "translation": ""
+    "translation": "Fığh!"
   },
   {
     "id": 298,
@@ -3451,7 +3451,7 @@
     "speaker": "Shifa",
     "speaker_translation": "",
     "original": "Ugh!",
-    "translation": ""
+    "translation": "Ağh!"
   },
   {
     "id": 299,
@@ -3462,7 +3462,7 @@
     "speaker": "Saia",
     "speaker_translation": "",
     "original": "Things aren't looking pretty.",
-    "translation": ""
+    "translation": "İşler pek iyi görünmüyor."
   },
   {
     "id": 300,
@@ -3473,7 +3473,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "... *Sigh*",
-    "translation": ""
+    "translation": "... *İç çeker*"
   },
   {
     "id": 301,
@@ -3484,7 +3484,7 @@
     "speaker": "Saia",
     "speaker_translation": "",
     "original": "So, what now?",
-    "translation": ""
+    "translation": "Peki, şimdi ne olacak?"
   },
   {
     "id": 302,
@@ -3495,7 +3495,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "I'm thinking about heading back to Selria.",
-    "translation": ""
+    "translation": "Selria'ya geri dönmeyi düşünüyorum."
   },
   {
     "id": 303,
@@ -3506,7 +3506,7 @@
     "speaker": "Labi",
     "speaker_translation": "",
     "original": "We can go see Lady Aisha!!",
-    "translation": ""
+    "translation": "Leydi Aisha'yı görmeye gidebiliriz!!"
   },
   {
     "id": 304,
@@ -3517,7 +3517,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "Yeah, and I want to ask her about what to\\ndo now too.",
-    "translation": ""
+    "translation": "Evet, ve ben de ona şimdi\\nne yapmamız gerektiğini soracağım."
   },
   {
     "id": 354,
@@ -3528,7 +3528,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "And, why I could use the Artifact...",
-    "translation": ""
+    "translation": "Ve neden Yadigarı\\nkullanabildiğim hakkında tabii..."
   },
   {
     "id": 305,
@@ -3539,7 +3539,7 @@
     "speaker": "Saia",
     "speaker_translation": "",
     "original": "Adi, you have a difficult expression.",
-    "translation": ""
+    "translation": "Adi, çok zor bir ifaden var."
   },
   {
     "id": 306,
@@ -3550,7 +3550,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "R-Really?",
-    "translation": ""
+    "translation": "G-Gerçekten mi?"
   },
   {
     "id": 307,
@@ -3561,7 +3561,7 @@
     "speaker": "Firrus",
     "speaker_translation": "",
     "original": "Adi, don't push yourself.",
-    "translation": ""
+    "translation": "Adi, kendini zorlama."
   },
   {
     "id": 308,
@@ -3572,7 +3572,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "Thanks. Well, let's go!!",
-    "translation": ""
+    "translation": "Teşekkürler. O zaman, haydi gidelim!"
   },
   {
     "id": 309,
@@ -3583,7 +3583,7 @@
     "speaker": "Talis",
     "speaker_translation": "",
     "original": "You're pretty good, masked-guy.",
-    "translation": ""
+    "translation": "Oldukça iyisin, maskeli adam."
   },
   {
     "id": 310,
@@ -3594,7 +3594,7 @@
     "speaker": "JP",
     "speaker_translation": "",
     "original": "... I have an order to eliminate you.",
-    "translation": ""
+    "translation": "... Seni öldürmem için bana bir\\nemir verildi."
   },
   {
     "id": 311,
@@ -3605,7 +3605,7 @@
     "speaker": "Talis",
     "speaker_translation": "",
     "original": "Really. Can you?",
-    "translation": ""
+    "translation": "Gerçekten mi? Yapabilir misin peki?"
   },
   {
     "id": 312,
@@ -3616,7 +3616,7 @@
     "speaker": "Talis",
     "speaker_translation": "",
     "original": "First of all,\\nI don't get the whole mask thing.",
-    "translation": ""
+    "translation": "Öncelikle,\\nbu maske olayını hiç anlamış değilim."
   },
   {
     "id": 313,
@@ -3627,7 +3627,7 @@
     "speaker": "Talis",
     "speaker_translation": "",
     "original": "I would understand someone like me wearing\\na mask to hide his handsomeness, but...",
-    "translation": ""
+    "translation": "Benim gibi birisinin yakışıklığını\\ngizlemek için maske takmasını\\nanlarım, ama..."
   },
   {
     "id": 314,
@@ -3638,7 +3638,7 @@
     "speaker": "JP",
     "speaker_translation": "",
     "original": "... I will kill you and take Silvaridae.\\nThat is my mission.",
-    "translation": ""
+    "translation": "... Seni öldürüp Silvaridae'yi alacağım.\\nBu benim görevim."
   },
   {
     "id": 315,
@@ -3649,7 +3649,7 @@
     "speaker": "Talis",
     "speaker_translation": "",
     "original": "... How pitiful,\\na doll that can only follow orders...",
-    "translation": ""
+    "translation": "... Ne kadar da acınası,\\nsadece emirleri takip edebilen\\nbir kuklasın..."
   },
   {
     "id": 316,
@@ -3671,7 +3671,7 @@
     "speaker": "Talis",
     "speaker_translation": "",
     "original": "You can't beat me.\\nYou'll just waste your life.",
-    "translation": ""
+    "translation": "Beni yenemezsin.\\nSadece hayatını boşa harcarsın."
   },
   {
     "id": 318,
@@ -3682,7 +3682,7 @@
     "speaker": "JP",
     "speaker_translation": "",
     "original": "Death? I don't understand...",
-    "translation": ""
+    "translation": "Ölür müyüm yani? Anlamıyorum..."
   },
   {
     "id": 319,
@@ -3693,7 +3693,7 @@
     "speaker": "Ulras",
     "speaker_translation": "",
     "original": "JP, retreat.",
-    "translation": ""
+    "translation": "JP, geri çekil."
   },
   {
     "id": 320,
@@ -3704,7 +3704,7 @@
     "speaker": "JP",
     "speaker_translation": "",
     "original": "Yes, ma'am...",
-    "translation": ""
+    "translation": "Evet, efendim..."
   },
   {
     "id": 321,
@@ -3726,7 +3726,7 @@
     "speaker": "Ulras",
     "speaker_translation": "",
     "original": "The seal of Silvaridae is strong indeed.",
-    "translation": ""
+    "translation": "Silvaridae'nin mührü gerçekten\\nde güçlü."
   },
   {
     "id": 323,
@@ -3737,7 +3737,7 @@
     "speaker": "Talis",
     "speaker_translation": "",
     "original": "Of course. I specialized it against you.\\nEven if anyone else can come in,\\nyou cannot enter inside this seal.",
-    "translation": ""
+    "translation": "Tabii ki de öyle. Sana karşı\\nözelleştirdim. Herkes içine girebilse bile\\nsen mührün içine giremezsin."
   },
   {
     "id": 324,
@@ -3748,7 +3748,7 @@
     "speaker": "Talis",
     "speaker_translation": "",
     "original": "And you're the only one in this world who\\ncan match me.",
-    "translation": ""
+    "translation": "Ve bu dünyada benimle\\neşleşebilecek tek kişi sensin."
   },
   {
     "id": 325,
@@ -3759,7 +3759,7 @@
     "speaker": "Ulras",
     "speaker_translation": "",
     "original": "... Always so confident.",
-    "translation": ""
+    "translation": "... Her zaman da bu kadar\\nkendine güveniyorsun."
   },
   {
     "id": 326,
@@ -3770,7 +3770,7 @@
     "speaker": "Talis",
     "speaker_translation": "",
     "original": "... Ulras, why are you doing this?",
-    "translation": ""
+    "translation": "... Ulras, neden bunu yapıyorsun\\npeki?"
   },
   {
     "id": 327,
@@ -3781,7 +3781,7 @@
     "speaker": "Ulras",
     "speaker_translation": "",
     "original": "Talis, I am the'Dark Monk' now.",
-    "translation": ""
+    "translation": "Talis, artık 'Kara Keşiş' benim."
   },
   {
     "id": 328,
@@ -3792,7 +3792,7 @@
     "speaker": "Talis",
     "speaker_translation": "",
     "original": "...'Dark Monk.'\\nSo does that mean you've changed?",
-    "translation": ""
+    "translation": "... 'Kara Keşiş.'\\nYani bu değiştiğin anlamına mı\\ngeliyor?"
   },
   {
     "id": 329,
@@ -3803,7 +3803,7 @@
     "speaker": "Ulras",
     "speaker_translation": "",
     "original": "... I have not changed.\\nMy only wish is to protect the world.",
-    "translation": ""
+    "translation": "... Değişmedim. Tek dileğim\\ndünyayı kurtarmak."
   },
   {
     "id": 330,
@@ -3814,7 +3814,7 @@
     "speaker": "Talis",
     "speaker_translation": "",
     "original": "Aisha would also be sad if she saw you\\nlike this.",
-    "translation": ""
+    "translation": "Eğer Aisha seni böyle görseydi\\nüzülürdü."
   },
   {
     "id": 331,
@@ -3825,7 +3825,7 @@
     "speaker": "Ulras",
     "speaker_translation": "",
     "original": "... Don't say that.",
-    "translation": ""
+    "translation": "... Bunu söyleme."
   },
   {
     "id": 332,
@@ -3847,7 +3847,7 @@
     "speaker": "Talis",
     "speaker_translation": "",
     "original": "I don't care. Either way,\\nI won't leave until you give up on your\\nambition.",
-    "translation": ""
+    "translation": "Umrumda değil. İki türlü de\\nhırsından vazgeçene kadar buradan\\nçıkmayacağım."
   },
   {
     "id": 334,
@@ -3858,7 +3858,7 @@
     "speaker": "Ulras",
     "speaker_translation": "",
     "original": "... The seal of Silvaridae is troublesome,\\nbut I do have a way of getting you out.",
-    "translation": ""
+    "translation": "... Silvaridae'nin mührü sorunlu,\\nama ben seni dışarı çıkarmanın\\nbir yolunu biliyorum."
   },
   {
     "id": 335,
@@ -3869,7 +3869,7 @@
     "speaker": "Talis",
     "speaker_translation": "",
     "original": "... What?",
-    "translation": ""
+    "translation": "... Ne?"
   },
   {
     "id": 336,
@@ -3880,7 +3880,7 @@
     "speaker": "Ulras",
     "speaker_translation": "",
     "original": "Look forward to seeing me in person...",
-    "translation": ""
+    "translation": "Gerçek beni görmek için\\nsabırsızlanmaya başlasan iyi olur."
   },
   {
     "id": 337,
