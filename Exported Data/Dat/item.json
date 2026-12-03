@@ -18,7 +18,7 @@
     "offset": 576,
     "max_length": 55,
     "original": "An ordinary herb.                           Heals 20HP.",
-    "translation": "Sıradan bir bitki.                       20CN yeniler."
+    "translation": "Sıradan bir bitki. 20CN yeniler."
   },
   {
     "id": 4,
@@ -32,7 +32,7 @@
     "offset": 992,
     "max_length": 55,
     "original": "Crunchy and nutritious.                     Heals 40HP.",
-    "translation": "Kıtır kıtır ve besleyici.                40CN yeniler."
+    "translation": "Kıtır kıtır ve besleyici. 40CN yeniler."
   },
   {
     "id": 6,
@@ -46,7 +46,7 @@
     "offset": 1408,
     "max_length": 56,
     "original": "Condensed herb extract.                     Heals 100HP.",
-    "translation": "Yoğunlaştırılmış bitki özü.              100CN yeniler."
+    "translation": "Yoğunlaştırılmış bitki özü. 100CN yeniler."
   },
   {
     "id": 8,
@@ -60,7 +60,7 @@
     "offset": 1824,
     "max_length": 57,
     "original": "Condensed herb sprout extract.              Heals all HP.",
-    "translation": "Yoğunlaştırılmış bitki filizi özü.       Tüm CANı yeniler."
+    "translation": "Yoğunlaştırılmış bitki filizi özü. Tüm CANı yeniler."
   },
   {
     "id": 10,
@@ -116,7 +116,7 @@
     "offset": 3488,
     "max_length": 57,
     "original": "Neutralizes poison, but very bitter...      Cures Poison.",
-    "translation": "Zehri yok eder, fakat çok acıdır...      Zehri yok eder."
+    "translation": "Zehri yok eder, fakat çok acıdır... Zehri yok eder."
   },
   {
     "id": 18,
@@ -130,7 +130,7 @@
     "offset": 3904,
     "max_length": 99,
     "original": "Causes the body to become raging hot when eaten, thawing a frozen body instantly.     Cures Frozen.",
-    "translation": "Yenildiğinde bedeni aşırı sıcak yapar ve donmayı çözer.                            Donmayı yok eder."
+    "translation": "Yenildiğinde bedeni aşırı sıcak yapar ve donmayı çözer. Donmayı yok eder."
   },
   {
     "id": 20,
@@ -144,7 +144,7 @@
     "offset": 4320,
     "max_length": 97,
     "original": "A great herb that can heal burns          instantly.                                  Cures Burn.",
-    "translation": "Yanmaları aniden iyileştirebilen mükemmel bir bitki.                               Yanmayı iyileştirir."
+    "translation": "Yanmaları aniden iyileştirebilen mükemmel bir bitki. Yanmayı iyileştirir."
   },
   {
     "id": 22,
@@ -158,7 +158,7 @@
     "offset": 4736,
     "max_length": 60,
     "original": "Confusion goes away when hit by this.       Cures Confusion.",
-    "translation": "Kullanıldığında kafa karışıklığı gider.  Kafa Karışıklığını iyileştirir."
+    "translation": "Kullanıldığında kafa karışıklığı gider. Kafa Karışıklığını iyileştirir."
   },
   {
     "id": 24,
@@ -172,7 +172,7 @@
     "offset": 5152,
     "max_length": 100,
     "original": "Shouting cannot be resisted while holding this.                                       Cures Silence.",
-    "translation": "Bunu tutarken bağırmamak imkansızdır.                                              Sessizliği iyileştirir."
+    "translation": "Bunu tutarken bağırmamak imkansızdır. Sessizliği iyileştirir."
   },
   {
     "id": 26,
@@ -186,7 +186,7 @@
     "offset": 5568,
     "max_length": 56,
     "original": "Powder that wakes anybody up.               Cures Sleep.",
-    "translation": "Herkesi uyandıran bir toz.               Uykuyu iyileştirir."
+    "translation": "Herkesi uyandıran bir toz. Uykuyu iyileştirir."
   },
   {
     "id": 28,
@@ -263,7 +263,7 @@
     "offset": 8064,
     "max_length": 81,
     "original": "Feathers that fell from an angel's wing.  Cures unconsciousness and heals all HP.",
-    "translation": "Bir meleğin kanadından düşen bir tüy.  Baygınlığı iyileştirir ve tüm CANları yükseltir."
+    "translation": "Bir meleğin kanadından düşen bir tüy. Baygınlığı iyileştirir ve tüm CANları yükseltir."
   },
   {
     "id": 39,
@@ -354,7 +354,7 @@
     "offset": 13056,
     "max_length": 60,
     "original": "A wooden flask to keep water in.            Gain 10 blue EP.",
-    "translation": "İçinde su tutmak için yapılmış bir tahta şişe.            10 mavi EP kazan."
+    "translation": "İçinde su tutmak için yapılmış bir tahta şişe. 10 mavi EP kazan."
   },
   {
     "id": 52,
@@ -368,7 +368,7 @@
     "offset": 13472,
     "max_length": 59,
     "original": "A wooden bottle with oil in it.             Gain 10 Red EP.",
-    "translation": "İçinde yağ bulunan bir tahta şişe.             10 kırmızı EP kazan."
+    "translation": "İçinde yağ bulunan bir tahta şişe. 10 kırmızı EP kazan."
   },
   {
     "id": 54,
@@ -382,7 +382,7 @@
     "offset": 13888,
     "max_length": 104,
     "original": "A whistle made of sand that breaks after  one blow.                                   Gain 10 Yellow EP.",
-    "translation": "Bir üflemeden sonra kırılan kumdan yapılmış bir düdük.                                   10 sarı EP kazan."
+    "translation": "Bir üflemeden sonra kırılan kumdan yapılmış bir düdük. 10 sarı EP kazan."
   },
   {
     "id": 56,
@@ -396,7 +396,7 @@
     "offset": 14304,
     "max_length": 61,
     "original": "A parasite that dwells in a sacred tree.    Gain 10 Green EP.",
-    "translation": "Kutsal bir ağaçta yaşayan bir parazit.    10 yeşil EP kazan."
+    "translation": "Kutsal bir ağaçta yaşayan bir parazit. 10 yeşil EP kazan."
   },
   {
     "id": 58,
@@ -410,7 +410,7 @@
     "offset": 14720,
     "max_length": 59,
     "original": "A jewel with red essence.                   Gain 30 Red EP.",
-    "translation": "Kırmızı özü olan bir mücevher.                   30 kırmızı EP kazan."
+    "translation": "Kırmızı özü olan bir mücevher. 30 kırmızı EP kazan."
   },
   {
     "id": 60,
@@ -424,7 +424,7 @@
     "offset": 15136,
     "max_length": 60,
     "original": "A jewel with blue essence.                  Gain 30 Blue EP.",
-    "translation": "Mavi özü olan bir mücevher.                  30 mavi EP kazan."
+    "translation": "Mavi özü olan bir mücevher. 30 mavi EP kazan."
   },
   {
     "id": 62,
@@ -438,7 +438,7 @@
     "offset": 15552,
     "max_length": 62,
     "original": "A jewel with yellow essence.                Gain 30 Yellow EP.",
-    "translation": "Sarı özü olan bir mücevher.                30 sarı EP kazan."
+    "translation": "Sarı özü olan bir mücevher. 30 sarı EP kazan."
   },
   {
     "id": 64,
@@ -452,7 +452,7 @@
     "offset": 15968,
     "max_length": 61,
     "original": "A jewel with green essence.                 Gain 30 Green EP.",
-    "translation": "Yeşil özü olan bir mücevher.                 30 yeşil EP kazan."
+    "translation": "Yeşil özü olan bir mücevher. 30 yeşil EP kazan."
   },
   {
     "id": 66,
@@ -466,7 +466,7 @@
     "offset": 16384,
     "max_length": 72,
     "original": "A jewel with all essences.                  Gain 30 EP for all essences.",
-    "translation": "Tüm özlere sahip bir mücevher.                  Tüm özler için 30 EP kazan."
+    "translation": "Tüm özlere sahip bir mücevher. Tüm özler için 30 EP kazan."
   },
   {
     "id": 68,
@@ -1691,7 +1691,7 @@
     "offset": 60896,
     "max_length": 61,
     "original": "Blessed by the god Igni. A bow that has a deep crimson color.",
-    "translation": "Tanrı Igni tarafından kutsanmıştır. Derin kırmızı renge sahip bir yay."
+    "translation": "Tanrı İgni tarafından kutsanmıştır. Derin kırmızı renge sahip bir yay."
   },
   {
     "id": 243,
@@ -1943,7 +1943,7 @@
     "offset": 69632,
     "max_length": 81,
     "original": "A magical spear. Its tip imitates a flame that flickers. Blessed by the god Igni.",
-    "translation": "Büyülü bir mızrak. Ucu, titreyen bir alevi taklit eder. Tanrı Igni tarafından kutsanmıştır."
+    "translation": "Büyülü bir mızrak. Ucu, titreyen bir alevi taklit eder. Tanrı İgni tarafından kutsanmıştır."
   },
   {
     "id": 279,
@@ -2160,7 +2160,7 @@
     "offset": 77120,
     "max_length": 94,
     "original": "A beautiful crimson dagger that was given the blessing of the god Igni. Strengthens all stats.",
-    "translation": "Tanrı Igni'nin kutsamasını almış güzel bir kızıl hançer. Tüm istatistikleri güçlendirir."
+    "translation": "Tanrı İgni'nin kutsamasını almış güzel bir kızıl hançer. Tüm istatistikleri güçlendirir."
   },
   {
     "id": 310,
@@ -2174,7 +2174,7 @@
     "offset": 77536,
     "max_length": 62,
     "original": "A dagger made of godly steel forged using the god Igni's fire.",
-    "translation": "Tanrı Igni'nin ateşi kullanılarak dövülmüş tanrısal çelikten yapılmış bir hançer."
+    "translation": "Tanrı İgni'nin ateşi kullanılarak dövülmüş tanrısal çelikten yapılmış bir hançer."
   },
   {
     "id": 312,
@@ -2216,7 +2216,7 @@
     "offset": 79616,
     "max_length": 48,
     "original": "Normal people cannot even lift this giant sword.",
-    "translation": "Normal insanlar bu dev kılıcı bile kaldıramaz."
+    "translation": "Sıradan insanlar bu dev kılıcı bile kaldıramaz."
   },
   {
     "id": 318,
@@ -2342,7 +2342,7 @@
     "offset": 84448,
     "max_length": 11,
     "original": "Cloth Armor",
-    "translation": "Kumaştan yapılmış Zırh"
+    "translation": "Kumaş Zırh"
   },
   {
     "id": 336,
@@ -2384,7 +2384,7 @@
     "offset": 85696,
     "max_length": 12,
     "original": "Hard Leather",
-    "translation": "Sert Deri"
+    "translation": "Sert Deri Zırh"
   },
   {
     "id": 342,
@@ -2398,7 +2398,7 @@
     "offset": 86112,
     "max_length": 15,
     "original": "Studded Leather",
-    "translation": "Çivili Deri"
+    "translation": "Çivili Deri Zırh"
   },
   {
     "id": 344,
@@ -2412,7 +2412,7 @@
     "offset": 86528,
     "max_length": 14,
     "original": "Bandit Leather",
-    "translation": "Haydut Derisi"
+    "translation": "Haydut Derisi Zırh"
   },
   {
     "id": 346,
@@ -2524,364 +2524,364 @@
     "offset": 89856,
     "max_length": 21,
     "original": "Shrine Maiden Leotard",
-    "translation": ""
+    "translation": "Tapınak Rabibesi Leotardı"
   },
   {
     "id": 362,
     "offset": 90016,
     "max_length": 72,
     "original": "Blessed by the god Aquae. A leotard which shrine maiden princesses wear.",
-    "translation": ""
+    "translation": "Tanrı Aquae tarafından kutsanmıştır. Tapınak rahibesi prenseslerin giydiği bir leotard."
   },
   {
     "id": 363,
     "offset": 90272,
     "max_length": 16,
     "original": "Dancer's Clothes",
-    "translation": ""
+    "translation": "Dansçının Kıyafetleri"
   },
   {
     "id": 364,
     "offset": 90432,
     "max_length": 80,
     "original": "Worn by dancers. The wearer gains a speed increase due to being easy to move in.",
-    "translation": ""
+    "translation": "Dansçılar tarafından giyiliyor. Hareket etmekte kolaylık sağladığı için kullanan kişi hız kazanır."
   },
   {
     "id": 365,
     "offset": 90688,
     "max_length": 13,
     "original": "Mermaid Armor",
-    "translation": ""
+    "translation": "Denizkızı Zırhı"
   },
   {
     "id": 366,
     "offset": 90848,
     "max_length": 31,
     "original": "Armor worn by mermaid warriors.",
-    "translation": ""
+    "translation": "Denizkızı savaşçıları tarafından giyilen zırh."
   },
   {
     "id": 367,
     "offset": 91104,
     "max_length": 5,
     "original": "Cloak",
-    "translation": ""
+    "translation": "Pelerin"
   },
   {
     "id": 368,
     "offset": 91264,
     "max_length": 14,
     "original": "Made of cloth.",
-    "translation": ""
+    "translation": "Kumaştan yapılmıştır."
   },
   {
     "id": 369,
     "offset": 91520,
     "max_length": 10,
     "original": "Silk Cloak",
-    "translation": ""
+    "translation": "İpek Pelerin"
   },
   {
     "id": 370,
     "offset": 91680,
     "max_length": 31,
     "original": "A luxurious cloak made of silk.",
-    "translation": ""
+    "translation": "İpekten yapılmış lüks bir pelerin."
   },
   {
     "id": 371,
     "offset": 91936,
     "max_length": 9,
     "original": "Holy Robe",
-    "translation": ""
+    "translation": "Kutsal Cübbe"
   },
   {
     "id": 372,
     "offset": 92096,
     "max_length": 24,
     "original": "A robe with holy powers.",
-    "translation": ""
+    "translation": "Kutsal güçlere sahip bir cübbe."
   },
   {
     "id": 373,
     "offset": 92352,
     "max_length": 10,
     "original": "Wind Cloak",
-    "translation": ""
+    "translation": "Rüzgar Pelerini"
   },
   {
     "id": 374,
     "offset": 92512,
     "max_length": 41,
     "original": "A cloak that lets you move like the wind.",
-    "translation": ""
+    "translation": "Rüzgar gibi hareket etmenizi sağlayan bir pelerin."
   },
   {
     "id": 375,
     "offset": 92768,
     "max_length": 11,
     "original": "Fairy Cloak",
-    "translation": ""
+    "translation": "Peri Pelerini"
   },
   {
     "id": 376,
     "offset": 92928,
     "max_length": 69,
     "original": "A cloak that weighs as light as the wings of a fairy. Increases move.",
-    "translation": ""
+    "translation": "Peri kanatları kadar hafif bir pelerin. Hareketi artırır."
   },
   {
     "id": 377,
     "offset": 93184,
     "max_length": 15,
     "original": "Displaced Cloak",
-    "translation": ""
+    "translation": "Kaydırılmış Pelerin"
   },
   {
     "id": 378,
     "offset": 93344,
     "max_length": 68,
     "original": "A cloak which makes the wearer seem a bit sideways. Increases dodge.",
-    "translation": ""
+    "translation": "Kullanan kişiyi dışarıdan biraz eğik gösteren bir pelerin. Saldırılardan kaçınmayı artırır."
   },
   {
     "id": 379,
     "offset": 93600,
     "max_length": 10,
     "original": "Mage Cloak",
-    "translation": ""
+    "translation": "Büyücü Pelerini"
   },
   {
     "id": 380,
     "offset": 93760,
     "max_length": 66,
     "original": "A cloak made specifically for mages which increases magical power.",
-    "translation": ""
+    "translation": "Özellikle büyücüler için yapılmış, büyü gücünü artıran bir pelerin."
   },
   {
     "id": 381,
     "offset": 94016,
     "max_length": 10,
     "original": "Abyss Robe",
-    "translation": ""
+    "translation": "Hiçlik Cübbesi"
   },
   {
     "id": 382,
     "offset": 94176,
     "max_length": 33,
     "original": "A dark robe blessed by the devil.",
-    "translation": ""
+    "translation": "Şeytan tarafından kutsanan kara cübbe."
   },
   {
     "id": 383,
     "offset": 94432,
     "max_length": 16,
     "original": "Pure White Dress",
-    "translation": ""
+    "translation": "Saf Beyaz Gelinlik"
   },
   {
     "id": 384,
     "offset": 94592,
     "max_length": 49,
     "original": "A pure white wedding dress that all girls admire.",
-    "translation": ""
+    "translation": "Tüm kızların beğendiği saf, beyaz gelinlik."
   },
   {
     "id": 385,
     "offset": 94848,
     "max_length": 16,
     "original": "Kunoichi Costume",
-    "translation": ""
+    "translation": "Kunoichi Kostümü"
   },
   {
     "id": 386,
     "offset": 95008,
     "max_length": 94,
     "original": "Combat attire worn by shinobi which exist in a distant foreign country. Raises move and dodge.",
-    "translation": ""
+    "translation": "Uzak bir yabancı ülkede var olan ve shinobiler tarafından giyilen savaş kıyafeti. Hareket ve kaçınmayı artırır."
   },
   {
     "id": 387,
     "offset": 95264,
     "max_length": 11,
     "original": "Breastplate",
-    "translation": ""
+    "translation": "Göğüs Zırhı"
   },
   {
     "id": 388,
     "offset": 95424,
     "max_length": 30,
     "original": "Steel armor worn on the chest.",
-    "translation": ""
+    "translation": "Göğse giyilen çelik zırh."
   },
   {
     "id": 389,
     "offset": 95680,
     "max_length": 9,
     "original": "Chainmail",
-    "translation": ""
+    "translation": "Zincir Zırh"
   },
   {
     "id": 390,
     "offset": 95840,
     "max_length": 33,
     "original": "Armor made of joint steel chains.",
-    "translation": ""
+    "translation": "Birbirine bağlı çelik zincirlerden yapılmış zırh."
   },
   {
     "id": 391,
     "offset": 96096,
     "max_length": 8,
     "original": "Ringmail",
-    "translation": ""
+    "translation": "Halka Zırh"
   },
   {
     "id": 392,
     "offset": 96256,
     "max_length": 48,
     "original": "Armor constructed using a series of metal rings.",
-    "translation": ""
+    "translation": "Bir dizi metal halkadan yapılmış zırh."
   },
   {
     "id": 393,
     "offset": 96512,
     "max_length": 9,
     "original": "Scalemail",
-    "translation": ""
+    "translation": "Pul Zırh"
   },
   {
     "id": 394,
     "offset": 96672,
     "max_length": 42,
     "original": "Armor that has affixed scale-shaped steel.",
-    "translation": ""
+    "translation": "Pul şeklinde çelik ile yapılmış zırh."
   },
   {
     "id": 395,
     "offset": 96928,
     "max_length": 12,
     "original": "Knight Armor",
-    "translation": ""
+    "translation": "Şövalye Zırhı"
   },
   {
     "id": 396,
     "offset": 97088,
     "max_length": 66,
     "original": "Armor granted during official knighthood. Lighter than it appears.",
-    "translation": ""
+    "translation": "Resmi şövalyelikte verilen zırh. Göründüğünden daha hafiftir."
   },
   {
     "id": 397,
     "offset": 97344,
     "max_length": 12,
     "original": "Dragon Armor",
-    "translation": ""
+    "translation": "Ejderha Zırhı"
   },
   {
     "id": 398,
     "offset": 97504,
     "max_length": 28,
     "original": "Armor made of dragon scales.",
-    "translation": ""
+    "translation": "Ejderha pullarından yapılmış zırh."
   },
   {
     "id": 399,
     "offset": 97760,
     "max_length": 12,
     "original": "Terror Armor",
-    "translation": ""
+    "translation": "Dehşet Zırhı"
   },
   {
     "id": 400,
     "offset": 97920,
     "max_length": 57,
     "original": "Armor possessed due to the splashed blood of its enemies.",
-    "translation": ""
+    "translation": "Düşmanlarının sıçrayan kanından elde edilen zırh."
   },
   {
     "id": 401,
     "offset": 98176,
     "max_length": 10,
     "original": "Brigandine",
-    "translation": ""
+    "translation": "Brigandine Zırhı"
   },
   {
     "id": 402,
     "offset": 98336,
     "max_length": 68,
     "original": "Armor which was forged from special steel and has very high defense.",
-    "translation": ""
+    "translation": "Özel çelikten dövülmüş ve çok yüksek savunmaya sahip zırh."
   },
   {
     "id": 403,
     "offset": 98592,
     "max_length": 17,
     "original": "Holy Knight Armor",
-    "translation": ""
+    "translation": "Kutsal Şövalye Zırhı"
   },
   {
     "id": 404,
     "offset": 98752,
     "max_length": 68,
     "original": "Blessed by all the gods. Holy armor which increases magical defense.",
-    "translation": ""
+    "translation": "Tüm tanrılar tarafından kutsanmış. Büyüsel savunmayı artıran kutsal zırh."
   },
   {
     "id": 405,
     "offset": 99008,
     "max_length": 9,
     "original": "Fullplate",
-    "translation": ""
+    "translation": "Tam Zırh"
   },
   {
     "id": 406,
     "offset": 99168,
     "max_length": 41,
     "original": "Steel armor that conceals the whole body.",
-    "translation": ""
+    "translation": "Tüm vücudu örten çelik zırh."
   },
   {
     "id": 407,
     "offset": 99424,
     "max_length": 10,
     "original": "Fieldplate",
-    "translation": ""
+    "translation": "Saha Zırhı"
   },
   {
     "id": 408,
     "offset": 99584,
     "max_length": 61,
     "original": "Full body armor built with mobility taken into consideration.",
-    "translation": ""
+    "translation": "Hareket kabiliyeti göz önünde bulundurularak yapılmış tam vücut zırhı."
   },
   {
     "id": 409,
     "offset": 99840,
     "max_length": 14,
     "original": "Complete Armor",
-    "translation": ""
+    "translation": "Tam Zırh"
   },
   {
     "id": 410,
     "offset": 100000,
     "max_length": 23,
     "original": "The ultimate platemail.",
-    "translation": ""
+    "translation": "Nihai plaka zırh."
   },
   {
     "id": 411,
     "offset": 100256,
     "max_length": 11,
     "original": "Minos Armor",
-    "translation": ""
+    "translation": "Minos Zırhı"
   },
   {
     "id": 412,
     "offset": 100416,
     "max_length": 68,
     "original": "Armor said to have been worn by the giant warrior Minos. Very heavy.",
-    "translation": ""
+    "translation": "Dev savaşçı Minos'un giydiği söylenen zırh. Çok ağır."
   },
   {
     "id": 413,
@@ -2979,784 +2979,784 @@
     "offset": 106080,
     "max_length": 5,
     "original": "Beret",
-    "translation": ""
+    "translation": "Beret"
   },
   {
     "id": 427,
     "offset": 106240,
     "max_length": 28,
     "original": "A hat often worn by artists.",
-    "translation": ""
+    "translation": "Genellikle sanatçıların giydiği bir şapka."
   },
   {
     "id": 428,
     "offset": 106496,
     "max_length": 9,
     "original": "Red Beret",
-    "translation": ""
+    "translation": "Kırmızı Beret"
   },
   {
     "id": 429,
     "offset": 106656,
     "max_length": 31,
     "original": "A beret worn by a special army.",
-    "translation": ""
+    "translation": "Özel kuvvetler tarafından giyilen bir beret."
   },
   {
     "id": 430,
     "offset": 106912,
     "max_length": 12,
     "original": "Triangle Hat",
-    "translation": ""
+    "translation": "Üçgen Şapka"
   },
   {
     "id": 431,
     "offset": 107072,
     "max_length": 24,
     "original": "A typical hat for mages.",
-    "translation": ""
+    "translation": "Büyücüler için tipik bir şapka."
   },
   {
     "id": 432,
     "offset": 107328,
     "max_length": 11,
     "original": "Leather Hat",
-    "translation": ""
+    "translation": "Deri Şapka"
   },
   {
     "id": 433,
     "offset": 107488,
     "max_length": 22,
     "original": "A hat made of leather.",
-    "translation": ""
+    "translation": "Deri ile yapılmış bir şapka."
   },
   {
     "id": 434,
     "offset": 107744,
     "max_length": 6,
     "original": "Sallet",
-    "translation": ""
+    "translation": "Sallet Miğferi"
   },
   {
     "id": 435,
     "offset": 107904,
     "max_length": 59,
     "original": "A steel helmet with exposure to the lower half of the face.",
-    "translation": ""
+    "translation": "Yüzün alt kısmı açık olan çelik bir miğfer."
   },
   {
     "id": 436,
     "offset": 108160,
     "max_length": 4,
     "original": "Helm",
-    "translation": ""
+    "translation": "Miğfer"
   },
   {
     "id": 437,
     "offset": 108320,
     "max_length": 41,
     "original": "A steel helmet shielding the entire head.",
-    "translation": ""
+    "translation": "Tüm yüzü koruyan çelik bir miğfer."
   },
   {
     "id": 438,
     "offset": 108576,
     "max_length": 10,
     "original": "Angel Helm",
-    "translation": ""
+    "translation": "Melek Miğferi"
   },
   {
     "id": 439,
     "offset": 108736,
     "max_length": 29,
     "original": "A helmet blessed by an angel.",
-    "translation": ""
+    "translation": "Bir melek tarafından kutsanmış bir miğfer."
   },
   {
     "id": 440,
     "offset": 108992,
     "max_length": 11,
     "original": "Winged Helm",
-    "translation": ""
+    "translation": "Kanatlı Miğfer"
   },
   {
     "id": 441,
     "offset": 109152,
     "max_length": 30,
     "original": "A helmet with a wing ornament.",
-    "translation": ""
+    "translation": "Kanadı olan bir miğfer."
   },
   {
     "id": 442,
     "offset": 109408,
     "max_length": 16,
     "original": "Holy King Helmet",
-    "translation": ""
+    "translation": "Yüce Kral Miğferi"
   },
   {
     "id": 443,
     "offset": 109568,
     "max_length": 35,
     "original": "Once used by a legendary holy king.",
-    "translation": ""
+    "translation": "Zamanında efsanevi bir yüce kral tarafından kullanılmış."
   },
   {
     "id": 444,
     "offset": 109824,
     "max_length": 19,
     "original": "Fire Dragon Circlet",
-    "translation": ""
+    "translation": "Ateş Ejderhası Tacı"
   },
   {
     "id": 445,
     "offset": 109984,
     "max_length": 32,
     "original": "Contains a fire dragon ornament.",
-    "translation": ""
+    "translation": "Ateş ejderhası süslemeli bir taç."
   },
   {
     "id": 446,
     "offset": 110240,
     "max_length": 15,
     "original": "Serpent Circlet",
-    "translation": ""
+    "translation": "Yılan Tacı"
   },
   {
     "id": 447,
     "offset": 110400,
     "max_length": 34,
     "original": "A circlet with a serpent ornament.",
-    "translation": ""
+    "translation": "Yılan süslemeli bir taç."
   },
   {
     "id": 448,
     "offset": 110656,
     "max_length": 5,
     "original": "Crown",
-    "translation": ""
+    "translation": "Taç"
   },
   {
     "id": 449,
     "offset": 110816,
     "max_length": 63,
     "original": "A gorgeous crown that is covered in mixed jewels. Only for men.",
-    "translation": ""
+    "translation": "Karışık mücevherlerle kaplı gösterişli bir taç. Sadece erkekler için."
   },
   {
     "id": 450,
     "offset": 111072,
     "max_length": 8,
     "original": "Bandanna",
-    "translation": ""
+    "translation": "Bandana"
   },
   {
     "id": 451,
     "offset": 111232,
     "max_length": 68,
     "original": "A headband containing a steel plate sewed onto the forehead section.",
-    "translation": ""
+    "translation": "Alnın bulunduğu bölüme dikilmiş çelik plakalı bir baş bandı."
   },
   {
     "id": 452,
     "offset": 111488,
     "max_length": 16,
     "original": "Dark Green Tiara",
-    "translation": ""
+    "translation": "Koyu Yeşil Taç"
   },
   {
     "id": 453,
     "offset": 111648,
     "max_length": 36,
     "original": "A small crown studded with emeralds.",
-    "translation": ""
+    "translation": "Zümrütlerle süslenmiş küçük bir taç."
   },
   {
     "id": 454,
     "offset": 111904,
     "max_length": 12,
     "original": "Holy Circlet",
-    "translation": ""
+    "translation": "Yüce Taç"
   },
   {
     "id": 455,
     "offset": 112064,
     "max_length": 33,
     "original": "A circlet used by shrine maidens.",
-    "translation": ""
+    "translation": "Tapınak rahibeleri tarafından kullanılan bir taç."
   },
   {
     "id": 456,
     "offset": 112320,
     "max_length": 8,
     "original": "Earrings",
-    "translation": ""
+    "translation": "Küpe"
   },
   {
     "id": 457,
     "offset": 112480,
     "max_length": 18,
     "original": "Ordinary earrings.",
-    "translation": ""
+    "translation": "Sıradan küpeler."
   },
   {
     "id": 458,
     "offset": 112736,
     "max_length": 13,
     "original": "Sage Earrings",
-    "translation": ""
+    "translation": "Bilgenin Küpesi"
   },
   {
     "id": 459,
     "offset": 112896,
     "max_length": 23,
     "original": "Earrings worn by sages.",
-    "translation": ""
+    "translation": "Bilgeler tarafından takılan küpeler."
   },
   {
     "id": 460,
     "offset": 113152,
     "max_length": 11,
     "original": "Hannya Mask",
-    "translation": ""
+    "translation": "Hannya Maskesi"
   },
   {
     "id": 461,
     "offset": 113312,
     "max_length": 104,
     "original": "A devil mask from a distant foreign land. Dramatically increases attack in exchange for religious piety.",
-    "translation": ""
+    "translation": "Uzak bir diyardan gelen şeytan maskesi. Dini bağlılık karşılığında saldırıyı aşırı derecede artırır."
   },
   {
     "id": 462,
     "offset": 113568,
     "max_length": 10,
     "original": "Cheekplate",
-    "translation": ""
+    "translation": "Yanak Plakası"
   },
   {
     "id": 463,
     "offset": 113728,
     "max_length": 28,
     "original": "A cheek guard made of steel.",
-    "translation": ""
+    "translation": "Çelikten yapılmış bir yanak koruyucu."
   },
   {
     "id": 464,
     "offset": 113984,
     "max_length": 12,
     "original": "Ruby Pendant",
-    "translation": ""
+    "translation": "Yakut Kolye"
   },
   {
     "id": 465,
     "offset": 114144,
     "max_length": 58,
     "original": "A pendant granted divine protection given by the god Igni.",
-    "translation": ""
+    "translation": "Tanrı İgni tarafından verilen ilahi koruma sağlayan bir kolye."
   },
   {
     "id": 466,
     "offset": 114400,
     "max_length": 11,
     "original": "Garnet Ring",
-    "translation": ""
+    "translation": "Lal Taşı Yüzüğü"
   },
   {
     "id": 467,
     "offset": 114560,
     "max_length": 77,
     "original": "A pendant granted divine protection given by the god Terrae, increasing move.",
-    "translation": ""
+    "translation": "Tanrı Terrae tarafından kutsal koruma bahşedilen bir kolye. Hareketi artırır."
   },
   {
     "id": 468,
     "offset": 114816,
     "max_length": 6,
     "original": "Locket",
-    "translation": ""
+    "translation": "Madalyon"
   },
   {
     "id": 469,
     "offset": 114976,
     "max_length": 59,
     "original": "The wearer gets a surge of courage. Gives increased attack.",
-    "translation": ""
+    "translation": "Takana cesaret verir. Saldırıyı artırır."
   },
   {
     "id": 470,
     "offset": 115232,
     "max_length": 14,
     "original": "Pearl Necklace",
-    "translation": ""
+    "translation": "İnci Kolye"
   },
   {
     "id": 471,
     "offset": 115392,
     "max_length": 26,
     "original": "A necklace made of pearls.",
-    "translation": ""
+    "translation": "İnci tanelerinden yapılmış bir kolye."
   },
   {
     "id": 472,
     "offset": 115648,
     "max_length": 6,
     "original": "Amulet",
-    "translation": ""
+    "translation": "Muska"
   },
   {
     "id": 473,
     "offset": 115808,
     "max_length": 36,
     "original": "A holy charm. Raises all attributes.",
-    "translation": ""
+    "translation": "Kutsal bir tılsım. Tüm özellikleri artırır."
   },
   {
     "id": 474,
     "offset": 116064,
     "max_length": 7,
     "original": "Misanga",
-    "translation": ""
+    "translation": "Misanga"
   },
   {
     "id": 475,
     "offset": 116224,
     "max_length": 34,
     "original": "A good-luck charm. Increases luck.",
-    "translation": ""
+    "translation": "Uğur getiren bir tılsım. Şansı artırır."
   },
   {
     "id": 476,
     "offset": 116480,
     "max_length": 15,
     "original": "Mirage bracelet",
-    "translation": ""
+    "translation": "İllüzyon Bilekliği"
   },
   {
     "id": 477,
     "offset": 116640,
     "max_length": 58,
     "original": "Produces an illusion of the wearer. Gives increased dodge.",
-    "translation": ""
+    "translation": "Kullanıcıya bir ilüzyon yaratır. Saldırılardan kaçınmayı artırır."
   },
   {
     "id": 478,
     "offset": 116896,
     "max_length": 6,
     "original": "Mantle",
-    "translation": ""
+    "translation": "Pelerin"
   },
   {
     "id": 479,
     "offset": 117056,
     "max_length": 19,
     "original": "An ordinary mantle.",
-    "translation": ""
+    "translation": "Sıradan bir pelerin."
   },
   {
     "id": 480,
     "offset": 117312,
     "max_length": 11,
     "original": "Gray Mantle",
-    "translation": ""
+    "translation": "Gri Pelerin"
   },
   {
     "id": 481,
     "offset": 117472,
     "max_length": 30,
     "original": "A gray mantle. Increases luck.",
-    "translation": ""
+    "translation": "Gri bir pelerin. Şansı artırır."
   },
   {
     "id": 482,
     "offset": 117728,
     "max_length": 7,
     "original": "Surcoat",
-    "translation": ""
+    "translation": "Surkot"
   },
   {
     "id": 483,
     "offset": 117888,
     "max_length": 67,
     "original": "A coat made for protecting from the blaze of the sun. Only for men.",
-    "translation": ""
+    "translation": "Güneşin kavurucu ışınlarından korumak için yapılmış bir ceket. Sadece erkekler için."
   },
   {
     "id": 484,
     "offset": 118144,
     "max_length": 8,
     "original": "Labiwing",
-    "translation": ""
+    "translation": "Labi Kanatları"
   },
   {
     "id": 485,
     "offset": 118304,
     "max_length": 23,
     "original": "Labi can fly with this.",
-    "translation": ""
+    "translation": "Labi bunlarla uçabilir."
   },
   {
     "id": 486,
     "offset": 118560,
     "max_length": 5,
     "original": "Glove",
-    "translation": ""
+    "translation": "Eldiven"
   },
   {
     "id": 487,
     "offset": 118720,
     "max_length": 35,
     "original": "Gloves without the finger sections.",
-    "translation": ""
+    "translation": "Parmak bölümleri olmayan eldivenler."
   },
   {
     "id": 488,
     "offset": 118976,
     "max_length": 10,
     "original": "Ruby Glove",
-    "translation": ""
+    "translation": "Yakut Eldiven"
   },
   {
     "id": 489,
     "offset": 119136,
     "max_length": 31,
     "original": "Gloves with rubies on the back.",
-    "translation": ""
+    "translation": "Sırtında yakutlar olan eldivenler."
   },
   {
     "id": 490,
     "offset": 119392,
     "max_length": 8,
     "original": "Vambrace",
-    "translation": ""
+    "translation": "Bileklik"
   },
   {
     "id": 491,
     "offset": 119552,
     "max_length": 29,
     "original": "Protection for the lower arm.",
-    "translation": ""
+    "translation": "Alt kollar için koruma sağlar."
   },
   {
     "id": 492,
     "offset": 119808,
     "max_length": 8,
     "original": "Gauntlet",
-    "translation": ""
+    "translation": "Zırh Eldiveni"
   },
   {
     "id": 493,
     "offset": 119968,
     "max_length": 17,
     "original": "A steel gauntlet.",
-    "translation": ""
+    "translation": "Bir çelik zırh eldiveni."
   },
   {
     "id": 494,
     "offset": 120224,
     "max_length": 16,
     "original": "Emerald Gauntlet",
-    "translation": ""
+    "translation": "Zümrüt Zırh Eldiveni"
   },
   {
     "id": 495,
     "offset": 120384,
     "max_length": 36,
     "original": "Gauntlets with emeralds on the back.",
-    "translation": ""
+    "translation": "Sırtında zümrütler olan zırh eldivenleri."
   },
   {
     "id": 496,
     "offset": 120640,
     "max_length": 18,
     "original": "Holy King Gauntlet",
-    "translation": ""
+    "translation": "Yüce Kral Zırh Eldiveni"
   },
   {
     "id": 497,
     "offset": 120800,
     "max_length": 35,
     "original": "Once used by a legendary holy king.",
-    "translation": ""
+    "translation": "Zamanında efsanevi bir yüce kral tarafından kullanılmış."
   },
   {
     "id": 498,
     "offset": 121056,
     "max_length": 6,
     "original": "Anklet",
-    "translation": ""
+    "translation": "Ayak Bileziği"
   },
   {
     "id": 499,
     "offset": 121216,
     "max_length": 23,
     "original": "A ring worn on the leg.",
-    "translation": ""
+    "translation": "Bacağa takılan bir bilezik."
   },
   {
     "id": 500,
     "offset": 121472,
     "max_length": 5,
     "original": "Boots",
-    "translation": ""
+    "translation": "Botlar"
   },
   {
     "id": 501,
     "offset": 121632,
     "max_length": 22,
     "original": "Boots made of leather.",
-    "translation": ""
+    "translation": "Deriden yapılmış botlar."
   },
   {
     "id": 502,
     "offset": 121888,
     "max_length": 13,
     "original": "Shinobi Shoes",
-    "translation": ""
+    "translation": "Shinobi Ayakkabıları"
   },
   {
     "id": 503,
     "offset": 122048,
     "max_length": 41,
     "original": "Shoes favored by shinobi. Increases move.",
-    "translation": ""
+    "translation": "Shinobi tarafından tercih edilen ayakkabılar. Hareketi artırır."
   },
   {
     "id": 504,
     "offset": 122304,
     "max_length": 10,
     "original": "Wing Boots",
-    "translation": ""
+    "translation": "Kanat Botları"
   },
   {
     "id": 505,
     "offset": 122464,
     "max_length": 58,
     "original": "Boots that have wings on them which allow faster movement.",
-    "translation": ""
+    "translation": "Daha da hızlı hareket etmeyi sağlayan kanatlı botlar."
   },
   {
     "id": 506,
     "offset": 122720,
     "max_length": 18,
     "original": "Red Guardian Stone",
-    "translation": ""
+    "translation": "Kırmızı Gardiyan Taşı"
   },
   {
     "id": 507,
     "offset": 122880,
     "max_length": 57,
     "original": "A stone that was blessed by the god Igni. Increases EPBR.",
-    "translation": ""
+    "translation": "Tanrı İgni tarafından kutsanmış bir taş. EPBR'ı artırır."
   },
   {
     "id": 508,
     "offset": 123136,
     "max_length": 19,
     "original": "Blue Guardian Stone",
-    "translation": ""
+    "translation": "Mavi Gardiyan Taşı"
   },
   {
     "id": 509,
     "offset": 123296,
     "max_length": 41,
     "original": "Blessed by the god Aquae. Increases EPBB.",
-    "translation": ""
+    "translation": "Tanrı Aquae tarafından kutsanmış bir taş. EPBB'yi artırır."
   },
   {
     "id": 510,
     "offset": 123552,
     "max_length": 21,
     "original": "Yellow Guardian Stone",
-    "translation": ""
+    "translation": "Sarı Gardiyan Taşı"
   },
   {
     "id": 511,
     "offset": 123712,
     "max_length": 57,
     "original": "Blessed by the god Terrae. The user gains increased EPBY.",
-    "translation": ""
+    "translation": "Tanrı Terrae tarafından kutsanmış bir taş. Kullanıcının EPBY'si artar."
   },
   {
     "id": 512,
     "offset": 123968,
     "max_length": 20,
     "original": "Green Guardian Stone",
-    "translation": ""
+    "translation": "Yeşil Gardiyan Taşı"
   },
   {
     "id": 513,
     "offset": 124128,
     "max_length": 57,
     "original": "Blessed by the god Silvaridae. This stone increases EPBG.",
-    "translation": ""
+    "translation": "Tanrı Silvaridae tarafından kutsanmış bir taş. Bu taş EPBG'yi artırır."
   },
   {
     "id": 514,
     "offset": 124384,
     "max_length": 18,
     "original": "Purification Stone",
-    "translation": ""
+    "translation": "Saflaştırma Taşı"
   },
   {
     "id": 515,
     "offset": 124544,
     "max_length": 49,
     "original": "Just carrying it purifies the body. Nulls poison.",
-    "translation": ""
+    "translation": "Sadece taşımak bile bedeni arındırır. Zehir durumunu önler."
   },
   {
     "id": 516,
     "offset": 124800,
     "max_length": 5,
     "original": "Charm",
-    "translation": ""
+    "translation": "Tılsım"
   },
   {
     "id": 517,
     "offset": 124960,
     "max_length": 52,
     "original": "Gives protection against paralysis. Nulls paralysis.",
-    "translation": ""
+    "translation": "Felce karşı koruma sağlar. Felç durumunu önler."
   },
   {
     "id": 518,
     "offset": 125216,
     "max_length": 12,
     "original": "Silver Scarf",
-    "translation": ""
+    "translation": "Gümüş Fular"
   },
   {
     "id": 519,
     "offset": 125376,
     "max_length": 50,
     "original": "A scarf weaved with silver threads. Nulls silence.",
-    "translation": ""
+    "translation": "Gümüş ipliklerle dokunmuş bir fular. Sessizlik durumunu önler."
   },
   {
     "id": 520,
     "offset": 125632,
     "max_length": 19,
     "original": "Permafrost Bracelet",
-    "translation": ""
+    "translation": "Donmuş Toprak Bileziği"
   },
   {
     "id": 521,
     "offset": 125792,
     "max_length": 77,
     "original": "A bracelet that sends forth a chill which protects against burns. Nulls burn.",
-    "translation": ""
+    "translation": "Soğuk bir esinti yayan bir bilezik. Yanma durumunu önler."
   },
   {
     "id": 522,
     "offset": 126048,
     "max_length": 16,
     "original": "Piko-Piko Hammer",
-    "translation": ""
+    "translation": "Piko-Piko Çekici"
   },
   {
     "id": 523,
     "offset": 126208,
     "max_length": 30,
     "original": "A toy hammer. Nulls confusion.",
-    "translation": ""
+    "translation": "Oyuncak bir çekiç. Kafa karışıklığı durumunu önler."
   },
   {
     "id": 524,
     "offset": 126464,
     "max_length": 11,
     "original": "Mom's Anger",
-    "translation": ""
+    "translation": "Annenin Bağırışı"
   },
   {
     "id": 525,
     "offset": 126624,
     "max_length": 61,
     "original": "Drowsiness is blown away with Mom's angry voice. Nulls sleep.",
-    "translation": ""
+    "translation": "Annenin bağırışları sayesinde uykuluk durumu giderilir. Uyku durumunu önler."
   },
   {
     "id": 526,
     "offset": 126880,
     "max_length": 15,
     "original": "Exorcism Mirror",
-    "translation": ""
+    "translation": "Şeytan Çıkarma Aynası"
   },
   {
     "id": 527,
     "offset": 127040,
     "max_length": 42,
     "original": "A mirror which repels curses. Nulls stone.",
-    "translation": ""
+    "translation": "Lanetleri geri püskürten bir ayna. Taşlaşma durumunu önler."
   },
   {
     "id": 528,
     "offset": 127296,
     "max_length": 8,
     "original": "Heat Bag",
-    "translation": ""
+    "translation": "Isı Torbası"
   },
   {
     "id": 529,
     "offset": 127456,
     "max_length": 48,
     "original": "Becomes warm after crumpling. Nulls       freeze",
-    "translation": ""
+    "translation": "Buruşturulduktan sonra ısınır. Donma durumunu önler."
   },
   {
     "id": 530,
     "offset": 127712,
     "max_length": 14,
     "original": "Scapegoat Doll",
-    "translation": ""
+    "translation": "Günah Keçisi Bebek"
   },
   {
     "id": 531,
     "offset": 127872,
     "max_length": 58,
     "original": "Takes an unreasonable blow for you. Nulls unconsciousness.",
-    "translation": ""
+    "translation": "Kullanan kişinin yerine darbe alır. Bayılma durumunu önler."
   },
   {
     "id": 532,
     "offset": 128128,
     "max_length": 16,
     "original": "White Holy Stone",
-    "translation": ""
+    "translation": "Beyaz Kutsal Taş"
   },
   {
     "id": 533,
     "offset": 128288,
     "max_length": 56,
     "original": "A jewel which contains holy powers. Nulls status change.",
-    "translation": ""
+    "translation": "Kutsal güçleri içeren bir mücevher. Durum değişikliğini önler."
   },
   {
     "id": 534,
     "offset": 128544,
     "max_length": 12,
     "original": "Holy Perfume",
-    "translation": ""
+    "translation": "Kutsal Parfüm"
   },
   {
     "id": 535,
     "offset": 128704,
     "max_length": 57,
     "original": "Perfume that is made of holy water. Stops random battles.",
-    "translation": ""
+    "translation": "Kutsal sudan yapılan parfüm. Rastgele savaşları durdurur."
   },
   {
     "id": 536,
     "offset": 128960,
     "max_length": 11,
     "original": "Black Flute",
-    "translation": ""
+    "translation": "Siyah Flüt"
   },
   {
     "id": 537,
     "offset": 129120,
     "max_length": 67,
     "original": "A monster-summoning flute that will cause a random battle to occur.",
-    "translation": ""
+    "translation": "Rastgele bir savaşın gerçekleşmesine neden olan canavar çağırma flütü."
   },
   {
     "id": 538,
@@ -3819,434 +3819,434 @@
     "offset": 132704,
     "max_length": 17,
     "original": "Stuffed Black Cat",
-    "translation": ""
+    "translation": "İçi Doldurulmuş Siyah Kedi"
   },
   {
     "id": 547,
     "offset": 132864,
     "max_length": 15,
     "original": "It really is...",
-    "translation": ""
+    "translation": "Gerçekten de öyle..."
   },
   {
     "id": 548,
     "offset": 133120,
     "max_length": 8,
     "original": "Old Doll",
-    "translation": ""
+    "translation": "Eski Bebek"
   },
   {
     "id": 549,
     "offset": 133280,
     "max_length": 40,
     "original": "An old, wooden doll without any clothes.",
-    "translation": ""
+    "translation": "Üzerinde hiç kıyafet olmayan eski, tahtadan yapılmış bir bebek."
   },
   {
     "id": 550,
     "offset": 133536,
     "max_length": 7,
     "original": "Ocarina",
-    "translation": ""
+    "translation": "Okarina"
   },
   {
     "id": 551,
     "offset": 133696,
     "max_length": 115,
     "original": "A typical instrument in the Yellow        Village.                                  Even the tone-deaf can play it.",
-    "translation": ""
+    "translation": "Sarı Köy'de tipik bir enstrüman. Müzik kulağı olmayanlar bile çalabilir."
   },
   {
     "id": 552,
     "offset": 133952,
     "max_length": 9,
     "original": "Minitotem",
-    "translation": ""
+    "translation": "Minitotem"
   },
   {
     "id": 553,
     "offset": 134112,
     "max_length": 92,
     "original": "A Yellow Village souvenir.                But, there are no totem poles in the      village.",
-    "translation": ""
+    "translation": "Sarı Köy hatırası. Ama köyde hiç totem direği yok."
   },
   {
     "id": 554,
     "offset": 134368,
     "max_length": 5,
     "original": "Coral",
-    "translation": ""
+    "translation": "Mercan"
   },
   {
     "id": 555,
     "offset": 134528,
     "max_length": 63,
     "original": "A typical accessory in the Blue Village.  There are many forms.",
-    "translation": ""
+    "translation": "Mavi Köy'de tipik bir aksesuar. Birçok formu vardır."
   },
   {
     "id": 556,
     "offset": 134784,
     "max_length": 14,
     "original": "Silver Tumbler",
-    "translation": ""
+    "translation": "Gümüş Bardak"
   },
   {
     "id": 557,
     "offset": 134944,
     "max_length": 106,
     "original": "Used in the Blue Village.                 Each one is hand-made,                    showing craftsmanship.",
-    "translation": ""
+    "translation": "Mavi Köy'de kullanılır. Her biri el yapımıdır ve ustalığı gösterir."
   },
   {
     "id": 558,
     "offset": 135200,
     "max_length": 10,
     "original": "Wall Clock",
-    "translation": ""
+    "translation": "Duvar Saati"
   },
   {
     "id": 559,
     "offset": 135360,
     "max_length": 40,
     "original": "A wall clock that looks like an antique.",
-    "translation": ""
+    "translation": "Antikaya benzeyen bir duvar saati."
   },
   {
     "id": 560,
     "offset": 135616,
     "max_length": 6,
     "original": "Wreath",
-    "translation": ""
+    "translation": "Çelenk"
   },
   {
     "id": 561,
     "offset": 135776,
     "max_length": 30,
     "original": "It seems to be Saia's taste...",
-    "translation": ""
+    "translation": "Görünüşe göre Saia'nın zevki..."
   },
   {
     "id": 562,
     "offset": 136032,
     "max_length": 17,
     "original": "Boar Wood Carving",
-    "translation": ""
+    "translation": "Domuz Ahşap Oyması"
   },
   {
     "id": 563,
     "offset": 136192,
     "max_length": 28,
     "original": "Silvaridae's No. 1 souvenir.",
-    "translation": ""
+    "translation": "Silvaridae'nin bir numaralı hatırası."
   },
   {
     "id": 564,
     "offset": 136448,
     "max_length": 13,
     "original": "Pearl Hairpin",
-    "translation": ""
+    "translation": "İnci Toka"
   },
   {
     "id": 565,
     "offset": 136608,
     "max_length": 65,
     "original": "A rare accessory within Cailun.           Stabbing is prohibited.",
-    "translation": ""
+    "translation": "Cailun'da nadir bir aksesuar. Saplamak yasaktır."
   },
   {
     "id": 566,
     "offset": 136864,
     "max_length": 8,
     "original": "Sea Flag",
-    "translation": ""
+    "translation": "Deniz Bayrağı"
   },
   {
     "id": 567,
     "offset": 137024,
     "max_length": 56,
     "original": "Cailun fishermen pray for safety and a bigcatch on this.",
-    "translation": ""
+    "translation": "Cailun balıkçıları bunun üzerinde güvenlik ve bol av için dua eder."
   },
   {
     "id": 568,
     "offset": 137280,
     "max_length": 17,
     "original": "Fish-Shaped Plate",
-    "translation": ""
+    "translation": "Balık Şeklindeki Tabak"
   },
   {
     "id": 569,
     "offset": 137440,
     "max_length": 62,
     "original": "A large plate shaped like a fish made out of light, hard wood.",
-    "translation": ""
+    "translation": "Işıktan yapılan, sert ahşaptan yapılmış balık şeklinde büyük bir tabak."
   },
   {
     "id": 570,
     "offset": 137696,
     "max_length": 3,
     "original": "Pot",
-    "translation": ""
+    "translation": "Tencere"
   },
   {
     "id": 571,
     "offset": 137856,
     "max_length": 14,
     "original": "A ceramic pot.",
-    "translation": ""
+    "translation": "Seramik bir tencere."
   },
   {
     "id": 572,
     "offset": 138112,
     "max_length": 14,
     "original": "Stuffed Mogpon",
-    "translation": ""
+    "translation": "İçi Doldurulmuş Mogpon"
   },
   {
     "id": 573,
     "offset": 138272,
     "max_length": 49,
     "original": "A stuffed animal toy of Barnia's symbol,  Mogpon.",
-    "translation": ""
+    "translation": "Barnia'nın sembolü Mogpon'un doldurulmuş hayvan oyuncağı."
   },
   {
     "id": 574,
     "offset": 138528,
     "max_length": 16,
     "original": "Fountain Diorama",
-    "translation": ""
+    "translation": "Fıskiye Dioraması"
   },
   {
     "id": 575,
     "offset": 138688,
     "max_length": 121,
     "original": "A miniature of Selria's water fountain    plaza.                                    An elaborate item, but breaks easily.",
-    "translation": ""
+    "translation": "Selria'nın su fıskiyeli meydanının minyatürü. Ayrıntılı bir eşya, ancak kolayca kırılır."
   },
   {
     "id": 576,
     "offset": 138944,
     "max_length": 18,
     "original": "Black Wooden Sword",
-    "translation": ""
+    "translation": "Siyah Ahşap Kılıç"
   },
   {
     "id": 577,
     "offset": 139104,
     "max_length": 24,
     "original": "Selria's major souvenir.",
-    "translation": ""
+    "translation": "Selria'nın önemli bir hediyelik eşyası."
   },
   {
     "id": 578,
     "offset": 139360,
     "max_length": 7,
     "original": "Pennant",
-    "translation": ""
+    "translation": "Flama"
   },
   {
     "id": 579,
     "offset": 139520,
     "max_length": 34,
     "original": "A small, triangle-shaped tapestry.",
-    "translation": ""
+    "translation": "Küçük, üçgen şeklinde bir duvar halısı."
   },
   {
     "id": 580,
     "offset": 139776,
     "max_length": 12,
     "original": "Rabbit Plate",
-    "translation": ""
+    "translation": "Tavşan Tabak"
   },
   {
     "id": 581,
     "offset": 139936,
     "max_length": 71,
     "original": "A plate possessed by a legendary rabbit   that lives at the hot spring.",
-    "translation": ""
+    "translation": "Kaplıca'da yaşayan efsanevi bir tavşanın sahip olduğu tabak."
   },
   {
     "id": 582,
     "offset": 140192,
     "max_length": 9,
     "original": "Oiso Doll",
-    "translation": ""
+    "translation": "Oiso Bebek"
   },
   {
     "id": 583,
     "offset": 140352,
     "max_length": 83,
     "original": "A doll of the store owner.                It is actually a doll to take your place.",
-    "translation": ""
+    "translation": "Dükkan sahibinin bebeği. Aslında yerinizi almak için bir bebek."
   },
   {
     "id": 584,
     "offset": 140608,
     "max_length": 5,
     "original": "Box X",
-    "translation": ""
+    "translation": "X Kutusu"
   },
   {
     "id": 585,
     "offset": 140768,
     "max_length": 125,
     "original": "A black box with a cheap-looking jewel in the center.                               It seems to have come from another world.",
-    "translation": ""
+    "translation": "Ortasında ucuz görünen bir mücevhere sahip siyah bir kutu."
   },
   {
     "id": 586,
     "offset": 141024,
     "max_length": 12,
     "original": "Grenade Pine",
-    "translation": ""
+    "translation": "El Bombası Gibi Ağaç"
   },
   {
     "id": 587,
     "offset": 141184,
     "max_length": 7,
     "original": "Bonsai.",
-    "translation": ""
+    "translation": "Bonzai."
   },
   {
     "id": 588,
     "offset": 141440,
     "max_length": 14,
     "original": "Mermaid Statue",
-    "translation": ""
+    "translation": "Denizkızı Heykeli"
   },
   {
     "id": 589,
     "offset": 141600,
     "max_length": 52,
     "original": "A glass statue of Shifa.                  1.5x size.",
-    "translation": ""
+    "translation": "Shifa'nın cam heykeli. 1,5x boyutunda."
   },
   {
     "id": 590,
     "offset": 141856,
     "max_length": 10,
     "original": "Gantz Doll",
-    "translation": ""
+    "translation": "Gantz Bebek"
   },
   {
     "id": 591,
     "offset": 142016,
     "max_length": 40,
     "original": "A stone golem doll that Lady Aisha made.",
-    "translation": ""
+    "translation": "Leydi Aisha'nın yaptığı taş golem bebeği."
   },
   {
     "id": 592,
     "offset": 142272,
     "max_length": 11,
     "original": "Victor Doll",
-    "translation": ""
+    "translation": "Victor Bebek"
   },
   {
     "id": 593,
     "offset": 142432,
     "max_length": 38,
     "original": "A mud golem doll that Lady Aisha made.",
-    "translation": ""
+    "translation": "Leydi Aisha'nın yaptığı çamur golem bebeği."
   },
   {
     "id": 594,
     "offset": 142688,
     "max_length": 12,
     "original": "Clemens Doll",
-    "translation": ""
+    "translation": "Clemens Bebek"
   },
   {
     "id": 595,
     "offset": 142848,
     "max_length": 39,
     "original": "A wood golem doll that Lady Aisha made.",
-    "translation": ""
+    "translation": "Leydi Aisha'nın yaptığı tahta golem bebeği."
   },
   {
     "id": 596,
     "offset": 143104,
     "max_length": 11,
     "original": "Alfred Doll",
-    "translation": ""
+    "translation": "Alfred Bebek"
   },
   {
     "id": 597,
     "offset": 143264,
     "max_length": 39,
     "original": "A lava golem doll that Lady Aisha made.",
-    "translation": ""
+    "translation": "Leydi Aisha'nın yaptığı lav golem bebeği."
   },
   {
     "id": 598,
     "offset": 143520,
     "max_length": 12,
     "original": "Shikata Doll",
-    "translation": ""
+    "translation": "Shikata Bebek"
   },
   {
     "id": 599,
     "offset": 143680,
     "max_length": 60,
     "original": "The owner of the First Manpukudou Store.  A doll of Shikata.",
-    "translation": ""
+    "translation": "İlk Manpukudou Mağazası'nın sahibi. Shikata'nın bebeği."
   },
   {
     "id": 600,
     "offset": 143936,
     "max_length": 19,
     "original": "Battler Banzai Doll",
-    "translation": ""
+    "translation": "Battler Banzai Bebek"
   },
   {
     "id": 601,
     "offset": 144096,
     "max_length": 67,
     "original": "The owner of the Second Manpukudou Store. A doll of Battler Banzai.",
-    "translation": ""
+    "translation": "İkinci Manpukudou Mağazası'nın sahibi. Battler Banzai'nin bebeği."
   },
   {
     "id": 602,
     "offset": 144352,
     "max_length": 13,
     "original": "Takanobu Doll",
-    "translation": ""
+    "translation": "Takanobu Bebek"
   },
   {
     "id": 603,
     "offset": 144512,
     "max_length": 61,
     "original": "The owner of the Third Manpukudou Store.  A doll of Takanobu.",
-    "translation": ""
+    "translation": "Üçüncü Manpukudou Mağazası'nın sahibi. Takanobu'nun bebeği."
   },
   {
     "id": 604,
     "offset": 144768,
     "max_length": 8,
     "original": "Dom Doll",
-    "translation": ""
+    "translation": "Dom Bebek"
   },
   {
     "id": 605,
     "offset": 144928,
     "max_length": 56,
     "original": "The owner of the Fourth Manpukudou Store. A doll of Dom.",
-    "translation": ""
+    "translation": "Dördüncü Manpukudou Mağazası'nın sahibi. Dom'un bebeği."
   },
   {
     "id": 606,
     "offset": 145184,
     "max_length": 11,
     "original": "Afros Dolls",
-    "translation": ""
+    "translation": "Afros Bebekleri"
   },
   {
     "id": 607,
     "offset": 145344,
     "max_length": 61,
     "original": "The clerks of the Fifth Manpukudou Store. Dolls of the Afros.",
-    "translation": ""
+    "translation": "Beşinci Manpukudou Mağazası'nın görevlileri. Afros'un bebekleri."
   },
   {
     "id": 608,
@@ -4309,41 +4309,41 @@
     "offset": 149344,
     "max_length": 18,
     "original": "Black Dragon Flute",
-    "translation": ""
+    "translation": "Kara Ejderha Flütü"
   },
   {
     "id": 617,
     "offset": 149760,
     "max_length": 14,
     "original": "Aisha's Letter",
-    "translation": ""
+    "translation": "Aisha'nın Mektubu"
   },
   {
     "id": 618,
     "offset": 150176,
     "max_length": 11,
     "original": "Dragon Drum",
-    "translation": ""
+    "translation": "Ejderha Davulu"
   },
   {
     "id": 619,
     "offset": 150592,
     "max_length": 14,
     "original": "Aisha's Letter",
-    "translation": ""
+    "translation": "Aisha'nın Mektubu"
   },
   {
     "id": 620,
     "offset": 151008,
     "max_length": 8,
     "original": "Mog Book",
-    "translation": ""
+    "translation": "Mog Kitabı"
   },
   {
     "id": 621,
     "offset": 151424,
     "max_length": 10,
     "original": "Invitation",
-    "translation": ""
+    "translation": "Davet"
   }
 ]

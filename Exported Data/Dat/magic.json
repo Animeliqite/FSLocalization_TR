@@ -53,7 +53,7 @@
     "offset": 944,
     "max_length": 57,
     "original": "A straight attack with fire.                Effect: Burn.",
-    "translation": "Ateşle yapılan düz bir saldırı.                Etki: Yanma."
+    "translation": "Ateşle yapılan düz bir saldırı. Etki: Yanma."
   },
   {
     "id": 9,
@@ -67,7 +67,7 @@
     "offset": 1244,
     "max_length": 57,
     "original": "A piercing fan attack with fire.            Effect: Burn.",
-    "translation": "Ateşle yapılan dönmeli deşme saldırısı.            Etki: Yanma"
+    "translation": "Ateşle yapılan dönmeli deşme saldırısı. Etki: Yanma"
   },
   {
     "id": 11,
@@ -81,7 +81,7 @@
     "offset": 1544,
     "max_length": 57,
     "original": "A piercing straight attack with fire.       Effect: Burn.",
-    "translation": "Ateşle yapılan düz deşme saldırısı.       Etki: Yanma"
+    "translation": "Ateşle yapılan düz deşme saldırısı. Etki: Yanma"
   },
   {
     "id": 13,
@@ -151,7 +151,7 @@
     "offset": 3044,
     "max_length": 59,
     "original": "Attack an enemy with ice.                   Effect: Freeze.",
-    "translation": "Buzla bir düşmana saldır.                Etki: Donma"
+    "translation": "Buzla bir düşmana saldır. Etki: Donma"
   },
   {
     "id": 23,
@@ -165,7 +165,7 @@
     "offset": 3344,
     "max_length": 59,
     "original": "Attack an area with ice.                    Effect: Freeze.",
-    "translation": "Buzla bir bölgeye saldır.                Etki: Donma"
+    "translation": "Buzla bir bölgeye saldır. Etki: Donma"
   },
   {
     "id": 25,
@@ -179,7 +179,7 @@
     "offset": 3644,
     "max_length": 59,
     "original": "Attack the whole screen with ice.           Effect: Freeze.",
-    "translation": "Tüm ekrana buzla saldır.                 Etki: Donma"
+    "translation": "Tüm ekrana buzla saldır. Etki: Donma"
   },
   {
     "id": 27,

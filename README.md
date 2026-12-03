@@ -16,6 +16,11 @@ Use the same original scripts when compiling; previously compiled scripts can
 have different offsets. Some original dialogues lack a closing quote marker;
 their original marker layout is preserved when compiling.
 
+When compiling a translated dialogue without an explicit newline or literal
+`\n`, the compiler wraps it at word boundaries to 42 encoded bytes per line,
+inserting literal `\n` sequences. Longer words are split as needed. Existing
+line breaks are preserved (actual newlines are converted to `\n`).
+
 ## Save editing (experimental)
 
 The save tool lists party members and edits a **new copy** of a save. Close the
@@ -45,12 +50,15 @@ The JSON DAT compiler normally limits translations to the original string length
 For `item.dat` only, an opt-in mode can use the existing record space: up to
 31 encoded bytes for a name and 126 encoded bytes for a description. These are
 byte limits, not necessarily character counts. Other DAT files retain their
-original limits. The game displays descriptions in at most three lines of 42
-bytes each; explicit line breaks can reduce the usable space. Names and
-descriptions may still be clipped by the game UI.
-Use the literal two-character sequence `\n` for line breaks. The opt-in mode
-rejects descriptions that exceed three lines under a conservative 42-byte
-line calculation, as well as embedded NUL or actual newline characters.
+original limits. Translated descriptions in `item.dat`, `magic.dat`, and
+`tech.dat` are wrapped at 42 encoded bytes, padding each non-final line with
+spaces. This happens before length checks and applies in all compile modes;
+names and other fields are not wrapped. Longer words are split as needed.
+Existing literal `\n` sequences bypass automatic wrapping. The game displays
+descriptions in at most three lines; names and descriptions may still be clipped
+by the game UI. The opt-in mode rejects descriptions that exceed three lines
+under a conservative 42-byte line calculation, as well as embedded NUL or actual
+newline characters.
 
 The game also uses the exact name `None` and names beginning with `Reser` as
 special markers. In this mode, the compiler preserves those source names and

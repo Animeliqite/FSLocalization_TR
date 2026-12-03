@@ -46,6 +46,7 @@ DAT_TEXT_FIELDS = {
     "tech.dat": (260, {0: 255}),
 }
 DAT_DESCRIPTION_FIELDS = {("item.dat", 160), ("magic.dat", 44), ("tech.dat", 0)}
+TEXT_LINE_WIDTH = 42
 
 
 def encode_game_text(value, encoding="cp932"):
@@ -60,6 +61,36 @@ def encode_game_text(value, encoding="cp932"):
         except UnicodeEncodeError:
             encoded.extend(character.encode("latin1", errors="replace"))
     return bytes(encoded)
+
+
+def wrap_game_text(value, encoding, separator):
+    encoded = encode_game_text(value, encoding)
+    if len(encoded) <= TEXT_LINE_WIDTH:
+        return encoded
+    lines = []
+    line = bytearray()
+    for word in value.split(" "):
+        if not word:
+            continue
+        characters = [encode_game_text(character, encoding) for character in word]
+        word_length = sum(map(len, characters))
+        if line and len(line) + 1 + word_length > TEXT_LINE_WIDTH:
+            lines.append(bytes(line))
+            line.clear()
+        elif line:
+            line.extend(b" ")
+        for character in characters:
+            if len(line) + len(character) > TEXT_LINE_WIDTH:
+                lines.append(bytes(line))
+                line.clear()
+            line.extend(character)
+    if line:
+        lines.append(bytes(line))
+    if separator is None:
+        return b"".join(line.ljust(TEXT_LINE_WIDTH, b" ") for line in lines[:-1]) + (
+            lines[-1] if lines else b""
+        )
+    return separator.join(lines)
 
 
 def write_json(path, data):
@@ -251,10 +282,14 @@ def rebuild_scr(original_scr_path, json_path, output_scr_path, encoding="cp932")
 
             target_text = entry.get("translation", "")
             if target_text.strip():
-                target_text = target_text.replace("\r\n", "\\n").replace("\n", "\\n")
                 # The engine's newline is the literal two-byte sequence "\n"; a real LF renders as "*".
+                if "\n" in target_text or "\\n" in target_text:
+                    target_text = target_text.replace("\r\n", "\\n").replace("\n", "\\n")
+                    encoded_text = encode_game_text(target_text, encoding)
+                else:
+                    encoded_text = wrap_game_text(target_text, encoding, b"\\n")
                 new_payload = (header_part + payload[start_quote:start_quote + 2]
-                               + encode_game_text(target_text, encoding) + payload[end_quote:])
+                               + encoded_text + payload[end_quote:])
             else:
                 new_payload = header_part + payload[start_quote:]
         else:
@@ -397,7 +432,8 @@ def is_item_marker(value):
 
 
 def item_description_lines(encoded):
-    return sum(max(1, (len(line) + 41) // 42) for line in encoded.split(b"\\n"))
+    return sum(max(1, (len(line) + TEXT_LINE_WIDTH - 1) // TEXT_LINE_WIDTH)
+               for line in encoded.split(b"\\n"))
 
 
 def dat_compile(src, json_dir, out, item_field_capacities=False, dat_field_capacities=False):
@@ -430,6 +466,13 @@ def dat_compile(src, json_dir, out, item_field_capacities=False, dat_field_capac
                 continue
             offset, limit = e["offset"], e["max_length"]
             encoded = encode_game_text(translation, "cp1254")
+            layout = DAT_TEXT_FIELDS.get(name)
+            is_description = (
+                layout is not None and isinstance(offset, int)
+                and (name, offset % layout[0]) in DAT_DESCRIPTION_FIELDS
+            )
+            if is_description and b"\\n" not in encoded and b"\n" not in encoded and b"\r" not in encoded:
+                encoded = wrap_game_text(translation, "cp1254", None)
             if field_layout:
                 try:
                     record_size, fields = field_layout
@@ -438,7 +481,6 @@ def dat_compile(src, json_dir, out, item_field_capacities=False, dat_field_capac
                         raise ValueError("translation contains a NUL byte")
                     if b"\n" in encoded or b"\r" in encoded:
                         raise ValueError("use the literal sequence \\n for line breaks")
-                    is_description = (name, offset % record_size) in DAT_DESCRIPTION_FIELDS
                     if item_fields and not dat_field_capacities and is_description and item_description_lines(encoded) > 3:
                         raise ValueError("description exceeds the three-line display")
                     if dat_field_capacities and is_description and item_description_lines(encoded) > 3:

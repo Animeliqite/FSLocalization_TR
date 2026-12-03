@@ -95,6 +95,32 @@ class ScrDialogueExportTests(unittest.TestCase):
 
 
 class ScrSourceValidationTests(unittest.TestCase):
+    def test_wraps_unformatted_translation_and_preserves_explicit_breaks(self):
+        examples = [
+            ("ç" * 40 + " iki", b"\xa0" * 40 + b"\\niki"),
+            ("A" * 42 + " B", b"A" * 42 + b"\\nB"),
+            ("A" * 43, b"A" * 42 + b"\\nA"),
+            ("A" * 43 + "\\nB", b"A" * 43 + b"\\nB"),
+            ("A" * 43 + "\nB", b"A" * 43 + b"\\nB"),
+            ("日" * 22, "日".encode("cp932") * 21 + b"\\n" + "日".encode("cp932")),
+        ]
+        for translation, expected in examples:
+            with self.subTest(translation=translation), tempfile.TemporaryDirectory() as temp:
+                root = Path(temp)
+                source = root / "scene.scr"
+                payload = b"\x81\x67Hello\x81\x68"
+                source.write_bytes(fstool.SCR_OPCODE + struct.pack("<I", len(payload)) + payload)
+                dialogues = root / "dialogues.json"
+                dialogues.write_text(json.dumps([{
+                    "opcode_offset": "0x0", "translation": translation
+                }]), encoding="utf-8")
+                output = root / "output.scr"
+                with contextlib.redirect_stdout(io.StringIO()):
+                    fstool.rebuild_scr(source, dialogues, output)
+                self.assertEqual(output.read_bytes(), fstool.SCR_OPCODE
+                                 + struct.pack("<I", len(expected) + 4)
+                                 + b"\x81\x67" + expected + b"\x81\x68")
+
     def test_relocates_conditional_jump_past_translated_dialogue(self):
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)
@@ -114,6 +140,27 @@ class ScrSourceValidationTests(unittest.TestCase):
             result = output.read_bytes()
             target = struct.unpack_from("<I", result, 3)[0]
             self.assertEqual(target, original_target + len("Longer translation") - len("Hello"))
+            self.assertEqual(result[target:target + 4], b"\x07\x5d\x00\x01")
+
+    def test_relocates_jump_after_automatic_wrap(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            payload = b"\x81\x67Hello\x81\x68"
+            dialogue = fstool.SCR_OPCODE + struct.pack("<I", len(payload)) + payload
+            original_target = 7 + len(dialogue)
+            source = root / "scene.scr"
+            source.write_bytes(b"\x02\x12\x00" + struct.pack("<I", original_target)
+                               + dialogue + b"\x07\x5d\x00\x01")
+            dialogues = root / "dialogues.json"
+            dialogues.write_text(json.dumps([{
+                "opcode_offset": "0x7", "translation": "A" * 42 + " B"
+            }]), encoding="utf-8")
+            output = root / "output.scr"
+            with contextlib.redirect_stdout(io.StringIO()):
+                fstool.rebuild_scr(source, dialogues, output)
+            result = output.read_bytes()
+            target = struct.unpack_from("<I", result, 3)[0]
+            self.assertEqual(target, original_target + len(b"A" * 42 + b"\\nB") - 5)
             self.assertEqual(result[target:target + 4], b"\x07\x5d\x00\x01")
 
     def test_relocates_forward_and_backward_script_jumps(self):
@@ -237,6 +284,28 @@ class ItemFieldCapacityTests(unittest.TestCase):
         self.assertEqual(errors, 1)
         self.assertIsNone(output)
 
+    def test_description_wraps_with_padding_before_capacity_checks(self):
+        translation = "ç" * 38 + " uzun sözcük"
+        errors, output = self.compile([self.entry(160, "Heal", translation)])
+        self.assertEqual(errors, 0)
+        expected = b"\xa0" * 38 + b" " * 4 + fstool.encode_game_text("uzun sözcük", "cp1254")
+        self.assertEqual(output[160:160 + len(expected)], expected)
+        self.assertEqual(output[160 + len(expected)], 0)
+
+        errors, output = self.compile([self.entry(160, "Heal", translation)], enabled=False)
+        self.assertEqual(errors, 1)
+
+    def test_padding_can_exceed_field_limit(self):
+        translation = ("A" * 40 + " ") * 3 + "BB"
+        errors, output = self.compile([self.entry(160, "Heal", translation)])
+        self.assertEqual(errors, 1)
+        self.assertIsNone(output)
+
+    def test_names_are_not_wrapped(self):
+        errors, output = self.compile([self.entry(0, "Herb", "A" * 20 + " " + "B" * 10)])
+        self.assertEqual(errors, 0)
+        self.assertEqual(output[:31], b"A" * 20 + b" " + b"B" * 10)
+
     def test_rejects_mismatched_original_and_occupied_padding(self):
         errors, output = self.compile([self.entry(0, "Other", "Longer")])
         self.assertEqual(errors, 1)
@@ -324,6 +393,26 @@ class ItemFieldCapacityTests(unittest.TestCase):
 
 
 class DatFieldCapacityTests(unittest.TestCase):
+    def test_magic_and_tech_descriptions_are_padded(self):
+        for name, size, offset in [("magic", 300, 44), ("tech", 260, 0)]:
+            with self.subTest(name=name), tempfile.TemporaryDirectory() as temp:
+                root = Path(temp)
+                (root / "src").mkdir()
+                (root / "json").mkdir()
+                raw = bytearray(size)
+                raw[offset:offset + 5] = b"Text\0"
+                (root / "src" / f"{name}.dat").write_bytes(raw)
+                entry = {"id": 1, "offset": offset, "max_length": 4,
+                         "original": "Text", "translation": "A" * 40 + " word"}
+                (root / "json" / f"{name}.json").write_text(json.dumps([entry]), encoding="utf-8")
+                with contextlib.redirect_stdout(io.StringIO()):
+                    errors = fstool.dat_compile(
+                        root / "src", root / "json", root / "out", dat_field_capacities=True
+                    )
+                self.assertEqual(errors, 0)
+                result = (root / "out" / f"{name}.dat").read_bytes()
+                self.assertEqual(result[offset:offset + 47], b"A" * 40 + b"  word\0")
+
     def test_existing_fields_accept_longer_translations_and_preserve_records(self):
         examples = [
             ("magic", 300, 44, 255),
