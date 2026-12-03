@@ -503,7 +503,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "Then there still might be an Artifact at\\ntheir place?",
-    "translation": "O zaman onların yerinde hâlâ bir Yadigar olabilir mi?"
+    "translation": "O zaman onların yerinde hala bir Yadigar olabilir mi?"
   },
   {
     "id": 47,
@@ -1480,7 +1480,7 @@
     "original_length": 26,
     "voice": "#330003",
     "speaker": "Owner",
-    "speaker_translation": "",
+    "speaker_translation": "Kaplıca#Sahibi",
     "original": "It's been dry for a while.",
     "translation": "Burası bir süredir kurak."
   },
@@ -1502,7 +1502,7 @@
     "original_length": 71,
     "voice": "#330004",
     "speaker": "Owner",
-    "speaker_translation": "",
+    "speaker_translation": "Kaplıca#Sahibi",
     "original": "A monster made its nest by the water\\nsource and I can't get any water.",
     "translation": "Su kaynağının yanına bir canavar yuva yapmış ve su alamıyorum."
   },
@@ -1524,7 +1524,7 @@
     "original_length": 33,
     "voice": "#330005",
     "speaker": "Owner",
-    "speaker_translation": "",
+    "speaker_translation": "Kaplıca#Sahibi",
     "original": "I can start the hot spring again.",
     "translation": "Kaplıcayı tekrar açabilirim."
   },
