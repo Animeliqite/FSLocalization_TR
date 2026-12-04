@@ -6,9 +6,9 @@
     "original_length": 37,
     "voice": "#999999",
     "speaker": "Heavenly#Voice",
-    "speaker_translation": "",
+    "speaker_translation": "İlahi#Ses",
     "original": "There is no scenario like that. (102)",
-    "translation": ""
+    "translation": "Böyle bir senaryo yok. (102)"
   },
   {
     "id": 2,
@@ -17,9 +17,9 @@
     "original_length": 37,
     "voice": "#999999",
     "speaker": "Heavenly#Voice",
-    "speaker_translation": "",
+    "speaker_translation": "İlahi#Ses",
     "original": "There is no scenario like that. (100)",
-    "translation": ""
+    "translation": "Böyle bir senaryo yok. (100)"
   },
   {
     "id": 3,
@@ -28,9 +28,9 @@
     "original_length": 37,
     "voice": "#999999",
     "speaker": "Heavenly#Voice",
-    "speaker_translation": "",
+    "speaker_translation": "İlahi#Ses",
     "original": "There is no scenario like that. (101)",
-    "translation": ""
+    "translation": "Böyle bir senaryo yok. (101)"
   },
   {
     "id": 4,
@@ -52,7 +52,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "... Uh.",
-    "translation": ""
+    "translation": "... Ah."
   },
   {
     "id": 6,
@@ -63,7 +63,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "Ugh...",
-    "translation": ""
+    "translation": "Ağh..."
   },
   {
     "id": 7,
@@ -74,7 +74,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "... Uhh.",
-    "translation": ""
+    "translation": "... Ahh."
   },
   {
     "id": 8,
@@ -96,7 +96,7 @@
     "speaker": "Vanity",
     "speaker_translation": "",
     "original": "He doesn't seem to have any serious\\ninjuries... Thank goodness...",
-    "translation": ""
+    "translation": "Çok ciddi yaraları yok gibi görünüyor... Tanrıya şükür..."
   },
   {
     "id": 9,
@@ -107,7 +107,7 @@
     "speaker": "Myuo",
     "speaker_translation": "",
     "original": "Is he there, Vani!?",
-    "translation": ""
+    "translation": "Orada mı, Vani!?"
   },
   {
     "id": 234,
@@ -118,7 +118,7 @@
     "speaker": "Vanity",
     "speaker_translation": "",
     "original": "... Brother... What should I do?",
-    "translation": ""
+    "translation": "... Kardeşim... Ne yapmalıyım?"
   },
   {
     "id": 10,
@@ -151,7 +151,7 @@
     "speaker": "Vanity",
     "speaker_translation": "",
     "original": "N-No! I can't find him yet!",
-    "translation": ""
+    "translation": "H-Hayır! Onu henüz bulamam!"
   },
   {
     "id": 13,
@@ -162,7 +162,7 @@
     "speaker": "Myuo",
     "speaker_translation": "",
     "original": "I see. Then I'll go look over there!",
-    "translation": ""
+    "translation": "Anladım. O zaman oraya bakacağım!"
   },
   {
     "id": 235,
@@ -173,7 +173,7 @@
     "speaker": "Vanity",
     "speaker_translation": "",
     "original": "Sorry, Brother.",
-    "translation": ""
+    "translation": "Üzgünüm, Kardeşim."
   },
   {
     "id": 236,
@@ -184,7 +184,7 @@
     "speaker": "Vanity",
     "speaker_translation": "",
     "original": "... But he'll be found at this rate...",
-    "translation": ""
+    "translation": "... Ama bu hızla gidilirse onu bulacaklar."
   },
   {
     "id": 237,
@@ -195,7 +195,7 @@
     "speaker": "Vanity",
     "speaker_translation": "",
     "original": "... A cave... That should do!",
-    "translation": ""
+    "translation": "... Bir mağara... Bu iş görür!"
   },
   {
     "id": 14,
@@ -206,7 +206,7 @@
     "speaker": "Vanity",
     "speaker_translation": "",
     "original": "Ugggh.",
-    "translation": ""
+    "translation": "Ağğğh."
   },
   {
     "id": 238,
@@ -217,7 +217,7 @@
     "speaker": "Vanity",
     "speaker_translation": "",
     "original": "... The ground is a bit unstable.\\nI'll have to watch out.",
-    "translation": ""
+    "translation": "... Zemin biraz hassas. Dikkat etmem gerekecek."
   },
   {
     "id": 15,
@@ -228,7 +228,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "... Hm... ouch...",
-    "translation": ""
+    "translation": "... Hım... ah..."
   },
   {
     "id": 16,
@@ -239,7 +239,7 @@
     "speaker": "Vanity",
     "speaker_translation": "",
     "original": "... Are you awake?",
-    "translation": ""
+    "translation": "... Uyanık mısın?"
   },
   {
     "id": 17,
@@ -250,7 +250,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "... Saia? What happened t-",
-    "translation": ""
+    "translation": "... Saia? Ne oldu-"
   },
   {
     "id": 18,
@@ -272,7 +272,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "I fell from a cliff...",
-    "translation": ""
+    "translation": "Bir uçurumdan düştüm..."
   },
   {
     "id": 20,
