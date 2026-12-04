@@ -6,9 +6,9 @@
     "original_length": 37,
     "voice": "#999999",
     "speaker": "Heavenly#Voice",
-    "speaker_translation": "",
+    "speaker_translation": "İlahi#Ses",
     "original": "There is no scenario like that. (112)",
-    "translation": ""
+    "translation": "Böyle bir senaryo yok. (112)"
   },
   {
     "id": 2,
@@ -17,9 +17,9 @@
     "original_length": 37,
     "voice": "#999999",
     "speaker": "Heavenly#Voice",
-    "speaker_translation": "",
+    "speaker_translation": "İlahi#Ses",
     "original": "There is no scenario like that. (110)",
-    "translation": ""
+    "translation": "Böyle bir senaryo yok. (110)"
   },
   {
     "id": 3,
@@ -28,9 +28,9 @@
     "original_length": 37,
     "voice": "#999999",
     "speaker": "Heavenly#Voice",
-    "speaker_translation": "",
+    "speaker_translation": "İlahi#Ses",
     "original": "There is no scenario like that. (111)",
-    "translation": ""
+    "translation": "Böyle bir senaryo yok. (111)"
   },
   {
     "id": 4,
@@ -41,7 +41,7 @@
     "speaker": "Saia",
     "speaker_translation": "",
     "original": "... Selria's so far away.",
-    "translation": ""
+    "translation": "... Selria çok uzak."
   },
   {
     "id": 5,
@@ -52,7 +52,7 @@
     "speaker": "Labi",
     "speaker_translation": "",
     "original": "... Yeah.",
-    "translation": ""
+    "translation": "... Evet."
   },
   {
     "id": 6,
@@ -63,7 +63,7 @@
     "speaker": "Mo",
     "speaker_translation": "",
     "original": "...",
-    "translation": ""
+    "translation": "..."
   },
   {
     "id": 7,
@@ -85,7 +85,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "Come on, everyone. Cheer up!",
-    "translation": ""
+    "translation": "Haydi, herkes. Biraz neşelenin!"
   },
   {
     "id": 9,
@@ -96,7 +96,7 @@
     "speaker": "Saia",
     "speaker_translation": "",
     "original": "... Okay.",
-    "translation": ""
+    "translation": "... Tamam."
   },
   {
     "id": 10,
@@ -107,7 +107,7 @@
     "speaker": "Shifa",
     "speaker_translation": "",
     "original": "... *Sigh*",
-    "translation": ""
+    "translation": "... *İç çeker*"
   },
   {
     "id": 11,
@@ -118,7 +118,7 @@
     "speaker": "Labi",
     "speaker_translation": "",
     "original": "... I want to see Lady Aisha...",
-    "translation": ""
+    "translation": "... Leydi Aisha'yı görmek istiyorum..."
   },
   {
     "id": 12,
@@ -129,7 +129,7 @@
     "speaker": "Saia",
     "speaker_translation": "",
     "original": "We're almost there, Labi.",
-    "translation": ""
+    "translation": "Neredeyse geldik, Labi."
   },
   {
     "id": 13,
@@ -140,7 +140,7 @@
     "speaker": "Labi",
     "speaker_translation": "",
     "original": "... Ohh...",
-    "translation": ""
+    "translation": "... Ohh..."
   },
   {
     "id": 14,
@@ -151,7 +151,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "... Who is it?",
-    "translation": ""
+    "translation": "... O kim?"
   },
   {
     "id": 15,
@@ -162,7 +162,7 @@
     "speaker": "Saia",
     "speaker_translation": "",
     "original": "What, Adi?",
-    "translation": ""
+    "translation": "Ne oldu, Adi?"
   },
   {
     "id": 16,
@@ -173,7 +173,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "Someone's watching us!",
-    "translation": ""
+    "translation": "Biri bizi izliyor!"
   },
   {
     "id": 17,
@@ -195,7 +195,7 @@
     "speaker": "Saia",
     "speaker_translation": "",
     "original": "You are...",
-    "translation": ""
+    "translation": "Sen..."
   },
   {
     "id": 19,
@@ -206,7 +206,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "The one with Luke...",
-    "translation": ""
+    "translation": "Luke ile olan..."
   },
   {
     "id": 20,
@@ -217,7 +217,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "Tia! You're Tia, right?",
-    "translation": ""
+    "translation": "Tia! Sen Tia'sın, değil mi?"
   },
   {
     "id": 21,
@@ -228,7 +228,7 @@
     "speaker": "Saia",
     "speaker_translation": "",
     "original": "... Adi!?",
-    "translation": ""
+    "translation": "... Adi!?"
   },
   {
     "id": 22,
@@ -239,7 +239,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "I saw her in a dream...\\nShe smiled at me kindly.",
-    "translation": ""
+    "translation": "Onu bir rüyada gördüm... Bana nazikçe gülümsedi."
   },
   {
     "id": 23,
@@ -250,7 +250,7 @@
     "speaker": "Tia",
     "speaker_translation": "",
     "original": "IT IS MASTER LUKE.",
-    "translation": ""
+    "translation": "O USTA LUKE."
   },
   {
     "id": 24,
@@ -261,7 +261,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "Huh?",
-    "translation": ""
+    "translation": "Ha?"
   },
   {
     "id": 25,
@@ -272,7 +272,7 @@
     "speaker": "Tia",
     "speaker_translation": "",
     "original": "WHEN YOU ARE WITHIN YOUR dreams,\\nYOU ARE MASTER LUKE.",
-    "translation": ""
+    "translation": "Rüyanda OLDUĞUNDA, USTA LUKE SENSİN."
   },
   {
     "id": 26,
@@ -294,7 +294,7 @@
     "speaker": "Tia",
     "speaker_translation": "",
     "original": "I will NOT smile AT YOU.",
-    "translation": ""
+    "translation": "SANA gülümseMEyeceğim."
   },
   {
     "id": 28,
@@ -316,7 +316,7 @@
     "speaker": "Tia",
     "speaker_translation": "",
     "original": "... I WILL kiLL you.",
-    "translation": ""
+    "translation": "... Seni ÖlDÜREceĞİm."
   },
   {
     "id": 30,
@@ -327,7 +327,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "Huh?",
-    "translation": ""
+    "translation": "Ha?"
   },
   {
     "id": 31,
@@ -338,7 +338,7 @@
     "speaker": "Saia",
     "speaker_translation": "",
     "original": "Wait!",
-    "translation": ""
+    "translation": "Bekle!"
   },
   {
     "id": 32,
@@ -360,7 +360,7 @@
     "speaker": "Tia",
     "speaker_translation": "",
     "original": "... I WILL noT fight you...",
-    "translation": ""
+    "translation": "... Seninle savaşMaYacağım."
   },
   {
     "id": 34,
@@ -382,7 +382,7 @@
     "speaker": "Tia",
     "speaker_translation": "",
     "original": "IF I kill you, Master Luke will be saD...",
-    "translation": ""
+    "translation": "Eğer seni öldürürsem, Usta Luke üzÜlüR..."
   },
   {
     "id": 36,
@@ -393,7 +393,7 @@
     "speaker": "Saia",
     "speaker_translation": "",
     "original": "... Then don't fight with Adi either!",
-    "translation": ""
+    "translation": "... O zaman Adi ile de savaşma!"
   },
   {
     "id": 37,
@@ -404,7 +404,7 @@
     "speaker": "Tia",
     "speaker_translation": "",
     "original": "I have TO fiGHT for Master Luke...",
-    "translation": ""
+    "translation": "Usta Luke için savaşMAK zorundayım..."
   },
   {
     "id": 38,
@@ -415,7 +415,7 @@
     "speaker": "Tia",
     "speaker_translation": "",
     "original": "PleaSE move out of the way.",
-    "translation": ""
+    "translation": "LütfEN yolundan çekil."
   },
   {
     "id": 39,
@@ -437,7 +437,7 @@
     "speaker": "Tia",
     "speaker_translation": "",
     "original": "Come out, dark ONES...",
-    "translation": ""
+    "translation": "Dışarı çıkın, karanlıkLAR..."
   },
   {
     "id": 41,
@@ -448,7 +448,7 @@
     "speaker": "Tia",
     "speaker_translation": "",
     "original": "Do NOT let them interfere.",
-    "translation": ""
+    "translation": "Onların müdahale etmesine izin VERMEYİN."
   },
   {
     "id": 42,
@@ -459,7 +459,7 @@
     "speaker": "Tia",
     "speaker_translation": "",
     "original": "M-MASTER... LUKE...",
-    "translation": ""
+    "translation": "U-USTA... LUKE..."
   },
   {
     "id": 43,
@@ -470,7 +470,7 @@
     "speaker": "Saia",
     "speaker_translation": "",
     "original": "She was an Automator!?",
-    "translation": ""
+    "translation": "O bir Kukla mıydı!?"
   },
   {
     "id": 44,
@@ -481,7 +481,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "Automator?",
-    "translation": ""
+    "translation": "Kukla mı?"
   },
   {
     "id": 45,
@@ -492,7 +492,7 @@
     "speaker": "Shifa",
     "speaker_translation": "",
     "original": "An automated doll made from magic.",
-    "translation": ""
+    "translation": "Sihirle yapılmış otomatik bir kukla."
   },
   {
     "id": 46,
@@ -503,7 +503,7 @@
     "speaker": "Mo",
     "speaker_translation": "",
     "original": "... A doll, huh.",
-    "translation": ""
+    "translation": "... Bir kukla, ha."
   },
   {
     "id": 47,
@@ -514,7 +514,7 @@
     "speaker": "Tia",
     "speaker_translation": "",
     "original": "MASTER... LUKE...",
-    "translation": ""
+    "translation": "USTA... LUKE..."
   },
   {
     "id": 48,
@@ -525,7 +525,7 @@
     "speaker": "Shifa",
     "speaker_translation": "",
     "original": "... It's a chance to learn about our\\nenemy.",
-    "translation": ""
+    "translation": "... Tam da düşmanımız hakkında bilgi edinme şansımız var."
   },
   {
     "id": 49,
@@ -536,7 +536,7 @@
     "speaker": "Shifa",
     "speaker_translation": "",
     "original": "Where did you take the Artifacts?",
-    "translation": ""
+    "translation": "Yadigarları nereye götürdün?"
   },
   {
     "id": 50,
@@ -558,7 +558,7 @@
     "speaker": "Shifa",
     "speaker_translation": "",
     "original": "Answer me!",
-    "translation": ""
+    "translation": "Cevap ver bana!"
   },
   {
     "id": 52,
@@ -580,7 +580,7 @@
     "speaker": "Shifa",
     "speaker_translation": "",
     "original": "... If you're not going to talk...",
-    "translation": ""
+    "translation": "... Eğer konuşmayacaksan..."
   },
   {
     "id": 54,
@@ -591,7 +591,7 @@
     "speaker": "Saia",
     "speaker_translation": "",
     "original": "Wait! What are you going to do, Shifa?",
-    "translation": ""
+    "translation": "Bekle! Ne yapacaksın ki, Shifa?"
   },
   {
     "id": 55,
@@ -602,7 +602,7 @@
     "speaker": "Shifa",
     "speaker_translation": "",
     "original": "If this thing won't move its mouth,\\nI'll stop the whole thing.",
-    "translation": ""
+    "translation": "Eğer bu şey ağzını açmayacaksa, ben de o şeyi durduracağım."
   },
   {
     "id": 56,
@@ -613,7 +613,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "Shifa, you can't do that!",
-    "translation": ""
+    "translation": "Shifa, bunu yapamazsın!"
   },
   {
     "id": 57,
@@ -624,7 +624,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "You can't kill her!!",
-    "translation": ""
+    "translation": "Onu öldüremezsin!!"
   },
   {
     "id": 58,
@@ -635,7 +635,7 @@
     "speaker": "Shifa",
     "speaker_translation": "",
     "original": "Adi, this is a doll.\\nIt's not like killing--",
-    "translation": ""
+    "translation": "Adi, bu bir kukla. Öldürmek--"
   },
   {
     "id": 59,
@@ -646,7 +646,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "Being a doll or not isn't the point!",
-    "translation": ""
+    "translation": "Kukla olup olmaması önemli değil!"
   },
   {
     "id": 60,
@@ -657,7 +657,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "You just can't do that,\\nShifa!!",
-    "translation": ""
+    "translation": "Bunu yapamazsın işte, Shifa!!"
   },
   {
     "id": 61,
@@ -668,7 +668,7 @@
     "speaker": "Shifa",
     "speaker_translation": "",
     "original": "What are you talking about!?",
-    "translation": ""
+    "translation": "Neyden bahsediyorsun sen!?"
   },
   {
     "id": 62,
@@ -679,7 +679,7 @@
     "speaker": "Mo",
     "speaker_translation": "",
     "original": "Hey now. Calm down, you two.",
-    "translation": ""
+    "translation": "Hey ama. Sakinleşin, ikiniz de."
   },
   {
     "id": 63,
@@ -701,7 +701,7 @@
     "speaker": "Mo",
     "speaker_translation": "",
     "original": "Sorry, Shifa,\\nbut can you let Adi do as he wishes?",
-    "translation": ""
+    "translation": "Üzgünüm, Shifa, ama Adi'nin istediğini yapmasına izin verebilir misin?"
   },
   {
     "id": 65,
@@ -712,7 +712,7 @@
     "speaker": "Shifa",
     "speaker_translation": "",
     "original": "Why? If we let this doll live,\\nit'll be a problem in the future.",
-    "translation": ""
+    "translation": "Nedenmiş? Eğer bu kuklanın yaşamasına izin verirsek, gelecekte sorun olur."
   },
   {
     "id": 66,
@@ -723,7 +723,7 @@
     "speaker": "Mo",
     "speaker_translation": "",
     "original": "It seems Adi has an idea.\\nAnd it seems he knows about this doll.",
-    "translation": ""
+    "translation": "Ama görünüşe göre Adi'nin bir fikri var. Ve bu kukla hakkında bilgi sahibiymiş gibi görünnüuyor."
   },
   {
     "id": 67,
@@ -734,7 +734,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "As expected of you, Mo!\\nYou sure know about me.",
-    "translation": ""
+    "translation": "Senden de beklediğim gibi, Mo! Gerçekten beni iyi biliyorsun."
   },
   {
     "id": 68,
@@ -745,7 +745,7 @@
     "speaker": "Mo",
     "speaker_translation": "",
     "original": "You explain too little, Adi.\\nIt's not bad to go ahead by yourself, but\\nyou should think more about everyone else.",
-    "translation": ""
+    "translation": "Her şeyi çok kısa açıklıyorsun, Adi. Kendin ilerlemek kötü değil ama diğerlerini de daha çok düşünmelisin."
   },
   {
     "id": 69,
@@ -756,7 +756,7 @@
     "speaker": "Mo",
     "speaker_translation": "",
     "original": "That's what I think. What do you think?",
-    "translation": ""
+    "translation": "Ben öyle düşünüyorum. Sen ne düşünüyorsun?"
   },
   {
     "id": 70,
@@ -767,7 +767,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "... Sorry, Mo.",
-    "translation": ""
+    "translation": "... Üzgünüm, Mo."
   },
   {
     "id": 71,
@@ -778,7 +778,7 @@
     "speaker": "Mo",
     "speaker_translation": "",
     "original": "Wait,\\nam I the one you have to apologize to?",
-    "translation": ""
+    "translation": "Bekle, senin özür dilemen gereken kişi ben miyim?"
   },
   {
     "id": 72,
@@ -789,7 +789,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "I'm sorry, Shifa. But please!\\nCan you give me another chance to talk to\\nTia?",
-    "translation": ""
+    "translation": "Üzgünüm, Shifa. Ama lütfen! Tia ile konuşmam için bana bir şans daha verebilir misin?"
   },
   {
     "id": 73,
@@ -800,7 +800,7 @@
     "speaker": "Shifa",
     "speaker_translation": "",
     "original": "... Hmph. Do as you wish.",
-    "translation": ""
+    "translation": "... Hım! İstediğini yap."
   },
   {
     "id": 74,
@@ -811,7 +811,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "Thanks, Shifa!",
-    "translation": ""
+    "translation": "Teşekkürler, Shifa!"
   },
   {
     "id": 75,
@@ -822,7 +822,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "Tia, I've known you for years now.",
-    "translation": ""
+    "translation": "Tia, seni yıllardır tanıyorum."
   },
   {
     "id": 76,
@@ -833,7 +833,7 @@
     "speaker": "Saia",
     "speaker_translation": "",
     "original": "What!?",
-    "translation": ""
+    "translation": "Ne!?"
   },
   {
     "id": 77,
@@ -844,7 +844,7 @@
     "speaker": "Mo",
     "speaker_translation": "",
     "original": "What do you mean?",
-    "translation": ""
+    "translation": "Ne demek istiyorsun?"
   },
   {
     "id": 78,
@@ -855,7 +855,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "You guys wouldn't know.\\nI've seen Tia in my dreams.",
-    "translation": ""
+    "translation": "Siz bilmezsiniz. Tia'yı rüyalarımda gördüm."
   },
   {
     "id": 79,
@@ -866,7 +866,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "... No, I realize now.\\nThat wasn't just a dream.",
-    "translation": ""
+    "translation": "... Bir dakika, şimdi fark ettim. Bu sadece bir rüya değildi."
   },
   {
     "id": 80,
@@ -888,7 +888,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "Yeah,\\nI was Luke in my dreams.",
-    "translation": ""
+    "translation": "Evet, rüyalarımda Luke bendim."
   },
   {
     "id": 82,
@@ -899,7 +899,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "I was always sitting in a dark room.\\nThat loneliness was Luke's.",
-    "translation": ""
+    "translation": "Ben hep karanlık bir odada oturuyordum. O yalnızlık ise Luke'undu."
   },
   {
     "id": 83,
@@ -910,7 +910,7 @@
     "speaker": "Saia",
     "speaker_translation": "",
     "original": "Always alone in a dark room?",
-    "translation": ""
+    "translation": "Karanlık odada mı hep yalnızdın?"
   },
   {
     "id": 84,
@@ -921,7 +921,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "No, not alone.",
-    "translation": ""
+    "translation": "Hayır, yalnız değildim."
   },
   {
     "id": 85,
@@ -932,7 +932,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "Tia was always by my side...\\nOnly Tia.\\nLuke only had Tia.",
-    "translation": ""
+    "translation": "Tia hep yanımdaydı... Sadece Tia. Luke'un yanında sadece Tia vardı."
   },
   {
     "id": 86,
@@ -954,7 +954,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "So there's only one reason Tia would want\\nto kill me.",
-    "translation": ""
+    "translation": "Yani Tia'nın beni öldürmek istemesinin sadece bir nedeni var."
   },
   {
     "id": 88,
@@ -965,7 +965,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "Why does Luke want to kill me?\\nCan you tell me why?",
-    "translation": ""
+    "translation": "Luke neden beni öldürmek istiyor? Bana nedenini söyleyebilir misin?"
   },
   {
     "id": 89,
@@ -976,7 +976,7 @@
     "speaker": "Tia",
     "speaker_translation": "",
     "original": "... MASTER LUKE HAD HIS soul TAKEN AWAY.",
-    "translation": ""
+    "translation": "... USTA LUKE'UN ruhu ALINDI."
   },
   {
     "id": 90,
@@ -987,7 +987,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "Soul?",
-    "translation": ""
+    "translation": "Ruhu mu?"
   },
   {
     "id": 91,
@@ -998,7 +998,7 @@
     "speaker": "Tia",
     "speaker_translation": "",
     "original": "... HE fights TO regain his soul.\\nAS HE IS now,\\nHE is A doll, just liKE me.",
-    "translation": ""
+    "translation": "... O, ruhunu geri kazanmak İÇİN savaşıyor. ŞU ANKİ haliyle, O BİR kukla, TıPKI benim gibi."
   },
   {
     "id": 92,
@@ -1009,7 +1009,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "W-Wait a sec!",
-    "translation": ""
+    "translation": "B-Bir saniye!"
   },
   {
     "id": 93,
@@ -1020,7 +1020,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "What does Luke getting his soul taken have\\nto do with him wanting to kill me?",
-    "translation": ""
+    "translation": "Luke'un ruhunun alınmasının benim öldürülmek istenmemle ne ilgisi var?"
   },
   {
     "id": 94,
@@ -1031,7 +1031,7 @@
     "speaker": "Tia",
     "speaker_translation": "",
     "original": "Master Ulras saiD...\\nAdi, you tooK Master Luke's soul...",
-    "translation": ""
+    "translation": "Usta Ulras dedİ ki... Adi, sen de Usta Luke'un ruhunu aldıN..."
   },
   {
     "id": 95,
@@ -1042,7 +1042,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "What does that mea-",
-    "translation": ""
+    "translation": "Bu ne anlama geliy-"
   },
   {
     "id": 96,
@@ -1053,7 +1053,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "! ... This feeling...",
-    "translation": ""
+    "translation": "! ... Bu his..."
   },
   {
     "id": 97,
@@ -1064,7 +1064,7 @@
     "speaker": "Mo",
     "speaker_translation": "",
     "original": "This freezing sensation...",
-    "translation": ""
+    "translation": "Bu dondurucu his..."
   },
   {
     "id": 98,
@@ -1075,7 +1075,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "Luke!!",
-    "translation": ""
+    "translation": "Luke!!"
   },
   {
     "id": 99,
@@ -1086,7 +1086,7 @@
     "speaker": "Luke",
     "speaker_translation": "",
     "original": "... Long time no see, Adi.",
-    "translation": ""
+    "translation": "... Uzun zamandır görüşemedik, Adi."
   },
   {
     "id": 100,
@@ -1097,7 +1097,7 @@
     "speaker": "Luke",
     "speaker_translation": "",
     "original": "Tia!? Why are you...",
-    "translation": ""
+    "translation": "Tia!? Neden..."
   },
   {
     "id": 101,
@@ -1108,7 +1108,7 @@
     "speaker": "Tia",
     "speaker_translation": "",
     "original": "M-MASTER... LUKE.",
-    "translation": ""
+    "translation": "U-USTA... LUKE."
   },
   {
     "id": 102,
@@ -1119,7 +1119,7 @@
     "speaker": "Luke",
     "speaker_translation": "",
     "original": "... You rushed yourself...\\nThere's no way a maid automator can fight.",
-    "translation": ""
+    "translation": "... Kendini aceleye getirdin... Bir hizmetçi kuklanın savaşması mümkün değil."
   },
   {
     "id": 103,
@@ -1130,7 +1130,7 @@
     "speaker": "Saia",
     "speaker_translation": "",
     "original": "Luke! This person did it for you...",
-    "translation": ""
+    "translation": "Luke! Bu kişi senin için yaptı..."
   },
   {
     "id": 104,
@@ -1141,7 +1141,7 @@
     "speaker": "Luke",
     "speaker_translation": "",
     "original": "Person? She isn't a person, just like me.",
-    "translation": ""
+    "translation": "Kişi mi? O bir kişi değil, tıpkı benim gibi."
   },
   {
     "id": 105,
@@ -1163,7 +1163,7 @@
     "speaker": "Luke",
     "speaker_translation": "",
     "original": "My other half,\\nlet's settle this once and for all.",
-    "translation": ""
+    "translation": "Diğer yarım, haydi bu işi son kez bitirelim."
   },
   {
     "id": 107,
@@ -1174,7 +1174,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "Luke, what was that?",
-    "translation": ""
+    "translation": "Luke, bu da neydi?"
   },
   {
     "id": 108,
@@ -1185,7 +1185,7 @@
     "speaker": "Luke",
     "speaker_translation": "",
     "original": "... A duel, Adi!",
-    "translation": ""
+    "translation": "... Bir düello, Adi!"
   },
   {
     "id": 109,
@@ -1196,7 +1196,7 @@
     "speaker": "Saia",
     "speaker_translation": "",
     "original": "Stop, Luke!",
-    "translation": ""
+    "translation": "Dur, Luke!"
   },
   {
     "id": 110,
@@ -1207,7 +1207,7 @@
     "speaker": "Saia",
     "speaker_translation": "",
     "original": "The Dark Monk talks about justice,\\nbut she keeps destroying and plundering.\\nWhy are you siding with such a person?",
-    "translation": ""
+    "translation": "Kara Keşiş hep adaletten bahseder, ama her yeri sürekli yok edip yağmalıyor. Neden böyle bir kişinin yanındasın?"
   },
   {
     "id": 111,
@@ -1240,7 +1240,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "Saia, stay back.",
-    "translation": ""
+    "translation": "Saia, geride dur."
   },
   {
     "id": 114,
@@ -1251,7 +1251,7 @@
     "speaker": "Luke",
     "speaker_translation": "",
     "original": "... Are you prepared now?",
-    "translation": ""
+    "translation": "... Hazır mısın şimdi?"
   },
   {
     "id": 115,
@@ -1262,7 +1262,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "... Luke, I won't lose.\\nThere's a reason I can't lose.",
-    "translation": ""
+    "translation": "... Luke, kaybetmeyeceğim. Kaybedemeyeceğimin bir sebebi var."
   },
   {
     "id": 116,
@@ -1273,7 +1273,7 @@
     "speaker": "Luke",
     "speaker_translation": "",
     "original": "What?",
-    "translation": ""
+    "translation": "Neymiş o?"
   },
   {
     "id": 117,
@@ -1284,7 +1284,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "Don't you feel anything when you look at\\nthis girl? That's wrong.\\nThis person fought for you!",
-    "translation": ""
+    "translation": "O kıza bakarken hiçbir şey hissettin mi? Yaptığın şey yanlış. O senin için savaştı."
   },
   {
     "id": 118,
@@ -1295,7 +1295,7 @@
     "speaker": "Luke",
     "speaker_translation": "",
     "original": "You talk like you know about me...",
-    "translation": ""
+    "translation": "Benim hakkımda bilgin varmış gibi konuşuyorsun..."
   },
   {
     "id": 119,
@@ -1306,7 +1306,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "... I saw in my dream,\\nthat this person was being kind to me.",
-    "translation": ""
+    "translation": "... Rüyamda gördüm, bu kişi bana karşı nazikti."
   },
   {
     "id": 153,
@@ -1317,7 +1317,7 @@
     "speaker": "Luke",
     "speaker_translation": "",
     "original": "We are like brothers.",
-    "translation": ""
+    "translation": "Biz kardeş gibiyiz."
   },
   {
     "id": 154,
@@ -1328,7 +1328,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "... Both sides of the same coin...",
-    "translation": ""
+    "translation": "... Aynı paranın iki yüzü yani..."
   },
   {
     "id": 155,
@@ -1339,7 +1339,7 @@
     "speaker": "Luke",
     "speaker_translation": "",
     "original": "Yes, and we sometimes see each other's\\nlife in our dreams.",
-    "translation": ""
+    "translation": "Evet, ve bazen birbirimizin hayatlarını rüyalarımızda görüyoruz."
   },
   {
     "id": 156,
@@ -1350,7 +1350,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "Through our dreams, we know each other.",
-    "translation": ""
+    "translation": "Rüyalarımız aracılığıyla birbirimizi tanıdık."
   },
   {
     "id": 157,
@@ -1361,7 +1361,7 @@
     "speaker": "Luke",
     "speaker_translation": "",
     "original": "... Right.",
-    "translation": ""
+    "translation": "... Haklısın."
   },
   {
     "id": 158,
@@ -1372,7 +1372,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "Then you were always in that dark prison-\\nlike room...",
-    "translation": ""
+    "translation": "Ve sen her zaman o karanlık, hapishane gibi bir odadaydın..."
   },
   {
     "id": 159,
@@ -1394,7 +1394,7 @@
     "speaker": "Luke",
     "speaker_translation": "",
     "original": "... I dream about being loved and\\nprotected...",
-    "translation": ""
+    "translation": "... Ben sevilip korunduğum rüyalar görüyorum..."
   },
   {
     "id": 161,
@@ -1416,7 +1416,7 @@
     "speaker": "Luke",
     "speaker_translation": "",
     "original": "A dream of you having everything I don't\\nhave and want to have.",
-    "translation": ""
+    "translation": "Benim sahip olmadığım ama sahip olmak istediğim her şeye sahip olduğun bir rüya yani."
   },
   {
     "id": 163,
@@ -1438,7 +1438,7 @@
     "speaker": "Luke",
     "speaker_translation": "",
     "original": "No matter how much I wish for it,\\nI will never be able to obtain it...",
-    "translation": ""
+    "translation": "Ne kadar istesem de, asla elde edemeyeceğim..."
   },
   {
     "id": 165,
@@ -1449,7 +1449,7 @@
     "speaker": "Luke",
     "speaker_translation": "",
     "original": "... You are always in the light,\\nso you will never understand how I feel!",
-    "translation": ""
+    "translation": "... Sen her zaman pozitif zamanlar yaşadın, bu yüzden de benim hissettiklerimi asla anlayamıyorsun!"
   },
   {
     "id": 166,
@@ -1471,7 +1471,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "... That may be true...\\nBut Luke...",
-    "translation": ""
+    "translation": "... Bu doğru olabilir...\\nAma Luke..."
   },
   {
     "id": 168,
@@ -1482,7 +1482,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "... I...\\nI cannot lose to you no matter what!",
-    "translation": ""
+    "translation": "... Ben...\\nNe olursa olsun sana kaybedemem!"
   },
   {
     "id": 120,
@@ -1504,7 +1504,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "I don't know why you're after me,\\nbut I won't lose to you.",
-    "translation": ""
+    "translation": "Neden peşimde olduğunu bilmiyorum, ama sana kaybetmeyeceğim."
   },
   {
     "id": 122,
@@ -1515,7 +1515,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "I won't lose to someone who ignores the\\nperson who cares for them!",
-    "translation": ""
+    "translation": "Kendisini önemseyen birisini görmezden gelen birine asla kaybetmeyeceğim!"
   },
   {
     "id": 123,
@@ -1537,7 +1537,7 @@
     "speaker": "Luke",
     "speaker_translation": "",
     "original": "... Then prove your point.",
-    "translation": ""
+    "translation": "... O zaman bu dövüşle..."
   },
   {
     "id": 125,
@@ -1548,7 +1548,7 @@
     "speaker": "Luke",
     "speaker_translation": "",
     "original": "In this fight!",
-    "translation": ""
+    "translation": "...iddianı kanıtla!"
   },
   {
     "id": 126,
@@ -1570,7 +1570,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "... I win.",
-    "translation": ""
+    "translation": "... Kazandım."
   },
   {
     "id": 128,
@@ -1592,7 +1592,7 @@
     "speaker": "Tia",
     "speaker_translation": "",
     "original": "PLEASE stop... Please...",
-    "translation": ""
+    "translation": "LÜTFEn durun... Lütfen..."
   },
   {
     "id": 130,
@@ -1614,7 +1614,7 @@
     "speaker": "Tia",
     "speaker_translation": "",
     "original": "PLEASE do not hurt Master Luke.",
-    "translation": ""
+    "translation": "LÜTFEN Usta Luke'a zarar vermeyin."
   },
   {
     "id": 132,
@@ -1636,7 +1636,7 @@
     "speaker": "Luke",
     "speaker_translation": "",
     "original": "... Are you giving me mercy!!?",
-    "translation": ""
+    "translation": "... Bana merhamet mi gösteriyorsun!!?"
   },
   {
     "id": 134,
@@ -1647,7 +1647,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "... I can't fight...",
-    "translation": ""
+    "translation": "... Savaşamam..."
   },
   {
     "id": 135,
@@ -1658,7 +1658,7 @@
     "speaker": "Luke",
     "speaker_translation": "",
     "original": "You're too naive!",
-    "translation": ""
+    "translation": "Çok safsın!"
   },
   {
     "id": 136,
@@ -1669,7 +1669,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "Let's go, everyone.",
-    "translation": ""
+    "translation": "Herkes, haydi gidelim."
   },
   {
     "id": 137,
@@ -1691,7 +1691,7 @@
     "speaker": "Luke",
     "speaker_translation": "",
     "original": "About Tia...",
-    "translation": ""
+    "translation": "Tia hakkında..."
   },
   {
     "id": 139,
@@ -1702,7 +1702,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "What?",
-    "translation": ""
+    "translation": "Evet?"
   },
   {
     "id": 140,
@@ -1713,7 +1713,7 @@
     "speaker": "Luke",
     "speaker_translation": "",
     "original": "I thank you for not breaking her.",
-    "translation": ""
+    "translation": "Onu parçalamadığın için teşekkür ederim."
   },
   {
     "id": 141,
@@ -1724,7 +1724,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "I've known her for a long time.\\nI can't kill her.",
-    "translation": ""
+    "translation": "Kendisini uzun zamandır tanıyorum. Onu öldüremem."
   },
   {
     "id": 142,
@@ -1735,7 +1735,7 @@
     "speaker": "Luke",
     "speaker_translation": "",
     "original": "... I see.",
-    "translation": ""
+    "translation": "... Anlıyorum."
   },
   {
     "id": 143,
@@ -1746,7 +1746,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "... Luke,\\ndo we really have to fight?",
-    "translation": ""
+    "translation": "... Luke, gerçekten savaşmak zorunda mıyız?"
   },
   {
     "id": 144,
@@ -1757,7 +1757,7 @@
     "speaker": "Luke",
     "speaker_translation": "",
     "original": "... Yes.",
-    "translation": ""
+    "translation": "... Evet."
   },
   {
     "id": 145,
@@ -1779,7 +1779,7 @@
     "speaker": "Luke",
     "speaker_translation": "",
     "original": "... Guh!",
-    "translation": ""
+    "translation": "... Gah!"
   },
   {
     "id": 147,
@@ -1801,7 +1801,7 @@
     "speaker": "Saia",
     "speaker_translation": "",
     "original": "Tia... She must be an important person for\\nLuke...",
-    "translation": ""
+    "translation": "Tia... Luke için önemli birisi olmalı..."
   },
   {
     "id": 170,
@@ -1812,7 +1812,7 @@
     "speaker": "Saia",
     "speaker_translation": "",
     "original": "What is it? I feel weird inside.",
-    "translation": ""
+    "translation": "Ne oluyor? Kendimi garip hissediyorum."
   },
   {
     "id": 171,
@@ -1823,7 +1823,7 @@
     "speaker": "Saia",
     "speaker_translation": "",
     "original": "What is this feeling?",
-    "translation": ""
+    "translation": "Bu his de ne?"
   },
   {
     "id": 148,
@@ -1845,7 +1845,7 @@
     "speaker": "Labi",
     "speaker_translation": "",
     "original": "What's wrong?",
-    "translation": ""
+    "translation": "Ne oldu?"
   },
   {
     "id": 150,
@@ -1856,7 +1856,7 @@
     "speaker": "Saia",
     "speaker_translation": "",
     "original": "I-It's nothing. Let's hurry and go.",
-    "translation": ""
+    "translation": "B-Bir şey yok. Haydi acele edip gidelim."
   },
   {
     "id": 151,
@@ -1867,7 +1867,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "Yeah, we'll be in Selria once we pass that\\nmountain.",
-    "translation": ""
+    "translation": "Evet, o dağdan geçince Selria'da olacağız."
   },
   {
     "id": 152,
