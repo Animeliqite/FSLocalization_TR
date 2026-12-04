@@ -305,7 +305,7 @@
     "speaker": "Vanity",
     "speaker_translation": "",
     "original": "Don't yell!\\nThis cave seems to be unstable.",
-    "translation": ""
+    "translation": "Bağırma! Bu mağara tehlikeli görünüyor."
   },
   {
     "id": 23,
@@ -316,7 +316,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "... Where am I?",
-    "translation": ""
+    "translation": "... Neredeyim ben?"
   },
   {
     "id": 24,
@@ -327,7 +327,7 @@
     "speaker": "Vanity",
     "speaker_translation": "",
     "original": "At a cave below the cliff.\\nYou were unconscious.",
-    "translation": ""
+    "translation": "Uçurumun altındaki bir mağaradayız. Bilincin kapalıydı."
   },
   {
     "id": 25,
@@ -338,7 +338,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "Vanity, you helped me?",
-    "translation": ""
+    "translation": "Vanity, bana yardım mı ettin?"
   },
   {
     "id": 26,
@@ -360,7 +360,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "... Where's everyone?",
-    "translation": ""
+    "translation": "... Diğer herkes nerede?"
   },
   {
     "id": 28,
@@ -371,7 +371,7 @@
     "speaker": "Vanity",
     "speaker_translation": "",
     "original": "When I found you,\\nyou were alone.",
-    "translation": ""
+    "translation": "Seni bulduğumda yalnızdın."
   },
   {
     "id": 29,
@@ -382,7 +382,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "I see...\\nThen they must've gotten away safely.\\nThank goodness.",
-    "translation": ""
+    "translation": "Anladım... O zaman onlar güvenli bir şekilde kaçmış olmalı. Şükürler olsun."
   },
   {
     "id": 30,
@@ -393,7 +393,7 @@
     "speaker": "Vanity",
     "speaker_translation": "",
     "original": "... They might have run away and abandoned\\nyou.",
-    "translation": ""
+    "translation": "... Kaçıp seni terk etmiş de olabilirlerdi."
   },
   {
     "id": 31,
@@ -404,7 +404,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "They wouldn't do such a thing.",
-    "translation": ""
+    "translation": "Böyle bir şey yapmazlar."
   },
   {
     "id": 32,
@@ -415,7 +415,7 @@
     "speaker": "Vanity",
     "speaker_translation": "",
     "original": "... You must be really optimistic.",
-    "translation": ""
+    "translation": "... Gerçekten çok iyimser olmalısın."
   },
   {
     "id": 33,
@@ -426,7 +426,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "Really?",
-    "translation": ""
+    "translation": "Gerçekten mi?"
   },
   {
     "id": 34,
@@ -448,7 +448,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "... Thank you, Vanity.",
-    "translation": ""
+    "translation": "... Teşekkürler, Vanity."
   },
   {
     "id": 36,
@@ -481,7 +481,7 @@
     "speaker": "Vanity",
     "speaker_translation": "",
     "original": "... Why...",
-    "translation": ""
+    "translation": "... Neden..."
   },
   {
     "id": 39,
@@ -492,7 +492,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "Huh?",
-    "translation": ""
+    "translation": "Ha?"
   },
   {
     "id": 40,
@@ -503,7 +503,7 @@
     "speaker": "Vanity",
     "speaker_translation": "",
     "original": "Why do you look at me with those kind\\neyes?",
-    "translation": ""
+    "translation": "Neden bana o kadar nazik gözlerle bakıyorsun?"
   },
   {
     "id": 41,
@@ -525,7 +525,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "... I don't know.",
-    "translation": ""
+    "translation": "... Bilmiyorum."
   },
   {
     "id": 43,
@@ -536,7 +536,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "... How about you, Vanity?\\nWhy did you save me?\\nYou're with the Dark Monk, right?",
-    "translation": ""
+    "translation": "... Ya sen, Vanity? Neden beni kurtardın? Sen Kara Keşiş ile berabersin, değil mi?"
   },
   {
     "id": 44,
@@ -547,7 +547,7 @@
     "speaker": "Vanity",
     "speaker_translation": "",
     "original": "... I don't know... I don't know either...",
-    "translation": ""
+    "translation": "... Bilmiyorum... Ben de bilmiyorum..."
   },
   {
     "id": 45,
@@ -558,7 +558,7 @@
     "speaker": "Vanity",
     "speaker_translation": "",
     "original": "H-Hey.",
-    "translation": ""
+    "translation": "H-Hey."
   },
   {
     "id": 46,
@@ -569,7 +569,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "H-Hey.",
-    "translation": ""
+    "translation": "H-Hey."
   },
   {
     "id": 47,
@@ -580,7 +580,7 @@
     "speaker": "Vanity",
     "speaker_translation": "",
     "original": "W-What?",
-    "translation": ""
+    "translation": "N-Ne?"
   },
   {
     "id": 48,
@@ -591,7 +591,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "W-What?",
-    "translation": ""
+    "translation": "N-ne?"
   },
   {
     "id": 49,
@@ -602,7 +602,7 @@
     "speaker": "Vanity",
     "speaker_translation": "",
     "original": "Go ahead.",
-    "translation": ""
+    "translation": "Devam et."
   },
   {
     "id": 50,
@@ -613,7 +613,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "You go ahead!",
-    "translation": ""
+    "translation": "Sen devam et!"
   },
   {
     "id": 51,
@@ -624,7 +624,7 @@
     "speaker": "Vanity",
     "speaker_translation": "",
     "original": "That's not fair!",
-    "translation": ""
+    "translation": "Bu adil değil!"
   },
   {
     "id": 52,
@@ -635,7 +635,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "You're more unfair!",
-    "translation": ""
+    "translation": "Adaletsiz durumda olan sensin!"
   },
   {
     "id": 53,
@@ -646,7 +646,7 @@
     "speaker": "Vanity",
     "speaker_translation": "",
     "original": "Didn't I tell you to not speak so loudly?",
-    "translation": ""
+    "translation": "Daha yüksek sesle konuşmamanı söylemedim mi?"
   },
   {
     "id": 54,
@@ -657,7 +657,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "You're the one being loud!",
-    "translation": ""
+    "translation": "Yüksek sesle konuşan sensin!"
   },
   {
     "id": 55,
@@ -668,7 +668,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "... Ah!",
-    "translation": ""
+    "translation": "... Ah!"
   },
   {
     "id": 56,
@@ -679,7 +679,7 @@
     "speaker": "Vanity",
     "speaker_translation": "",
     "original": "... Crap.",
-    "translation": ""
+    "translation": "... Kahretsin."
   },
   {
     "id": 57,
@@ -690,7 +690,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "Anyway, we'll have to get out of here.",
-    "translation": ""
+    "translation": "Neyse, buradan çıkmamız gerekecek."
   },
   {
     "id": 58,
@@ -701,7 +701,7 @@
     "speaker": "Vanity",
     "speaker_translation": "",
     "original": "Yeah.",
-    "translation": ""
+    "translation": "Evet."
   },
   {
     "id": 59,
@@ -712,7 +712,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "... It's no good...",
-    "translation": ""
+    "translation": "... Bu kötü..."
   },
   {
     "id": 60,
@@ -723,7 +723,7 @@
     "speaker": "Vanity",
     "speaker_translation": "",
     "original": "It keeps crumbling no matter how much we\\ndig.",
-    "translation": ""
+    "translation": "Ne kadar kazarsak kazıyalım sürekli çökmeye devam ediyor."
   },
   {
     "id": 61,
@@ -734,7 +734,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "Hey, Vanity, can I ask you a question?",
-    "translation": ""
+    "translation": "Hey, Vanity, sana bir soru sorabilir miyim?"
   },
   {
     "id": 62,
@@ -745,7 +745,7 @@
     "speaker": "Vanity",
     "speaker_translation": "",
     "original": "What?",
-    "translation": ""
+    "translation": "Evet?"
   },
   {
     "id": 63,
@@ -756,7 +756,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "Vanity,\\nwhy are you on their side?",
-    "translation": ""
+    "translation": "Vanity, neden onların tarafındasın?"
   },
   {
     "id": 64,
@@ -767,7 +767,7 @@
     "speaker": "Vanity",
     "speaker_translation": "",
     "original": "... Because I have nowhere else to go.",
-    "translation": ""
+    "translation": "... Çünkü başka gidecek yerim yok."
   },
   {
     "id": 65,
@@ -778,7 +778,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "Huh?",
-    "translation": ""
+    "translation": "Ha?"
   },
   {
     "id": 66,
@@ -789,7 +789,7 @@
     "speaker": "Vanity",
     "speaker_translation": "",
     "original": "... Our tribe is hated by the whole\\nworld...",
-    "translation": ""
+    "translation": "... Kabilemiz tüm dünya tarafından nefret ediliyor..."
   },
   {
     "id": 67,
@@ -800,7 +800,7 @@
     "speaker": "Vanity",
     "speaker_translation": "",
     "original": "They say we got our Artifact stolen and\\ncaused the world to be out of balance.",
-    "translation": ""
+    "translation": "Dediklerine göre onların Yadigarlarını çalmışız ve dünyayı dengesiz hale getirmişiz."
   },
   {
     "id": 68,
@@ -811,7 +811,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "... No way.",
-    "translation": ""
+    "translation": "... Vay be."
   },
   {
     "id": 69,
@@ -822,7 +822,7 @@
     "speaker": "Vanity",
     "speaker_translation": "",
     "original": "When we were wandering half-dead,\\nMaster Ulras saved us.",
-    "translation": ""
+    "translation": "Yarı ölü halde dolaşırken, Usta Ulras bizi kurtardı."
   },
   {
     "id": 70,
@@ -833,7 +833,7 @@
     "speaker": "Vanity",
     "speaker_translation": "",
     "original": "In addition,\\nMaster Ulras got the Red Artifact back.",
-    "translation": ""
+    "translation": "Ayrıca, Usta Ulras Kırmızı Yadigarı geri aldı."
   },
   {
     "id": 71,
@@ -855,7 +855,7 @@
     "speaker": "Vanity",
     "speaker_translation": "",
     "original": "... And, I also have my brother.",
-    "translation": ""
+    "translation": "... Ve ayrıca kardeşim de var."
   },
   {
     "id": 73,
@@ -866,7 +866,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "Brother?",
-    "translation": ""
+    "translation": "Kardeşin mi?"
   },
   {
     "id": 74,
@@ -877,7 +877,7 @@
     "speaker": "Vanity",
     "speaker_translation": "",
     "original": "Yeah,\\nmy brother decided to help Master Ulras.",
-    "translation": ""
+    "translation": "Evet, kardeşim Usta Ulras'a yardım etmeye karar verdi."
   },
   {
     "id": 75,
@@ -888,7 +888,7 @@
     "speaker": "Vanity",
     "speaker_translation": "",
     "original": "I only had my brother since I was small.\\n... Even now.",
-    "translation": ""
+    "translation": "Küçüklüğümden beri sadece kardeşim vardı.\\n... Hâlâ da öyle."
   },
   {
     "id": 76,
@@ -899,7 +899,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "... Vanity.",
-    "translation": ""
+    "translation": "... Vanity."
   },
   {
     "id": 77,
@@ -910,7 +910,7 @@
     "speaker": "Vanity",
     "speaker_translation": "",
     "original": "I don't need any sympathy.",
-    "translation": ""
+    "translation": "Hiçbir sempatiye ihtiyacım yok."
   },
   {
     "id": 78,
@@ -932,7 +932,7 @@
     "speaker": "Vanity",
     "speaker_translation": "",
     "original": "How about you, Adi?",
-    "translation": ""
+    "translation": "Ya sen, Adi?"
   },
   {
     "id": 80,
@@ -954,7 +954,7 @@
     "speaker": "Vanity",
     "speaker_translation": "",
     "original": "Why do you go against Master Ulras?",
-    "translation": ""
+    "translation": "Neden Usta Ulras'a karşı geliyorsun?"
   },
   {
     "id": 82,
@@ -965,7 +965,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "... Because I can't agree.",
-    "translation": ""
+    "translation": "... Çünkü ona katılmadığım noktalar var."
   },
   {
     "id": 83,
@@ -976,7 +976,7 @@
     "speaker": "Vanity",
     "speaker_translation": "",
     "original": "Agree?",
-    "translation": ""
+    "translation": "Katılmadığın noktalar mı?"
   },
   {
     "id": 84,
@@ -987,7 +987,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "Yeah, like putting a forest on fire and\\nhurting people to get the Artifacts.",
-    "translation": ""
+    "translation": "Evet, mesela ormanı ateşe vermek ve Yadigarları almak için insanlara zarar vermek gibi."
   },
   {
     "id": 85,
@@ -998,7 +998,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "If she were really a good person,\\nI don't think she would do such things.",
-    "translation": ""
+    "translation": "Eğer gerçekten iyi bir insan olsaydı, böyle şeyler yapacağını sanmıyorum."
   },
   {
     "id": 86,
@@ -1009,7 +1009,7 @@
     "speaker": "Vanity",
     "speaker_translation": "",
     "original": "... You're simple-minded, Adi.",
-    "translation": ""
+    "translation": "... Saf düşüncelisin, Adi."
   },
   {
     "id": 87,
@@ -1020,7 +1020,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "... Master tells me that too.",
-    "translation": ""
+    "translation": "... Usta da bana öyle der."
   },
   {
     "id": 88,
@@ -1031,7 +1031,7 @@
     "speaker": "Vanity",
     "speaker_translation": "",
     "original": "... Hehe.",
-    "translation": ""
+    "translation": "... Hehe."
   },
   {
     "id": 89,
@@ -1042,7 +1042,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "W-What?",
-    "translation": ""
+    "translation": "N-Ne?"
   },
   {
     "id": 90,
@@ -1075,7 +1075,7 @@
     "speaker": "Vanity",
     "speaker_translation": "",
     "original": "... I feel a presence.",
-    "translation": ""
+    "translation": "... Bir şey var gibi."
   },
   {
     "id": 93,
@@ -1086,7 +1086,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "Something is coming!",
-    "translation": ""
+    "translation": "Bir şey geliyor!"
   },
   {
     "id": 94,
@@ -1097,7 +1097,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "Phew, we did it.",
-    "translation": ""
+    "translation": "Hıff, başardık."
   },
   {
     "id": 95,
@@ -1108,7 +1108,7 @@
     "speaker": "Vanity",
     "speaker_translation": "",
     "original": "... But what should we do?\\nWe're trapped in here.",
-    "translation": ""
+    "translation": "... Ama ne yapmalıyız? Burada sıkıştık."
   },
   {
     "id": 96,
@@ -1119,7 +1119,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "... We still don't know that yet.",
-    "translation": ""
+    "translation": "... Bunu henüz bilmiyoruz."
   },
   {
     "id": 97,
@@ -1130,7 +1130,7 @@
     "speaker": "Vanity",
     "speaker_translation": "",
     "original": "Huh?",
-    "translation": ""
+    "translation": "Ha?"
   },
   {
     "id": 98,
@@ -1141,7 +1141,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "Here, don't you feel a slight wind?",
-    "translation": ""
+    "translation": "İşte, hafif bir rüzgar hissetmiyor musun?"
   },
   {
     "id": 99,
@@ -1152,7 +1152,7 @@
     "speaker": "Vanity",
     "speaker_translation": "",
     "original": "... You're right.",
-    "translation": ""
+    "translation": "... Haklısın."
   },
   {
     "id": 100,
@@ -1163,7 +1163,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "This cave must lead somewhere outside.",
-    "translation": ""
+    "translation": "Bu mağara bir şekilde dışarıya çıkıyor olmalı."
   },
   {
     "id": 101,
@@ -1174,7 +1174,7 @@
     "speaker": "Vanity",
     "speaker_translation": "",
     "original": "Let's go!",
-    "translation": ""
+    "translation": "Hadi gidelim!"
   },
   {
     "id": 102,
@@ -1185,7 +1185,7 @@
     "speaker": "Vanity",
     "speaker_translation": "",
     "original": "We've come in pretty deep.",
-    "translation": ""
+    "translation": "Oldukça derinlere geldik."
   },
   {
     "id": 103,
@@ -1196,7 +1196,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "The wind's getting stronger,\\nso we should be getting closer to the\\nexit.",
-    "translation": ""
+    "translation": "Rüzgar güçleniyor, yani çıkışa yaklaşıyor olmalıyız."
   },
   {
     "id": 104,
@@ -1207,7 +1207,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "... Hey, Vanity.",
-    "translation": ""
+    "translation": "... Hey, Vanity."
   },
   {
     "id": 105,
@@ -1218,7 +1218,7 @@
     "speaker": "Vanity",
     "speaker_translation": "",
     "original": "What?",
-    "translation": ""
+    "translation": "Efendim?"
   },
   {
     "id": 106,
@@ -1229,7 +1229,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "About what you said earlier.",
-    "translation": ""
+    "translation": "Az önce söylediklerin hakkında bir şey diyecektim."
   },
   {
     "id": 107,
@@ -1240,7 +1240,7 @@
     "speaker": "Vanity",
     "speaker_translation": "",
     "original": "Earlier?",
-    "translation": ""
+    "translation": "Az önce söylediklerim mi?"
   },
   {
     "id": 108,
@@ -1251,7 +1251,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "About my eyes looking kindly at you.",
-    "translation": ""
+    "translation": "Gözlerimin sana nazikçe baktığını söyledin."
   },
   {
     "id": 109,
@@ -1262,7 +1262,7 @@
     "speaker": "Vanity",
     "speaker_translation": "",
     "original": "... Yeah.",
-    "translation": ""
+    "translation": "... Evet."
   },
   {
     "id": 110,
@@ -1273,7 +1273,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "I think I like you.",
-    "translation": ""
+    "translation": "Sanırım seni seviyorum."
   },
   {
     "id": 111,
@@ -1284,7 +1284,7 @@
     "speaker": "Vanity",
     "speaker_translation": "",
     "original": "Huh?",
-    "translation": ""
+    "translation": "Ha?"
   },
   {
     "id": 112,
@@ -1295,7 +1295,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "... I said I like you.",
-    "translation": ""
+    "translation": "... Seni sevdiğimi söyledim."
   },
   {
     "id": 113,
@@ -1306,7 +1306,7 @@
     "speaker": "Vanity",
     "speaker_translation": "",
     "original": "Huh? Huh?",
-    "translation": ""
+    "translation": "Ha? Ha?"
   },
   {
     "id": 114,
@@ -1317,7 +1317,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "How many times should I say it?",
-    "translation": ""
+    "translation": "Kaç kere söylemem gerekiyor?"
   },
   {
     "id": 115,
@@ -1339,7 +1339,7 @@
     "speaker": "Vanity",
     "speaker_translation": "",
     "original": "B-But I'm from the Red Tribe,\\nI'm with Master Ulras,\\nI'm after you and...",
-    "translation": ""
+    "translation": "A-Ama ben Kırmızı Kabiledenim, Usta Urlas'la birlikteyim, senin peşindenim ve..."
   },
   {
     "id": 117,
@@ -1350,7 +1350,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "But I can't help it.",
-    "translation": ""
+    "translation": "Ama elimden bir şey gelmiyor."
   },
   {
     "id": 118,
@@ -1361,7 +1361,7 @@
     "speaker": "Vanity",
     "speaker_translation": "",
     "original": "... Are you lying?",
-    "translation": ""
+    "translation": "... Yalan mı söylüyorsun?"
   },
   {
     "id": 119,
@@ -1372,7 +1372,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "Why would I lie?",
-    "translation": ""
+    "translation": "Neden yalan söyleyeyim ki?"
   },
   {
     "id": 120,
@@ -1383,7 +1383,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "I thought hard about it while I was\\nwalking.",
-    "translation": ""
+    "translation": "Yürürken bunu çok düşündüm."
   },
   {
     "id": 121,
@@ -1394,7 +1394,7 @@
     "speaker": "Vanity",
     "speaker_translation": "",
     "original": "... Okay.",
-    "translation": ""
+    "translation": "... Tamam."
   },
   {
     "id": 122,
@@ -1405,7 +1405,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "I've been living in the forest since\\nMaster found me.",
-    "translation": ""
+    "translation": "Usta beni bulduğundan beri ormanda yaşıyorum."
   },
   {
     "id": 123,
@@ -1416,7 +1416,7 @@
     "speaker": "Vanity",
     "speaker_translation": "",
     "original": "Found you?",
-    "translation": ""
+    "translation": "Seni bulduğundan beri mi?"
   },
   {
     "id": 124,
@@ -1427,7 +1427,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "Yeah, I guess I was an orphan.",
-    "translation": ""
+    "translation": "Evet, sanırım yetimdim."
   },
   {
     "id": 125,
@@ -1449,7 +1449,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "And when I first went out of the forest\\nand into the city, I met you.",
-    "translation": ""
+    "translation": "Ve ormandan ilk kez çıkıp şehre vardığımda seni gördüm."
   },
   {
     "id": 127,
@@ -1460,7 +1460,7 @@
     "speaker": "Vanity",
     "speaker_translation": "",
     "original": "... Met me?",
-    "translation": ""
+    "translation": "... Beni mi gördün?"
   },
   {
     "id": 128,
@@ -1471,7 +1471,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "Yeah, you were surrounded by many guys,\\nbut you looked at them straight on.",
-    "translation": ""
+    "translation": "Evet, etrafın birçok adamla çevriliydi, onlara direkt bakıyordun."
   },
   {
     "id": 129,
@@ -1482,7 +1482,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "With strong, straight eyes.",
-    "translation": ""
+    "translation": "Güçlü ve düz bakışların vardı."
   },
   {
     "id": 130,
@@ -1504,7 +1504,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "... Strong, but lonely looking.",
-    "translation": ""
+    "translation": "... Güçlü ama yalnız görünüyordun."
   },
   {
     "id": 132,
@@ -1515,7 +1515,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "I just ran in trying to save you,\\nwithout thinking.",
-    "translation": ""
+    "translation": "Seni kurtarmaya çalışırken sadece koştum, düşünmeden."
   },
   {
     "id": 133,
@@ -1526,7 +1526,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "I think I fell in love then.",
-    "translation": ""
+    "translation": "Sanırım o zaman aşık oldum."
   },
   {
     "id": 239,
@@ -1537,7 +1537,7 @@
     "speaker": "Vanity",
     "speaker_translation": "",
     "original": "Straight eyes?",
-    "translation": ""
+    "translation": "Düz bakışlar mı?"
   },
   {
     "id": 240,
@@ -1548,7 +1548,7 @@
     "speaker": "Vanity",
     "speaker_translation": "",
     "original": "Adi...\\nAt that time,\\nI thought your eyes were like that.",
-    "translation": ""
+    "translation": "Adi... O zaman gözlerin öyleydi sanmıştım."
   },
   {
     "id": 241,
@@ -1559,7 +1559,7 @@
     "speaker": "Vanity",
     "speaker_translation": "",
     "original": "He looked at me,\\nsomeone of the Red Tribe,\\nwith cheerful, straight eyes.",
-    "translation": ""
+    "translation": "Bana, Kızıl Kabileden birine, neşeli ve düz bakışlarla baktı."
   },
   {
     "id": 242,
@@ -1570,7 +1570,7 @@
     "speaker": "Vanity",
     "speaker_translation": "",
     "original": "And you smiled at me...",
-    "translation": ""
+    "translation": "Ve bana gülümsedin..."
   },
   {
     "id": 134,
@@ -1592,7 +1592,7 @@
     "speaker": "Vanity",
     "speaker_translation": "",
     "original": "Adi, u-um...",
-    "translation": ""
+    "translation": "Adi, e-em..."
   },
   {
     "id": 136,
@@ -1614,7 +1614,7 @@
     "speaker": "Vanity",
     "speaker_translation": "",
     "original": "Monsters! Even here!?",
-    "translation": ""
+    "translation": "Canavarlar! Burada da mı varlar!?"
   },
   {
     "id": 138,
@@ -1625,7 +1625,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "Be careful, Vanity.",
-    "translation": ""
+    "translation": "Dikkat et, Vanity."
   },
   {
     "id": 139,
@@ -1636,7 +1636,7 @@
     "speaker": "Vanity",
     "speaker_translation": "",
     "original": "Okay!",
-    "translation": ""
+    "translation": "Tamam!"
   },
   {
     "id": 140,
@@ -1647,7 +1647,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "Phew, I'm a bit tired.",
-    "translation": ""
+    "translation": "Füv, biraz yorgunum."
   },
   {
     "id": 141,
@@ -1658,7 +1658,7 @@
     "speaker": "Vanity",
     "speaker_translation": "",
     "original": "Yeah, ah... hey!",
-    "translation": ""
+    "translation": "Evet, ah... hey!"
   },
   {
     "id": 142,
@@ -1669,7 +1669,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "What?",
-    "translation": ""
+    "translation": "Ne?"
   },
   {
     "id": 143,
@@ -1680,7 +1680,7 @@
     "speaker": "Vanity",
     "speaker_translation": "",
     "original": "I can see a light.",
-    "translation": ""
+    "translation": "Bir ışık görüyorum."
   },
   {
     "id": 144,
@@ -1691,7 +1691,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "You're right!\\nWe can get out of this place.",
-    "translation": ""
+    "translation": "Evet! Buradan çıkabiliriz."
   },
   {
     "id": 145,
@@ -1702,7 +1702,7 @@
     "speaker": "Vanity",
     "speaker_translation": "",
     "original": "Yeah!",
-    "translation": ""
+    "translation": "Evet!"
   },
   {
     "id": 146,
@@ -1713,7 +1713,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "Wow, it's so bright.",
-    "translation": ""
+    "translation": "Vay, çok parlak."
   },
   {
     "id": 147,
@@ -1724,7 +1724,7 @@
     "speaker": "Vanity",
     "speaker_translation": "",
     "original": "It's almost sunset.",
-    "translation": ""
+    "translation": "Neredeyse gün batımı."
   },
   {
     "id": 148,
@@ -1735,7 +1735,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "The color of the sunset...\\nIt's the color of your hair.",
-    "translation": ""
+    "translation": "Gün batımının rengi...\\nSaçının da rengi aynı zamanda."
   },
   {
     "id": 149,
@@ -1746,7 +1746,7 @@
     "speaker": "Vanity",
     "speaker_translation": "",
     "original": "Heehee...",
-    "translation": ""
+    "translation": "Hihii..."
   },
   {
     "id": 150,
@@ -1779,7 +1779,7 @@
     "speaker": "Vanity",
     "speaker_translation": "",
     "original": "Y-You're my enemy!!",
-    "translation": ""
+    "translation": "S-Sen benim düşmanımsın!"
   },
   {
     "id": 153,
@@ -1790,7 +1790,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "Huh?",
-    "translation": ""
+    "translation": "Ha?"
   },
   {
     "id": 154,
@@ -1801,7 +1801,7 @@
     "speaker": "Vanity",
     "speaker_translation": "",
     "original": "W-We can't get along too much...",
-    "translation": ""
+    "translation": "B-Biz fazla iyi geçinemeyiz..."
   },
   {
     "id": 155,
@@ -1812,7 +1812,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "Vanity...",
-    "translation": ""
+    "translation": "Vanity..."
   },
   {
     "id": 156,
@@ -1823,7 +1823,7 @@
     "speaker": "Vanity",
     "speaker_translation": "",
     "original": "... Vani.",
-    "translation": ""
+    "translation": "... Vani."
   },
   {
     "id": 157,
@@ -1834,7 +1834,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "Huh?",
-    "translation": ""
+    "translation": "Ha?"
   },
   {
     "id": 158,
@@ -1845,7 +1845,7 @@
     "speaker": "Vanity",
     "speaker_translation": "",
     "original": "Call me Vani.",
-    "translation": ""
+    "translation": "Bana Vani de."
   },
   {
     "id": 159,
@@ -1878,7 +1878,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "... All right.\\n... Vani... Vani.",
-    "translation": ""
+    "translation": "... Tamam.\\n... Vani... Vani."
   },
   {
     "id": 162,
@@ -1911,7 +1911,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "Oh, everyone!\\nI knew you guys were all right!!",
-    "translation": ""
+    "translation": "Ah, herkes!\\nİyi olduğunuzu biliyordum!!"
   },
   {
     "id": 165,
@@ -1933,7 +1933,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "Hey, Vani!",
-    "translation": ""
+    "translation": "Hey, Vani!"
   },
   {
     "id": 167,
@@ -1955,7 +1955,7 @@
     "speaker": "Labi",
     "speaker_translation": "",
     "original": "We were looking for you!",
-    "translation": ""
+    "translation": "Hepimiz seni arıyorduk!"
   },
   {
     "id": 169,
@@ -1966,7 +1966,7 @@
     "speaker": "Mo",
     "speaker_translation": "",
     "original": "We were worried.",
-    "translation": ""
+    "translation": "Çok endişelenmiştik."
   },
   {
     "id": 170,
@@ -1977,7 +1977,7 @@
     "speaker": "Shifa",
     "speaker_translation": "",
     "original": "Geez, where in the world were you?",
-    "translation": ""
+    "translation": "Tanrım, nerelerdeydin sen?"
   },
   {
     "id": 171,
@@ -1988,7 +1988,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "... Thank goodness everyone is all right.",
-    "translation": ""
+    "translation": "... Hepinizin iyi olduğuna şükür."
   },
   {
     "id": 172,
@@ -2032,7 +2032,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "... Where's Firrus?",
-    "translation": ""
+    "translation": "... Firrus nerede?"
   },
   {
     "id": 176,
@@ -2065,7 +2065,7 @@
     "speaker": "Labi",
     "speaker_translation": "",
     "original": "Uhhh... Waaaaaaah!!",
-    "translation": ""
+    "translation": "Ahhh... Vaaaaaaah!!"
   },
   {
     "id": 179,
@@ -2076,7 +2076,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "Labi!?",
-    "translation": ""
+    "translation": "Labi!?"
   },
   {
     "id": 180,
@@ -2087,7 +2087,7 @@
     "speaker": "Labi",
     "speaker_translation": "",
     "original": "He's nowhere...\\nWe can't find Firry!!",
-    "translation": ""
+    "translation": "Hiçbir yerde yok...\\nFirry'i bulamıyoruz!!"
   },
   {
     "id": 181,
@@ -2098,7 +2098,7 @@
     "speaker": "Labi",
     "speaker_translation": "",
     "original": "Firrus, Firrus!\\nWhere are you!!?",
-    "translation": ""
+    "translation": "Firrus, Firrus!\\nNeredesin!!?"
   },
   {
     "id": 182,
@@ -2120,7 +2120,7 @@
     "speaker": "Mo",
     "speaker_translation": "",
     "original": "... I think we should go back to the town\\nof Selria right now.",
-    "translation": ""
+    "translation": "... Sanırım Selria kasabasına geri dönmeliyiz."
   },
   {
     "id": 184,
@@ -2131,7 +2131,7 @@
     "speaker": "Labi",
     "speaker_translation": "",
     "original": "No,\\nI don't want to leave Firrus!!",
-    "translation": ""
+    "translation": "Hayır, Firrus'u yalnız bırakmak istemiyorum!!"
   },
   {
     "id": 185,
@@ -2142,7 +2142,7 @@
     "speaker": "Shifa",
     "speaker_translation": "",
     "original": "Labi,\\nI don't think Firrus would want that.",
-    "translation": ""
+    "translation": "Labi, bence Firrus bunu istemeyecektir."
   },
   {
     "id": 186,
@@ -2164,7 +2164,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "It's fine. I'm sure he's all right.\\nHe might be waiting for us already.",
-    "translation": ""
+    "translation": "Sıkıntı yok. Eminim ki o iyidir.\\nBelki de bizi zaten bekliyordur."
   },
   {
     "id": 188,
@@ -2197,7 +2197,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "Mo, don't make that face.",
-    "translation": ""
+    "translation": "Mo, böyle bir yüz ifadesi yapma."
   },
   {
     "id": 191,
@@ -2208,7 +2208,7 @@
     "speaker": "Mo",
     "speaker_translation": "",
     "original": "... Sorry.",
-    "translation": ""
+    "translation": "... Pardon."
   },
   {
     "id": 192,
@@ -2219,7 +2219,7 @@
     "speaker": "Saia",
     "speaker_translation": "",
     "original": "... Let's go back to town and think with\\nLady Aisha about what we should do next.",
-    "translation": ""
+    "translation": "... Haydi kasabaya geri dönelim ve ne yapmamız gerektiğini Bayan Aisha ile tartışalım."
   },
   {
     "id": 193,
@@ -2230,7 +2230,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "Yeah, that's right.\\nThere's no way Firrus would be beat.",
-    "translation": ""
+    "translation": "Evet, doğru. Firrus'un yenilmiş olması mümkün değil."
   },
   {
     "id": 194,
@@ -2241,7 +2241,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "He said he'd catch up too,\\nbut more than that...",
-    "translation": ""
+    "translation": "O da yetişeceğini söyledi ama bundan öte..."
   },
   {
     "id": 195,
@@ -2252,7 +2252,7 @@
     "speaker": "Shifa",
     "speaker_translation": "",
     "original": "... Sorry, it was my fault.",
-    "translation": ""
+    "translation": "... Üzgünüm, benim hatamdı."
   },
   {
     "id": 196,
@@ -2263,7 +2263,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "It's not your fault. It's all right!",
-    "translation": ""
+    "translation": "Senin sorunun değildi. Her şey yolunda!"
   },
   {
     "id": 197,
@@ -2285,7 +2285,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "It's all right. We're still alive.",
-    "translation": ""
+    "translation": "Sıkıntı yok. Hala hayattayız."
   },
   {
     "id": 199,
@@ -2296,7 +2296,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "As long as we're alive,\\nwe should be able to do anything!",
-    "translation": ""
+    "translation": "Hayatta olduğumuz sürece, her şeyi yapabiliriz!"
   },
   {
     "id": 243,
@@ -2307,7 +2307,7 @@
     "speaker": "Saia",
     "speaker_translation": "",
     "original": "Adi...\\nSince when did he become so strong?",
-    "translation": ""
+    "translation": "Adi... Sen ne zamandan beri bu kadar güçlendin?"
   },
   {
     "id": 200,
@@ -2318,7 +2318,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "Let's head back to Selria!!",
-    "translation": ""
+    "translation": "Haydi Selria'ya geri dönelim!!"
   },
   {
     "id": 201,
@@ -2340,7 +2340,7 @@
     "speaker": "Luke",
     "speaker_translation": "",
     "original": "... What are you planning on?",
-    "translation": ""
+    "translation": "... Ne yapmayı planlıyorsun?"
   },
   {
     "id": 203,
@@ -2351,7 +2351,7 @@
     "speaker": "Ulras",
     "speaker_translation": "",
     "original": "What are you talking about?",
-    "translation": ""
+    "translation": "Neyden bahsediyorsun?"
   },
   {
     "id": 204,
@@ -2362,7 +2362,7 @@
     "speaker": "Luke",
     "speaker_translation": "",
     "original": "About Adi.\\nWhy won't you let me kill him!?",
-    "translation": ""
+    "translation": "Adi'den bahsediyorum. Neden onu öldürmeme izin vermiyorsun!?"
   },
   {
     "id": 205,
@@ -2373,7 +2373,7 @@
     "speaker": "Ulras",
     "speaker_translation": "",
     "original": "... Are you unhappy about being trapped\\nhere?",
-    "translation": ""
+    "translation": "... Burada sıkışıp kalmaktan mutsuz musun?"
   },
   {
     "id": 206,
@@ -2384,7 +2384,7 @@
     "speaker": "Luke",
     "speaker_translation": "",
     "original": "Of course!",
-    "translation": ""
+    "translation": "Tabii ki de!"
   },
   {
     "id": 207,
@@ -2395,7 +2395,7 @@
     "speaker": "Ulras",
     "speaker_translation": "",
     "original": "You're showing your emotions for once.",
-    "translation": ""
+    "translation": "Sen bir kez olsun duygularını gösteriyorsun."
   },
   {
     "id": 208,
@@ -2406,7 +2406,7 @@
     "speaker": "Luke",
     "speaker_translation": "",
     "original": "... What?",
-    "translation": ""
+    "translation": "... Ne?"
   },
   {
     "id": 209,
@@ -2417,7 +2417,7 @@
     "speaker": "Ulras",
     "speaker_translation": "",
     "original": "The reason I'm not letting you out is\\nsimple.",
-    "translation": ""
+    "translation": "Seni dışarı çıkarmama sebebim basit."
   },
   {
     "id": 210,
@@ -2428,7 +2428,7 @@
     "speaker": "Ulras",
     "speaker_translation": "",
     "original": "I thought that boy, your other half,\\nmight be more appropriate for the plan.",
-    "translation": ""
+    "translation": "O çocuğun, yani diğer yarının, plana daha uygun olabileceğini düşündüm."
   },
   {
     "id": 211,
@@ -2439,7 +2439,7 @@
     "speaker": "Luke",
     "speaker_translation": "",
     "original": "What!?",
-    "translation": ""
+    "translation": "Ne!?"
   },
   {
     "id": 212,
@@ -2450,7 +2450,7 @@
     "speaker": "Ulras",
     "speaker_translation": "",
     "original": "The Artifact reads the mind of the user.\\nI'm sure the Artifacts will open up to\\nthat boy.",
-    "translation": ""
+    "translation": "Yadigarlar, kullanıcının zihnini okur. Yadigarların o çocuk tarafından etkinleştirileceğinden eminim."
   },
   {
     "id": 213,
@@ -2461,7 +2461,7 @@
     "speaker": "Ulras",
     "speaker_translation": "",
     "original": "Would you be able to do it?",
-    "translation": ""
+    "translation": "Sen böyle bir şey yapabilir misin?"
   },
   {
     "id": 214,
@@ -2472,7 +2472,7 @@
     "speaker": "Luke",
     "speaker_translation": "",
     "original": "I was made to control the Artifacts.\\nThere's nothing he can do that I can't.",
-    "translation": ""
+    "translation": "Ben Yadigarları kontrol etmek için yaratıldım. O neler yapabiliyorsa ben de aynı şeyi yapabilirim."
   },
   {
     "id": 215,
@@ -2483,7 +2483,7 @@
     "speaker": "Ulras",
     "speaker_translation": "",
     "original": "... But you don't have a soul.",
-    "translation": ""
+    "translation": "... Ama senin bir ruhun yok."
   },
   {
     "id": 216,
@@ -2505,7 +2505,7 @@
     "speaker": "Ulras",
     "speaker_translation": "",
     "original": "Your soul was completely taken by that boy\\nwhen you were created.",
-    "translation": ""
+    "translation": "Sen yaratıldığında ruhun o çocuk tarafından alındı."
   },
   {
     "id": 218,
@@ -2516,7 +2516,7 @@
     "speaker": "Ulras",
     "speaker_translation": "",
     "original": "... You cannot cry.",
-    "translation": ""
+    "translation": "... Ağlayamazsın."
   },
   {
     "id": 219,
@@ -2527,7 +2527,7 @@
     "speaker": "Ulras",
     "speaker_translation": "",
     "original": "... You cannot laugh.",
-    "translation": ""
+    "translation": "... Gülemezsin."
   },
   {
     "id": 220,
@@ -2549,7 +2549,7 @@
     "speaker": "Ulras",
     "speaker_translation": "",
     "original": "Heh, even if I choose that boy,\\nit is only natural.",
-    "translation": ""
+    "translation": "Heh, eğer o çocuğu seçmiş olsaydım, bu tamamen doğal olurdu."
   },
   {
     "id": 222,
@@ -2560,7 +2560,7 @@
     "speaker": "Luke",
     "speaker_translation": "",
     "original": "... You said that if I kill Adi,\\nI will be able to get my soul back.",
-    "translation": ""
+    "translation": "... Eğer Adi'yi öldürürsem ruhumu geri alabileceğimi söyledin."
   },
   {
     "id": 223,
@@ -2571,7 +2571,7 @@
     "speaker": "Ulras",
     "speaker_translation": "",
     "original": "Indeed.",
-    "translation": ""
+    "translation": "Evet."
   },
   {
     "id": 224,
@@ -2582,7 +2582,7 @@
     "speaker": "Luke",
     "speaker_translation": "",
     "original": "Then I'll kill him!\\nAnd I'll get it back.",
-    "translation": ""
+    "translation": "O zaman onu öldüreceğim!\\nVe ruhumu geri alacağım."
   },
   {
     "id": 225,
@@ -2593,7 +2593,7 @@
     "speaker": "Ulras",
     "speaker_translation": "",
     "original": "... Do as you wish.",
-    "translation": ""
+    "translation": "... Dilediğini yap."
   },
   {
     "id": 226,
@@ -2604,7 +2604,7 @@
     "speaker": "Ulras",
     "speaker_translation": "",
     "original": "What's wrong, Tia?",
-    "translation": ""
+    "translation": "Ne oldu, Tia?"
   },
   {
     "id": 227,
@@ -2615,7 +2615,7 @@
     "speaker": "Tia",
     "speaker_translation": "",
     "original": "I'M WORRIED ABOUT Master Luke.",
-    "translation": ""
+    "translation": "Usta Luke HAKKINDA ENDİŞELENİYORUM."
   },
   {
     "id": 228,
@@ -2626,7 +2626,7 @@
     "speaker": "Ulras",
     "speaker_translation": "",
     "original": "It's like you raised him...\\nI guess even an Automator has a soul.",
-    "translation": ""
+    "translation": "Sanki sen onu büyütmüşsün gibi... Sanırım bir Kuklanın bile ruhu var."
   },
   {
     "id": 229,
@@ -2637,7 +2637,7 @@
     "speaker": "Tia",
     "speaker_translation": "",
     "original": "Tia will fight... FOR Master Luke.",
-    "translation": ""
+    "translation": "Tia savaşacak... Usta Luke İÇİN."
   },
   {
     "id": 230,
@@ -2648,7 +2648,7 @@
     "speaker": "Ulras",
     "speaker_translation": "",
     "original": "... Do as you wish...",
-    "translation": ""
+    "translation": "... Dilediğinizi yapabilirsiniz."
   },
   {
     "id": 231,
@@ -2659,7 +2659,7 @@
     "speaker": "Ulras",
     "speaker_translation": "",
     "original": "Love, huh.\\nMany people stray off their paths because\\nsuch a thing exists.",
-    "translation": ""
+    "translation": "Aşk, ha. Böyle bir şeyin varlığı yüzünden birçok insan yolundan sapıyor."
   },
   {
     "id": 232,
