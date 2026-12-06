@@ -95,6 +95,52 @@ class ScrDialogueExportTests(unittest.TestCase):
 
 
 class ScrSourceValidationTests(unittest.TestCase):
+    def test_keeps_original_speaker_when_translation_exceeds_15_encoded_bytes(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            payload = b"#001\x81@Guard#Captain\x81@\x81gHello\x81h"
+            source = root / "scene.scr"
+            source.write_bytes(fstool.SCR_OPCODE + struct.pack("<I", len(payload)) + payload)
+            dialogues = root / "dialogues.json"
+            dialogues.write_text(json.dumps([{
+                "opcode_offset": "0x0",
+                "speaker": "Guard#Captain",
+                "speaker_translation": "Gardiyan#Kaptanı",
+                "translation": "Merhaba",
+            }]), encoding="utf-8")
+            output = root / "output.scr"
+            log = io.StringIO()
+            with contextlib.redirect_stdout(log):
+                fstool.rebuild_scr(source, dialogues, output)
+            result = output.read_bytes()
+            size = struct.unpack_from("<I", result, 4)[0]
+            rebuilt_payload = result[8:8 + size]
+            self.assertTrue(rebuilt_payload.startswith(b"#001\x81@Guard#Captain\x81@"))
+            self.assertIn(b"\x81gMerhaba\x81h", rebuilt_payload)
+            self.assertIn("16 bytes (max 15)", log.getvalue())
+
+    def test_accepts_speaker_translation_at_15_encoded_bytes(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            payload = b"#001\x81@Guard#Captain\x81@\x81gHello\x81h"
+            source = root / "scene.scr"
+            source.write_bytes(fstool.SCR_OPCODE + struct.pack("<I", len(payload)) + payload)
+            dialogues = root / "dialogues.json"
+            dialogues.write_text(json.dumps([{
+                "opcode_offset": "0x0",
+                "speaker": "Guard#Captain",
+                "speaker_translation": "Gardiyan#Kaptan",
+            }]), encoding="utf-8")
+            output = root / "output.scr"
+            with contextlib.redirect_stdout(io.StringIO()):
+                fstool.rebuild_scr(source, dialogues, output)
+            result = output.read_bytes()
+            size = struct.unpack_from("<I", result, 4)[0]
+            rebuilt_payload = result[8:8 + size]
+            self.assertTrue(rebuilt_payload.startswith(
+                b"#001\x81@Gardiyan#Kaptan\x81@"
+            ))
+
     def test_wraps_unformatted_translation_and_preserves_explicit_breaks(self):
         examples = [
             ("ç" * 40 + " iki", b"\xa0" * 40 + b"\\niki"),

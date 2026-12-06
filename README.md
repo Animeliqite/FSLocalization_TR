@@ -21,6 +21,10 @@ When compiling a translated dialogue without an explicit newline or literal
 inserting literal `\n` sequences. Longer words are split as needed. Existing
 line breaks are preserved (actual newlines are converted to `\n`).
 
+Translated speaker names are limited to 15 encoded bytes. Longer names are
+left in their original form during compilation and reported as warnings;
+dialogue text translations are still compiled.
+
 ## Save editing (experimental)
 
 The save tool lists party members and edits a **new copy** of a save. Close the

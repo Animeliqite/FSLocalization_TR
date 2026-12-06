@@ -47,6 +47,7 @@ DAT_TEXT_FIELDS = {
 }
 DAT_DESCRIPTION_FIELDS = {("item.dat", 160), ("magic.dat", 44), ("tech.dat", 0)}
 TEXT_LINE_WIDTH = 42
+SCR_SPEAKER_MAX_BYTES = 15
 
 
 def encode_game_text(value, encoding="cp932"):
@@ -274,11 +275,16 @@ def rebuild_scr(original_scr_path, json_path, output_scr_path, encoding="cp932")
 
             if target_speaker and speaker_idx != -1:
                 encoded_speaker = encode_game_text(target_speaker, encoding)
-                if len(header_tokens) >= 3:
-                    header_part = (header_tokens[0] + separator + header_tokens[1]
-                                   + separator + encoded_speaker + separator)
+                if len(encoded_speaker) > SCR_SPEAKER_MAX_BYTES:
+                    print(f"[SPEAKER TOO LONG] {json_path} offset=0x{pos:x}: "
+                          f"{len(encoded_speaker)} bytes (max {SCR_SPEAKER_MAX_BYTES}); "
+                          "keeping original speaker")
                 else:
-                    header_part = header_tokens[0] + separator + encoded_speaker + separator
+                    if len(header_tokens) >= 3:
+                        header_part = (header_tokens[0] + separator + header_tokens[1]
+                                       + separator + encoded_speaker + separator)
+                    else:
+                        header_part = header_tokens[0] + separator + encoded_speaker + separator
 
             target_text = entry.get("translation", "")
             if target_text.strip():
