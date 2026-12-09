@@ -1,6 +1,24 @@
 # FarlandSymphonyLocalization
 Turkish localization project for the abandonware game Farland Symphony, released in 2001.
 
+## PAC bitmap extraction and replacement
+
+Dump all BMP members to a directory, edit the desired files, then create a new
+PAC using files with matching member names:
+
+```powershell
+python "Localization Tools\pactool\pactool.py" dump "Farland Symphony\Graphics.pac" --output-dir "Exported Data\Textures"
+python "Localization Tools\pactool\pactool.py" encode "Farland Symphony\Graphics.pac" "Exported Data\Graphics-edited.pac" "Exported Data\Textures"
+```
+
+Omit `--output-dir` to dump to the current directory; omit the replacement
+directory to encode matching BMPs from the current directory. Bulk dumping skips
+existing files unless `--replace_existing_bmps` is specified. Unmatched archive
+members remain unchanged, and extra files in the replacement directory are
+ignored. Encoding fails if no BMPs match. Single-member commands remain
+available: `dump <pac_file> <member_name> [output_file]` and
+`encode <input_pac> <output_pac> <replacement_file>`.
+
 ## Exporting script dialogues
 
 Export from the unchanged original scripts to preserve existing translations:
