@@ -305,15 +305,15 @@ class ItemFieldCapacityTests(unittest.TestCase):
     def test_expands_name_and_description_without_touching_other_bytes(self):
         entries = [
             self.entry(0, "Herb", "N" * 31),
-            self.entry(160, "Heal", "D" * 126),
+            self.entry(160, "Heal", "D" * 108),
         ]
         errors, output = self.compile(entries)
         self.assertEqual(errors, 0)
         self.assertEqual(len(output), len(self.record))
         self.assertEqual(output[:32], b"N" * 31 + b"\0")
         self.assertEqual(output[32:160], self.record[32:160])
-        self.assertEqual(output[160:287], b"D" * 126 + b"\0")
-        self.assertEqual(output[287:], self.record[287:])
+        self.assertEqual(output[160:269], b"D" * 108 + b"\0")
+        self.assertEqual(output[269:], self.record[269:])
 
     def test_rejects_strings_past_each_limit(self):
         for offset, original, translation in [
@@ -330,22 +330,16 @@ class ItemFieldCapacityTests(unittest.TestCase):
         self.assertEqual(errors, 1)
         self.assertIsNone(output)
 
-    def test_description_wraps_with_padding_before_capacity_checks(self):
-        translation = "ç" * 38 + " uzun sözcük"
+    def test_item_description_wraps_with_padding(self):
+        translation = "ç" * 34 + " uzun sözcük"
         errors, output = self.compile([self.entry(160, "Heal", translation)])
         self.assertEqual(errors, 0)
-        expected = b"\xa0" * 38 + b" " * 4 + fstool.encode_game_text("uzun sözcük", "cp1254")
+        expected = b"\xa0" * 34 + b" " * 2 + fstool.encode_game_text("uzun sözcük", "cp1254")
         self.assertEqual(output[160:160 + len(expected)], expected)
         self.assertEqual(output[160 + len(expected)], 0)
 
         errors, output = self.compile([self.entry(160, "Heal", translation)], enabled=False)
         self.assertEqual(errors, 1)
-
-    def test_padding_can_exceed_field_limit(self):
-        translation = ("A" * 40 + " ") * 3 + "BB"
-        errors, output = self.compile([self.entry(160, "Heal", translation)])
-        self.assertEqual(errors, 1)
-        self.assertIsNone(output)
 
     def test_names_are_not_wrapped(self):
         errors, output = self.compile([self.entry(0, "Herb", "A" * 20 + " " + "B" * 10)])
@@ -423,8 +417,8 @@ class ItemFieldCapacityTests(unittest.TestCase):
 
     def test_description_line_breaks_respect_three_line_display(self):
         examples = [
-            ("A" * 40 + "\\n" + "B" * 40 + "\\n" + "C" * 40, 0),
-            ("A" * 40 + "\\n" + "B" * 40 + "\\n" + "C" * 41, 0),
+            ("A" * 36 + "\\n" + "B" * 36 + "\\n" + "C" * 36, 0),
+            ("A" * 36 + "\\n" + "B" * 36 + "\\n" + "C" * 37, 1),
             ("A" * 10 + "\\n" + "B" * 10 + "\\n" + "C" * 90, 1),
             ("A" * 10 + "\n" + "B" * 10, 1),
         ]
@@ -465,7 +459,6 @@ class DatFieldCapacityTests(unittest.TestCase):
             ("object", 276, 0, 31),
             ("object", 276, 32, 15),
             ("tech", 260, 0, 255),
-            ("item", 416, 160, 255),
         ]
         for name, size, offset, limit in examples:
             with self.subTest(name=name, offset=offset), tempfile.TemporaryDirectory() as temp:

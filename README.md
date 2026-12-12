@@ -74,12 +74,13 @@ For `item.dat` only, an opt-in mode can use the existing record space: up to
 byte limits, not necessarily character counts. Other DAT files retain their
 original limits. Translated descriptions in `item.dat`, `magic.dat`, and
 `tech.dat` are wrapped at 42 encoded bytes, padding each non-final line with
-spaces. This happens before length checks and applies in all compile modes;
+spaces. `item.dat` descriptions are shown in two boxes of different widths, so
+they are wrapped at 36 bytes with literal `\n` breaks instead. This happens before length checks and applies in all compile modes;
 names and other fields are not wrapped. Longer words are split as needed.
 Existing literal `\n` sequences bypass automatic wrapping. The game displays
 descriptions in at most three lines; names and descriptions may still be clipped
 by the game UI. The opt-in mode rejects descriptions that exceed three lines
-under a conservative 42-byte line calculation, as well as embedded NUL or actual
+under the same line width, as well as embedded NUL or actual
 newline characters.
 
 The game also uses the exact name `None` and names beginning with `Reser` as

@@ -1,0 +1,712 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Farland Symphony Türkçe v1.0 Önemli Notlar</title>
+<style>
+body {
+    background-color: #fff;
+    color: #000;
+    font-family: "Lucida Console", monospace;
+}
+a,
+a:visited,
+a:active {
+    color: #00f;
+}
+.nounderline a {
+    text-decoration: none;
+}
+.nounderline a:hover {
+    text-decoration: underline;
+}
+pre {
+    font: inherit;
+    white-space: pre-wrap;
+}
+.controls-table {
+    border-collapse: separate;
+    border-spacing: 0;
+    font-family: "Times New Roman", serif;
+}
+.table-text {
+    font-family: "Times New Roman", serif;
+    font-size: small;
+}
+.table-small {
+    font-family: "Times New Roman", serif;
+    font-size: smaller;
+}
+</style>
+</head>
+<body>
+<div class="nounderline">
+<pre>
+________________________________________________________________________________________
+
+                          Farland Symphony Türkçe v1.0
+
+                                                        (c) Technical Group Laboratory
+                                       İngilizce Çeviri ( ) 2011 mirror moon
+                                          Türkçe Çeviri ( ) 2026 Animeliqite
+________________________________________________________________________________________
+
+
+İçindekiler
+_____________________________
+
+    <a href="#Introduction">1. Giriş</a>
+    <a href="#History">2. Tarih</a>
+    <a href="#Disclaimer">3. Önemli Notlar</a>
+    <a href="#System_Requirements">4. Sistem Gereksinimleri</a>
+    <a href="#Controls">5. Kontroller</a>
+       <a href="#Additional_Controls">- Ek Kontroller</a>
+    <a href="#Contact_Information">6. İletişim Bilgileri</a>
+    <a href="#Revision_History">7. Sürüm Geçmişi</a>
+    <a href="#Staff_Credits">8. Emeği Geçenler</a>
+    <a href="#FAQ">9. SSS</a>
+       <a href="#Known_Issues">- Bilinen Sorunlar</a>
+       <a href="#Unresolvable_Issues">- Çözülemeyen Sorunlar</a>
+       <a href="#Game_Tips_and_Information">- Oyun İpuçları ve Bilgiler</a>
+
+<span id="Introduction"></span>
+ 1. Giriş
+_____________________________
+
+    ---Farland.
+
+    Tüm Özlerin birleştiği uzak bir diyar.
+    Bu Özler Kırmızı, Mavi, Sarı ve Yeşil Tanrılar tarafından yaratılmıştır ve diyar
+    bu dört doğal güçten oluşmaktadır.
+
+    İnsanların Yeşil Tanrı'ya saygı duyduğu bir orman köyünde Adi, etrafında nazik
+    insanlarla ve doğayla iç içe olarak, sağlıklı ve dürüst bir çocuk olarak
+    büyür.
+
+    Fakat bir gün, onun huzurlu yaşamı, bilinmeyen düşmanların saldırısı ve ustasının
+    kaybolmasıyla sona erer.
+
+    "Burada öylece kalamam!"
+
+    Saia da yanında olan sadık çocukluk arkadaşı ve ustasının arkadaşı Mo ile birlikte
+    Adi, bilinmeyen dünyaya doğru yolculuğuna başlar.
+
+<span id="History"></span>
+ 2. Tarih
+
+Türkçe Çevirisinin Tarihi
+_____________________________
+   Herkese merhaba, ben Animeliqite. Bu oyun benim üniversite projem için yaptığım bir
+   çeviridir. Üçüncü sınıfta İngilizce Mütercim Tercümanlık öğrencisi olarak katıldığım
+   Oyun Yerelleştirme dersinde bu oyunu seçme kararı aldım. Bizden bir oyun seçilmesi
+   istendi. Özellikle "abandonware" olan, 1995 ve 2005 arası çıkan oyunları tercih
+   etmemiz istendi. Tabii ben de gidip myabandonware.com sitesinde biraz araştırma
+   yaptım. Japon ve anime kültürünün bir hayranı olduğum için JRPG türündeki oyunlar
+   da benim ilgimi çeker. Sitede JRPG kategorisindeki oyunlardan bir tanesini seçmeye
+   başladım... en üstteki oyunlardan biri de Farland Symphony'di.
+
+   Oyunun halihazırda bir İngilizce yerelleştirmesi mevcuttu. 2011 yılında
+   mirror_moon adlı bir ekip bu yerelleştirmeyi yapmış. Kendileri bu
+   projeyi görmeyeceklerdir ama kendilerine teşekkür etmek isterim.
+   Günümüzde bu yerelleştirme ekibi maalesef artık aktif değil.
+   Bu yüzden kendilerinden herhangi bir destek ve yerelleştirme izni alamıyorum.
+   Dolayısıyla yine de çevirime başlamaya karar verdim.
+
+   Oyunu yerelleştirmemdeki en zor kısım oyunun dosyalarını çıkarmaktı. En azından
+   mirror_moon ekibindeki bir kişi kendi websitesinde bazı araçları yayımlamıştı fakat
+   bu araçlar 16-bit ile derlendiği için bunları maalesef çalıştıramadım.
+
+   Bu yüzden yapay zekadan yardım almak zorunda kaldım. Tüm dosyaların analizini
+   ve çıkarılmasını GitHub Copilot yardımıyla gerçekleştirdim. Oyun dosyalarında
+   paylaştığım Python scriptlerinin hepsini yapay zeka yazdı. Bunlarla istediğinizi
+   yapabilirsiniz. Size kalmış. Neyse, tabii ki bunun için abonelik de almak zorunda
+   kaldım, çünkü bayağı fazla token kullandım yerelleştirme sırasında. Size göre bu bir
+   AI slop olacaktır belki, tabii ki de bir şey diyemem, fakat özellikle de 3 ayda bitmesi
+   gereken bir proje için bu yolu seçmek zorundaydım. Umarım anlayışla karşılarsınız.
+   Sektördeki yerelleştirme projelerinde genelde böyle bir yol izlenmeye gerek kalmaz çünkü
+   şirketin kendi araçları ve kaynakları mevcuttur. Techical Group Laboratory'nin de maalesef
+   kendi araçları ve kaynakları mevcut değil. Oyunu sadece Japonya'daki oyuncular için yapmışlar.
+
+   Her neyse, ilerleme kısmına gelelim. Öncelikle oyunun yazı tipleriyle uğraştım.
+   İngilizce karakterler font dosyalarında vardı, fakat Türkçe karakterler yoktu.
+   Oyundaki fontlar CP1254 kodlamasını kullanıyordu, bu yüzden biraz farklı bir yoldan gittim.
+   Latin karakterlerinden hemen sonraki karakterleri Türkçe karakterlerle değiştirdim. Çeviriyi
+   derleyen script bunu otomatik olarak yapıyor. Zaten eğer çevrilmiş .scr dosyalarını
+   açarsanız, Türkçe karakterler olması gereken yerlerin değişik sembollerle ifade edildiğini
+   fark edeceksiniz. Nedeni de bu. Üç haftamı buna harcadım ve neredeyse hiç ilerleme kat edemedim.
+   Sonra fark ettiğim şey çıkarılan font dosyalarının 1-bit'lik bitmap formatında olduğuydu. Bunu da
+   yapınca oyundaki Türkçe karakterler doğru bir şekilde görüntülenmeye başladı.
+
+   Ondan sonraki haftalarımı oyundaki diyalogları çevirmeye harcadım. Diyalogların çoğunluğu
+   .scr dosyalarında bulunuyordu. Bu yüzden buradaki iş nispeten daha kolaydı. Fakat nedense
+   oyunun .exe dosyasına gömülü bazı metinler de vardı. Bunları çevirmek ise zaman aldı. Yapay
+   zekanın yaptığı bir çözüme göre fazla kalan karakter sayıları .exe dosyasının .trk
+   kısmında saklanıyor. Bu yüzden oyunun dosyası yaklaşık 10 KB daha büyük oldu.
+
+   Çevirinin nerdeyse hepsi benim kendi çevirim. Hepsi demiyorum çünkü süreci biraz
+   hızlandırmak için yapay zeka çevirisi yaptığım yerler oldu. Özellikle de item.dat
+   dosyasında. Oyunda çok fazla item var. Diğer dosyalara gelirsek de bazı diyalogların
+   çevirisini yapay zeka önerdi, ben de gerekli gördüğüm yerlerde bunu kabul ettim veya
+   bir takım değişiklikler yaptım. Editör görevini de üstlenmiş oldum dolayısıyla.
+
+   İkinci ayın sonlarında oyunun resimlerini çıkartmaya başladım. Resimlerin neredeyse hepsi
+   Graphics.pac dosyasından geliyor. Update.pac dosyasında da en fazla bir iki tane resim var.
+   Resimleri çevirmek için Paint.NET kullandım. Aslında Photoshop da kullanabilirdim ama bununla
+   hiç uğraşmak istemedim. Bazı resimleri çevirmek işkence gibiydi diyebilirim.
+
+   Güz döneminin bitmesine 2 hafta kala çeviriyi bitirdiğimi artık söyleyebilirim.
+   Maalesef ülkemizde JRPG türünü seven kişi sayısı oldukça az. Bu yüzden bu oyunu
+   oynayan sayılı Türk oyunculara selamlar! Umarım çevirimi beğenirsiniz.
+
+İngilizce Çevirisinin Tarihi
+_____________________________
+    Altta mirror_moon ekibinin yaptığı İngilizce çevirisinin tarihi yer almaktadır.
+    Bu kısmı İngilizce olarak bıraktım. İsterseniz okuyabilirsiniz.
+
+    Well, it took us a long time but we've finally done it. As Daichi puts it, "Welcome
+    to Revolve Translations' first game translation project." This project has a long
+    history for us, it started way back in late 2002 with a group called w00t^2
+    translation projects and staff originally consisting of Soulfang and alerith, with
+    tools by Gavionne (now known as CyberWarriorX, occasionally).
+
+    Motivation was high, however during the first two months the project did not see a
+    lot of progress due to Soulfang and alerith being too busy with school to work on
+    it, as well as nasty show-stopping crashing issues with the game. TheXev of KNTrans
+    had been working with alerith to translate Kyatto Ninden Teyandee and offered to
+    take a look at these issues out of boredom. Soon the project resumed progress and
+    come October a small teaser patch was released which had the first two chapters
+    translated. A readme was added which included a request for someone with good
+    graphical editing skills to join the project. Enter Daichi.
+
+    After a while Venatyr, alerith, Soulfang, TheXev and Daichi decided to officialize
+    their project by forming a translation group which TheXev named "Revolve
+    Translations", jokingly referring to the entire group "revolving" around its
+    translator, alerith.
+
+    Things were moving along smoothly, however during November 2003 the worst thing that
+    could possibly happen did happen. Soulfang lost all of the work (9 chapters) due to
+    hard drive problems with no possible way of recovering it. With all work lost, the
+    project was cancelled with an offer to provide tools for anyone else who was willing
+    to work on the project from scratch.
+
+    Focus shifted to other projects for a while until in January 2004 TheXev managed to
+    find a backup of the entire project on his hard drive and the project was resumed
+    once again.
+
+    Things were looking up, however during February/March alerith disappeared from the
+    scene due to real life issues and Soulfang was asking for assistance in translating
+    the second half of Farland Symphony. After working on other projects for a while,
+    the Farland Symphony project was put on hold in May due to not having anyone able to
+    translate the remaining scripts.
+
+    In August, Soulfang decided to try resuming the project in hopes of finding a new
+    translator but to no avail. In December, Soulfang finally decided to call it quits
+    and retired from Revolve Translations which left the Farland Symphony translation
+    project without a leader and effectively placed it on indefinite hiatus. Eventually,
+    TheXev would take over all of Soulfang's duties on the project.
+
+    In 2006, the project started to move again with TakaJun being asked to translate the
+    second half of the script files and getting it done in just a few days. TheXev was
+    beginning to be plagued with real life issues of his own and had no time to continue
+    working on Farland Symphony. With nobody else to take over the project as a whole,
+    things were once again at a standstill.
+
+    Sometime between 2006 and 2007, Setsuna was given the script files to begin an
+    editing pass over the translation. Some progress was made, however Setsuna also
+    became too busy with real life commitments which returned the project to the hiatus
+    it had long suffered for lack of a project lead.
+
+    In September 2007, ArchDemon took over as project manager and had md proofread the
+    scripts. ArchDemon decided to work on other projects while waiting for the script to
+    be proofed which led to him being so heavily involved with other projects that the
+    Farland Symphony translation project was put on the backburner until those other
+    projects as well as his university studies were completed.
+
+    In July 2009, ArchDemon tried to shift his focus back to Farland Symphony once more
+    but came across a word wrapping problem which made text insertion very difficult.
+    After ArchDemon complained about the problem in the mirror moon IRC channel, Kaens
+    made a simple text previewer which allowed him to preview text in two different
+    windows at different string lengths. While this made previewing the text much
+    easier, it was still difficult as the descriptions for all weapons, armor and
+    accessories had to be reworded to wrap perfectly at string lengths of both 36 and 42
+    characters. This horrid task led to ArchDemon having severe motivation issues and he
+    decided to hold off until the holidays at the end of the year.
+
+    During December, ArchDemon inserted all of the scripts that md had proofed - which
+    had to be transferred manually due to half-width ANSI characters somehow being
+    converted to full-width Unicode ones. In January 2010, all 199 item descriptions
+    were finally reworded to wrap perfectly at string lengths of 36 and 42 characters,
+    in understandable English, while still retaining their meanings. After all this was
+    done, the scripts were sent to TakaJun for checking which led to most of the script
+    being retranslated.
+
+    After the script from the first half of the game was reinserted, we decided to have
+    a look at the game to see how well it all came together. It turned out that
+    left-most column of pixels for the first letter of each line was not displaying, so
+    we asked phiber to see what he could do with them. He did an excellent job at fixing
+    the font problem as well as hacking a new executable to work on the English locale,
+    work which was lost back when Soulfang had hard drive problems back in 2003.
+
+    In late February, everything was finally done so ArchDemon packaged everything into
+    the installer which had been lying mostly ready since months before and we began the
+    beta testing phase. After most of the bugs were ironed out, we finally released the
+    translation on April Fool's Day 2010. We'd like to say a special thank you to
+    everyone who was involved in the project from its humble beginnings all the way up
+    to its final release. Good work, everyone!!
+
+<span id="Disclaimer"></span>
+ 3. Önemli Bilgi
+_____________________________
+
+    Bu Türkçe yerelleştirme iyi niyetle yapılmıştır ve kötüye kullanılmayacağına inanılmaktadır.
+    Bu oyunu oynayarak bunu kabul etmiş olursunuz. Oyunun dosyaları sadece yasal bir sürümü artık
+    satışa sunulmadığından (abandonware) burada paylaşılmakta olup hiçbir şekilde korsan
+    içerik teşvik edilmemektedir ve amacı güdülmemektedir. Eğer oyunu satın alabiliyorsanız satın
+    almanız tercih edilir.
+    
+    Bu oyunda kullanılan tüm yerelleştirme araçları CC0 lisansına sahiptir ve istenildiği
+    gibi kullanılabilir. Oyun materyalleri hakkındaki nihai karar TGL ve mirror_moon'a aittir.
+
+    Q: TGL şirketinin adına bu yazılımı kaldırma talebim var / mirror_moon adına bu yerelleştirmeyi kaldırma talebim var
+    A: Lütfen benimle iletişime geçin. İletişim için sosyal medya hesaplarımdan herhangi birini kullanabilirsiniz.
+
+    Bu oyundaki bazı sahneler çocuklar için uygun olmayabilir. Bu oyunu oynayarak
+    sözel ve fiziksel şiddet içeren sahnelerden rahatsız olmayacağınızı kabul etmiş olursunuz.
+
+    Bu yazılım "olduğu gibi" sağlanmaktadır. Bu yazılımı kurarak, Technical Group Laboratory, mirror moon ve Animeliqite'i,
+    bu yazılımın kurulumu veya kullanımı sırasında oluşabilecek herhangi bir olumsuz etkiden veya zarardan sorumlu tutmamayı
+    kabul etmiş olursunuz. Bu çeviri bir hayran ürünüdür. Technical Group Laboratory veya Farland Symphony'nin haklarına sahip
+    herhangi bir kişi, şirket veya kuruluş tarafından onaylanmış veya desteklenmiş değildir. Bu çeviri veya herhangi bir parçası
+    ile ilgili herhangi bir garanti veya teminat verilmemektedir.
+
+<span id="System_Requirements"></span>
+ 4. Sistem Gereksinimleri
+_____________________________
+
+    Oyunun minimum sistem gereksinimleri şunlardır:
+
+        İşletim Sistemi      Windows 95/98/Me/2000
+        İşlemci              Pentium 200MHz (Pentium II 300MHz önerilir)
+        RAM                  64MB (96MB önerilir)
+        Ekran Kartı          640 x 480 x 65536 Renk
+        DirectX              7.0 veya üstü
+        Ses                  DirectSound ile uyumlu herhangi bir cihaz
+   
+   Yeni bilgisayarlarda maalesef bu oyun düzgün çalışmamaktadır. Bu yüzden
+   oyuna ayrıca cnc-ddraw eklentisini kurdum.
+   (https://github.com/FunkyFr3sh/cnc-ddraw/releases/tag/v7.1.0.0)
+
+<span id="Controls"></span>
+ 5. Kontroller
+_____________________________
+
+</pre>
+<table class="controls-table">
+	<colgroup><col style="width: 150px"><col style="width: 150px"><col style="width: 150px"><col style="width: 150px"><col style="width: 150px"></colgroup>
+	<tbody>
+		<tr>
+			<td style="width: 150px; height: 20px; text-align: left"><span class="table-small"><br></span></td>
+
+			<td colspan="4" style="border-top: 2px solid #000000; border-bottom: 1px solid #000000; border-left: 2px solid #000000; border-right: 2px solid #000000; width: 600px; text-align: center; vertical-align: middle"><i><span class="table-text">Fare</span></i></td>
+			</tr>
+		<tr>
+			<td style="height: 19px; text-align: left"><span class="table-small"><br></span></td>
+			<td rowspan="2" style="border-top: 0px solid #000000; border-bottom: 0px solid #000000; border-left: 2px solid #000000; border-right: 1px solid #000000; text-align: center; vertical-align: middle; background-color: #E6E6E6"><b><span class="table-text">Fare hareketi</span></b></td>
+			<td rowspan="2" style="border-top: 0px solid #000000; border-bottom: 0px solid #000000; border-left: 0px solid #000000; border-right: 1px solid #000000; text-align: center; vertical-align: middle; background-color: #E6E6E6"><b><span class="table-text">Sol tık</span></b></td>
+			<td rowspan="2" style="border-top: 0px solid #000000; border-bottom: 0px solid #000000; border-left: 0px solid #000000; border-right: 1px solid #000000; text-align: center; vertical-align: middle; background-color: #E6E6E6"><b><span class="table-text">Sağ tık</span></b></td>
+
+			<td rowspan="2" style="border-top: 0px solid #000000; border-bottom: 0px solid #000000; border-left: 0px solid #000000; border-right: 2px solid #000000; text-align: center; vertical-align: middle"><span class="table-text"><br></span></td>
+		</tr>
+		<tr>
+			<td style="height: 19px; text-align: left"><span class="table-small"><br></span></td>
+			</tr>
+		<tr>
+			<td style="height: 20px; text-align: left"><span class="table-small"><br></span></td>
+			<td colspan="4" style="border-top: 1px solid #000000; border-bottom: 1px solid #000000; border-left: 2px solid #000000; border-right: 2px solid #000000; text-align: center; vertical-align: middle"><i><span class="table-text">Klavye</span></i></td>
+
+			</tr>
+		<tr>
+			<td style="height: 19px; text-align: left"><span class="table-small"><br></span></td>
+			<td rowspan="2" style="border-top: 0px solid #000000; border-bottom: 0px solid #000000; border-left: 2px solid #000000; border-right: 1px solid #000000; text-align: center; vertical-align: middle; background-color: #E6E6E6"><b><span class="table-text">Yön tuşları</span></b></td>
+			<td rowspan="2" style="border-top: 0px solid #000000; border-bottom: 0px solid #000000; border-left: 0px solid #000000; border-right: 1px solid #000000; text-align: center; vertical-align: middle; background-color: #E6E6E6"><b><span class="table-text">Z tuşu</span></b></td>
+			<td rowspan="2" style="border-top: 0px solid #000000; border-bottom: 0px solid #000000; border-left: 0px solid #000000; border-right: 1px solid #000000; text-align: center; vertical-align: middle; background-color: #E6E6E6"><b><span class="table-text">X tuşu</span></b></td>
+			<td rowspan="2" style="border-top: 0px solid #000000; border-bottom: 0px solid #000000; border-left: 0px solid #000000; border-right: 2px solid #000000; text-align: center; vertical-align: middle; background-color: #E6E6E6"><b><span class="table-text">C tuşu</span></b></td>
+
+		</tr>
+		<tr>
+			<td style="height: 19px; text-align: left"><span class="table-small"><br></span></td>
+			</tr>
+		<tr>
+			<td style="height: 20px; text-align: left"><span class="table-small"><br></span></td>
+			<td colspan="4" style="border-top: 1px solid #000000; border-bottom: 1px solid #000000; border-left: 2px solid #000000; border-right: 2px solid #000000; text-align: center; vertical-align: middle"><i><span class="table-text">Oyun kolu</span></i></td>
+			</tr>
+
+		<tr>
+			<td style="height: 19px; text-align: left"><span class="table-small"><br></span></td>
+			<td rowspan="2" style="border-top: 0px solid #000000; border-bottom: 0px solid #000000; border-left: 2px solid #000000; border-right: 1px solid #000000; text-align: center; vertical-align: middle; background-color: #E6E6E6"><b><span class="table-text">Yön kontrolü</span></b></td>
+			<td rowspan="2" style="border-top: 0px solid #000000; border-bottom: 0px solid #000000; border-left: 0px solid #000000; border-right: 1px solid #000000; text-align: center; vertical-align: middle; background-color: #E6E6E6"><b><span class="table-text">A tuşu</span></b></td>
+			<td rowspan="2" style="border-top: 0px solid #000000; border-bottom: 0px solid #000000; border-left: 0px solid #000000; border-right: 1px solid #000000; text-align: center; vertical-align: middle; background-color: #E6E6E6"><b><span class="table-text">B tuşu</span></b></td>
+			<td rowspan="2" style="border-top: 0px solid #000000; border-bottom: 0px solid #000000; border-left: 0px solid #000000; border-right: 2px solid #000000; text-align: center; vertical-align: middle; background-color: #E6E6E6"><b><span class="table-text">C tuşu</span></b></td>
+		</tr>
+
+		<tr>
+			<td style="height: 19px; text-align: left"><span class="table-small"><br></span></td>
+			</tr>
+		<tr>
+			<td rowspan="3" style="border-top: 2px solid #000000; border-bottom: 1px solid #000000; border-left: 2px solid #000000; border-right: 0px solid #000000; height: 56px; text-align: center; vertical-align: middle; background-color: #E6E6E6"><b><span class="table-text">Temel işlem</span></b></td>
+			<td rowspan="3" style="border-top: 2px solid #000000; border-bottom: 1px solid #000000; border-left: 2px solid #000000; border-right: 1px solid #000000; text-align: center; vertical-align: middle"><b><span class="table-text">Hareket</span></b></td>
+			<td rowspan="3" style="border-top: 2px solid #000000; border-bottom: 1px solid #000000; border-left: 0px solid #000000; border-right: 1px solid #000000; text-align: center; vertical-align: middle"><b><span class="table-text">Seç /<br>Metni ilerlet</span></b></td>
+
+			<td rowspan="3" style="border-top: 2px solid #000000; border-bottom: 1px solid #000000; border-left: 0px solid #000000; border-right: 1px solid #000000; text-align: center; vertical-align: middle"><b><span class="table-text">İptal</span></b></td>
+			<td rowspan="3" style="border-top: 2px solid #000000; border-bottom: 1px solid #000000; border-left: 0px solid #000000; border-right: 2px solid #000000; text-align: center; vertical-align: middle"><b><span class="table-text">Kullanılmıyor</span></b></td>
+		</tr>
+		<tr>
+			</tr>
+		<tr>
+			</tr>
+		<tr>
+
+			<td rowspan="3" style="border-top: 0px solid #000000; border-bottom: 1px solid #000000; border-left: 2px solid #000000; border-right: 0px solid #000000; height: 56px; text-align: center; vertical-align: middle; background-color: #E6E6E6"><b><span class="table-text">Dünya haritası /<br>Alan haritası</span></b></td>
+			<td rowspan="3" style="border-top: 0px solid #000000; border-bottom: 1px solid #000000; border-left: 2px solid #000000; border-right: 1px solid #000000; text-align: center; vertical-align: middle"><b><span class="table-text">Karakteri hareket ettir /<br>Menü seçimi</span></b></td>
+			<td rowspan="3" style="border-top: 0px solid #000000; border-bottom: 1px solid #000000; border-left: 0px solid #000000; border-right: 1px solid #000000; text-align: center; vertical-align: middle"><b><span class="table-text">Seç /<br>Metni ilerlet</span></b></td>
+			<td rowspan="3" style="border-top: 0px solid #000000; border-bottom: 1px solid #000000; border-left: 0px solid #000000; border-right: 1px solid #000000; text-align: center; vertical-align: middle"><b><span class="table-text">Menüyü göster</span></b></td>
+			<td rowspan="3" style="border-top: 0px solid #000000; border-bottom: 1px solid #000000; border-left: 0px solid #000000; border-right: 2px solid #000000; text-align: center; vertical-align: middle"><b><span class="table-text">Kullanılmıyor</span></b></td>
+
+		</tr>
+		<tr>
+			</tr>
+		<tr>
+			</tr>
+		<tr>
+			<td rowspan="6" style="border-top: 0px solid #000000; border-bottom: 2px solid #000000; border-left: 2px solid #000000; border-right: 0px solid #000000; height: 112px; text-align: center; vertical-align: middle; background-color: #E6E6E6"><b><span class="table-text">Savaş haritası</span></b></td>
+			<td rowspan="6" style="border-top: 0px solid #000000; border-bottom: 2px solid #000000; border-left: 2px solid #000000; border-right: 1px solid #000000; text-align: center; vertical-align: middle"><b><span class="table-text">İmleci hareket ettir /<br>Menü seçimi</span></b></td>
+
+			<td style="border-top: 0px solid #000000; border-bottom: 0px solid #000000; border-left: 0px solid #000000; border-right: 1px solid #000000; text-align: center; vertical-align: middle"><b><span class="table-text">Aktif karakterde:</span></b></td>
+			<td rowspan="6" style="border-top: 0px solid #000000; border-bottom: 2px solid #000000; border-left: 0px solid #000000; border-right: 1px solid #000000; text-align: center; vertical-align: middle"><b><span class="table-text">İmleci aktif karaktere taşı</span></b></td>
+			<td rowspan="6" style="border-top: 0px solid #000000; border-bottom: 2px solid #000000; border-left: 0px solid #000000; border-right: 2px solid #000000; text-align: center; vertical-align: middle"><b><span class="table-text">İmleci Bekle seçeneğine taşı</span></b></td>
+		</tr>
+		<tr>
+			<td rowspan="2" style="border-top: 0px solid #000000; border-bottom: 1px solid #000000; border-left: 0px solid #000000; border-right: 1px solid #000000; text-align: center; vertical-align: middle"><b><span class="table-text">Savaş eylemi menüsünü göster /<br>Karakteri seç</span></b></td>
+
+			</tr>
+		<tr>
+			</tr>
+		<tr>
+			<td style="border-top: 0px solid #000000; border-bottom: 0px solid #000000; border-left: 0px solid #000000; border-right: 1px solid #000000; text-align: center; vertical-align: middle"><b><span class="table-text">Pasif karakterde:</span></b></td>
+			</tr>
+		<tr>
+			<td rowspan="2" style="border-top: 0px solid #000000; border-bottom: 2px solid #000000; border-left: 0px solid #000000; border-right: 1px solid #000000; text-align: center; vertical-align: middle"><b><span class="table-text">Karakterin hareket edebileceği alanı göster</span></b></td>
+
+			</tr>
+		<tr>
+			</tr>
+	</tbody>
+</table>
+<pre>
+<span id="Additional_Controls"></span>
+    Ek kontroller
+    ___________________
+
+    Boşluk tuşu:                 Metni ilerlet
+    Boşluk tuşunu basılı tut:    Metni hızlandır
+    Sol fare tuşunu basılı tut:  Metni hızlandır
+    Shift:                       Metni atla
+    Control:                     Metin penceresini gizle
+    Escape:                      İptal
+
+<span id="Contact_Information"></span>
+ 6. İletişim Bilgileri
+_____________________________
+
+    Eğer bu sürümle ilgili sorunlar yaşıyorsanız veya herhangi bir hata veya
+    bug bulursanız benimle iletişime geçebilirsiniz ve ben de düzeltmeye
+    çalışacağım. Lütfen çeviriyle ilgili olarak Technical Group Laboratory ile iletişime
+    geçmeyin. Sorularınızı ve/veya yorumlarınızı doğrudan bana yönlendirin.
+    
+   Not: İnaktif olan bağlantılar çalışmamaktadır fakat arşivde tutmak amacıyla yine de aşağıda verilmiştir.
+
+    Animeliqite Websitesi
+        <a href="https://animeliqite.github.io/" target="_blank">https://animeliqite.github.io/</a>
+    
+    mirror moon Websitesi
+        <a href="http://mirrormoon.org/" target="_blank">http://mirrormoon.org/</a>
+    
+    mirror moon Çeviri Forumu (İnaktif)
+        <a href="http://forums.mirrormoon.org/" target="_blank">http://forums.mirrormoon.org/</a>
+    
+    mirror moon IRC Kanalı (İnaktif)
+        #mirrormoon @ irc.irchighway.net
+        <a href="irc://irc.irchighway.net/#mirrormoon">irc://irc.irchighway.net/#mirrormoon</a>
+
+    Technical Group Laboratory Websitesi (İnaktif)
+        <a href="http://www.play.tgl.jp/" target="_blank">http://www.play.tgl.jp/</a>
+
+<span id="Revision_History"></span>
+ 7. Revizyon Geçmişi
+
+ TÜRKÇE SÜRÜMÜ
+_____________________________
+    1.0 Farland Symphony - İlk genel sürüm
+         ***Win32: Farland Symphony.exe
+         ***Yayımlanma tarihi: Aralık 2026
+
+ İNGİLİZCE SÜRÜMÜ
+_____________________________
+
+    1.22 Farland Symphony - Detay sürümü MK II
+         - Grafikler
+           * Kaydet/yükle resmini doğru bölüm adlarını içerecek şekilde güncelledi.
+           * Bölüm resimlerinin ortalanmasını ayarladı.
+         - Kurulum Sihirbazı
+           * Yanlış disk alanı tespiti nedeniyle, birden fazla nokta içeren klasör yolundan çalıştırıldığında Windows 9x sistemleri için uyarı mesajı eklendi.
+           * Denetim Masası'ndan kaldırıldığında kaldırma simgesi eklendi.
+         ***Win32: Farland_Symphony_English_v1.22_[mirror_moon].exe
+         ***Yayımlanma tarihi: 2011-02-25
+
+    1.21 Farland Symphony - DNF sürümü
+         - Kurulum Sihirbazı
+           * Kurulum sırasında diskleri kontrol ederken çökmesine neden olan hatayı düzeltti.
+           * Sürüm tespitindeki küçük hatayı düzeltti.
+         ***Win32: Farland_Symphony_English_v1.21_[mirror_moon].exe
+         ***Yayımlanma tarihi: 2011-02-21
+
+    1.2  Farland Symphony - Detay sürümü
+         - Çalıştırılabilir Dosyalar
+           * Simgeleri düzeltti.
+         - Grafikler
+           * Başlık ekranını güncelledi.
+         - Beni Oku Bölümü
+           * Bazı bölümleri yeniden yazdı ve yazım hatalarını düzeltti.
+         - Kurulum Sihirbazı
+           * Bazı hataları düzeltti ve kodu güncelledi.
+         ***Win32: Farland_Symphony_English_v1.2_[mirror_moon].exe
+         ***Yayımlanma tarihi: 2011-02-19
+
+    1.1  Farland Symphony - Bakım sürümü
+         - Çalıştırılabilir Dosyalar
+           * Pencere modundaki uyarı mesajını değiştirdi.
+         - Script
+           * Bazı dilbilgisi ve noktalama hatalarını düzeltti.
+         - Beni Oku Bölümü
+           * HTML'ye dönüştürüldü.
+           + SSS bölümüne ek bilgiler eklendi.
+           * Kontroller bölümü düzeltildi ve güncellendi.
+           * v1.0 sürüm dosya adı düzeltildi.
+         - Kurulum Sihirbazı
+           + Hoş geldiniz ekranı güncellendi.
+           * Bazı bilgisayarlarda OP filmi takılma hatası düzeltildi (Teşekkürler WingZero!).
+         ***Win32: Farland_Symphony_English_v1.1_[mirror_moon].exe
+         ***Yayımlanma tarihi: 2010-05-06
+
+    1.0  Farland Symphony - İlk genel sürüm
+         ***Win32: Farland_Symphony_English_v1.0_[mirror_moon].exe
+         ***Yayımlanma tarihi: 2010-04-01
+
+<span id="Staff_Credits"></span>
+ 8. Emeği Geçenler (mirror_moon ekibi)
+_____________________________
+
+
+                Proje Lideri
+                   ArchDemon
+
+                Çeviri
+                   TakaJun
+
+                Script Düzenleme
+                   TakaJun
+                   ArchDemon
+                   md
+
+                Grafik Düzenleme
+                   Daichi
+
+                Hacking (Modlama)
+                   ArchDemon
+                   phiber
+
+                Yayın Mühendisliği
+                   ArchDemon
+
+                Araç Programlama
+                   CyberWarriorX
+                   SupernaturalDream
+                   Kaens
+
+                Beta Testi
+                   ArchDemon
+                   TakaJun
+                   Danj
+                   Yuta
+                   Setsuna
+                   Gillian_Seed
+                   Balcerzak
+                   Graus
+                   TRA
+
+                Eski Proje Liderleri
+                   Soulfang
+                   alerith
+                   TheXev
+
+                Özel Teşekkürler
+                   Message
+                   TheXev
+
+<span id="FAQ"></span>
+ 9. SSS
+_____________________________
+<span id="Known_Issues"></span>
+    Bilinen Sorunlar
+    ____________
+
+    Q: Neden pencere modunda oyun başlatıldıktan sonra kapanıyor?
+    A: Farland Symphony, 65536 renk (16-bit) destekleyen bir video kartı gerektirir.
+       Uygulamaya sağ tıklayarak Özellikler bölümüne gelin ve Uyumluluk sekmesinden renk
+       derinliğini 16-bit olarak ayarlayın.
+
+    Q: Karakterler konuşmayı bitirdikten sonra ses neden kısa bir süre bozuluyor?
+    A: Bu, Windows 98/Me'den daha yeni işletim sistemlerinde meydana gelen bir oyun hatasıdır.
+       Bu durumun meydana gelme olasılığını en aza indirmek için "Windows 98 / Windows Me" veya
+       "Windows 95" uyumluluk modunu kullanabilirsiniz. Bu hata oyunu etkilemez.
+    
+    Q: Oyun açılış videosu neden oynatılmıyor ve oyun neden takılıyor?
+    A: Farland Symphony, video oynatımı için Video For Windows kullanır.
+       Eğer ffdshow yüklediyseniz, bu Video For Windows codeclerini geçersiz kılabilir
+       ve bu da bazı oyunların video oynatımı sırasında takılmasına neden olabilir.
+
+       Bu problem, yükleyici aracılığıyla otomatik olarak veya aşağıdaki adımları izleyerek
+       manuel olarak çözülebilir.
+
+           1. Yükleyici aracılığıyla otomatik çözüm uygulanmadıysa, ffdshow veya CCCP ayarlarını
+              kontrol edin.
+       
+           2. Video ve ses kodeklerinin doğru şekilde yapılandırıldığından emin olun.
+
+           3. Gerekirse, ffdshow veya CCCP'yi kaldırarak Video For Windows kodeklerini varsayılan
+              hale getirin.
+           
+           4. "Audio decoder configuration" ile adım 1-3'ü tekrarlayın.
+       
+       Eğer açılış videosu hala oynatılmıyorsa, "Windows 95" veya "Windows 98 / Windows Me"
+       uyumluluğunun Windows Vista ve üzeri sürümlerde "Tüm Kullanıcılar" için etkin olmadığından
+       emin olun.
+
+       Ayrıca, Farland Symphony ile aynı anda video veya ses kodeklerini kullanan diğer programların
+       çalışmadığından emin olun. Bu tür programların aynı anda çalıştırılması, hem bu programların
+       hem de Farland Symphony'nin video veya ses oynatımı sırasında takılmasına veya çökmesine
+       neden olabilir.
+    
+    Q: Neden küçültme, büyütme ve kapatma düğmeleri tam ekran modundayken görünüyor veya yanıp sönüyor?
+    A: Bu, kullanıcının ALT+TAB tuşları, Windows tuşu veya başka bir yöntemle başka bir pencereye geçip
+       ardından Farland Symphony penceresine geri dönmesi durumunda meydana gelen bir hatadır. Bu sorun,
+       tam ekran modundayken başka bir pencereye geçmemek veya oyunu pencere modunda çalıştırmak suretiyle
+       önlenebilir.
+
+    Q: Kayıt dosyalarım nerede bulunuyor?
+    A: Kayıt dosyaları, oyun dosyalarının olduğu dizinde .sav uzantılı dosyalar olarak bulunur.
+
+    Q: Yazı yazma hızını değiştirmek için herhangi bir ayar var mı?
+    A: Hayır, ancak bir sonraki paragafa geçerken sol fare düğmesini veya boşluk tuşunu basılı
+       tutarak yazı gösterim hızını iki katına çıkarabilirsiniz. Bu işlem oyunun bir sonraki
+       paragafa atlamasına neden olmaz.
+
+    Q: Oyun neden birdenbire çöküyor?
+    A: Bu sorun genellikle 7, 17 ve Final bölümlerde meydana gelmektedir. Düşmanların
+       dalga halinde geldiği savaşlarda da oyun aniden çökebilir. Bunun nihai bir çözümü
+       maalesef mümkün değildir, fakat oyunu yeniden başlatmak bu sorunu çözebilir. Ayrıca
+       Fsym-tr.exe yerine Fsym-e.exe uygulamasını çalıştırmayı deneyebilirsiniz.
+   
+    Q: Savaş sahnelerinde yürünebilir olarak vurgulanan alanlar neden yürünebilir değil?
+    A: Bu, oyunun bazı alanlarında meydana gelen bir hata nedeniyle oluşur. Bazı karakterler
+       bu alanların üzerinden atlayabilir veya uçabilir ve diğer taraftaki yürünebilir alanlara
+       ulaşabilir. Ayrıca, arazinin türüne bağlı olarak bu alanlarda belirli Öz türlerine
+       odaklanabilirsiniz.
+
+<span id="Unresolvable_Issues"></span>
+    Çözülmesi Mümkün Olmayan Sorunlar
+    ___________________
+
+     - Eğer Farland Symphony uygulaması, başka bir uygulama görüntülenirken arka
+       planda çalışıyorsa oyundaki imleç savaş sahnelerinde başka bir karaktere
+       odaklanıldığında ekranın farklı alanlarına sıçrayabilir.
+
+     - Bir karakteri iyileştirdikten sonra, durum bozukluğu simgesi savaşın sonuna kadar
+       ekranda kalabilir.
+   
+     - Silah ve zırh yuvalarına aksesuarlar takılabilir ve zırh, görünmez bir listeden silah
+       yuvasına takılabilir.
+
+     - Halt Kılıcı tekniği kullanılabilir fakat sadece iki Beyaz Öze ve 25HP'nin üzerinde olduğu
+       vurgulanmayabilir.
+
+     - Dalgalar halinde düşmanların geldiği savaşlarda (özellikle final bölümünde) oyun aniden çökebilir.
+       Bu durumda Fsym-e.exe uygulamasını çalıştırarak oyunu oynamak bu sorunu çözebilir.
+
+     - Bazı bölümlerde oyun beklenmedik şekilde çökebilir.
+       Bu durumla oyunu yeniden başlatmanız gerekebilir.
+
+<span id="Game_Tips_and_Information"></span>
+    Oyun İpuçları ve Bilgiler
+    _________________________
+
+    Q: Karakterimin istediğim Özlere odaklanmasını nasıl sağlarım?
+    A: Bir karakterin belirli türdeki bir Öze odaklanması için karakterin o Öze
+       uygun bir araziye doğru bakması gerekir. Örnek olarak bir karakterin Sarı
+       Öze sahip olması için sarı renkteki bir araziye doğru bakması gerekir.
+       Oyunu oynadıkça farklı arazi türlerini keşfedeceksiniz.
+    
+    Q: Karakterlerimin seviyesini yükseltmek istiyorum. Rastgele savaşlar var mı?
+    A: Hikayeye özel savaşlar dışında rastgele savaşlar da mevcuttur. Bunun için
+       Dünya Haritası'nda hikayenin olduğu alana doğru gitmektense başka noktalara
+       hareket edin. Belirli bir olasılıkla karakterin üzerinde küçük bir baloncuk
+       işareti belirecektir. Evet'e bastığınız an rastgele savaş başlayacaktır.
+    
+    Q: Karakterlerimin seviyesini hızlıca yükseltmenin başka kolay yolları var mı?
+    A: Savaşta sadece eşya veya büyü kullanarak karakakterlerinizin seviyesini
+       yükseltebilirsiniz. Karakter sürekli olarak bir Öze odaklanırsa ve büyü kullanırsa,
+       zamanla seviyesi de yükselecektir.
+    
+    Q: Bazı birebir savaşlar çok zor ve bölümün başında yer alıyor. Nasıl savaşı kazanabilirim?
+    A: Bazen karakterlerinizin belirli bir seviyeye ulaşması gerekir. Önceki bir kayda dönüp
+       seviyenizi yükselterek savaşa hazırlanın.
+   
+    Q: İlk bölümdeki domuz savaşı çok zor. Kazanmanın bir yolu var mı?
+    A: Domuzlara yaklaşmadan önce karakterleriniz Yeşil Öz'e en az 5 kez odaklansın.
+       Bu sayede büyüyle domuzları tekte vurabilir ve karakterlerin canlarını yükseltebilirsiniz.
+       Ayrıca savaşı kaybettikten sonra tüm ara sahneleri tekrar deneyimlememek için Av Sahası'na
+       gitmeden hemen önce Dünya Haritası menüsünde fare ile sağ tık yapıp oyunu kaydedin.
+   
+    Q: Okyanustaki savaş çok zor. Kazanmanın bir yolu var mı?
+    A: Firrus'u Sarı Öz'e odaklatın ve ardından Wilos büyüsünü kendisine kullanın. Sonra
+       herkesin yanından uçarak sağa doğru ilerlerken Escargon'un büyü kullanmasını
+       engellemek için Wilus büyüsünü Escargon'a karşı kullanın. Sadece bir karakterin
+       okyanusu geçmesi savaşı kazanmak için yeterlidir.
+    
+    Q: Fakat Wilus büyüm yok.
+    A: Firrus'un seviyesinin en az 9 olduğundan emin olun.
+
+    Q: Omake yaması nedir?
+    A: Omake yaması, oyuna ekstra özellikler ekleyen bir yamadır. Bu yama bu yerelleştirmeye
+       zaten dahil edildiği için indirip kurmanız gerekmez.
+    
+    Q: Omake yaması ile ilgili şifre neden kaldırıldı?
+    A: Bu görsel, Japon Omake yamasına erişim sağlamak için bir şifre ve web adresi içeriyordu.
+       Farland Symphony'nin Türkçe yerelleştirmesinde Omake yaması zaten dahil olduğu için,
+       kafa karışıklığını önlemek amacıyla bu metin kaldırıldı.
+
+    Q: Farland Symphony ~Encore~ nedir?
+    A: Farland Symphony ~Encore~, oyunun yeniden yayınlanmış bir versiyonudur ve düzenlenmiş bir müzik
+       albümü içerir. Bu albüm, orijinal sürümdeki 22050Hz yerine 44100Hz'de kaydedilmiştir. Paket,
+       Farland Symphony ~Encore~ DVD'si, orijinal Farland Symphony CD'si ve Farland Symphony Düzenlenmiş
+       Müzik Albümü CD'sini içerir. TÜrkçe yerelleştirmesi, Farland Symphony'nin her iki versiyonu ile uyumludur.
+
+    Q: Oyunu bitirdikten sonra neden kaydedebiliyorum?
+    A: Bu özellik, önceki oyundan tüm para, eşya, silah ve zırh ile yeni bir oyuna başlamanızı sağlar
+    ve ilk oynayışınızda erişemediğiniz yeni alanlara girebilir ve yeni şeyler bulabilirsiniz.
+
+</pre>
+</div>
+</body>
+</html>

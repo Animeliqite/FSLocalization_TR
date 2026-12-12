@@ -32,7 +32,7 @@
     "offset": 992,
     "max_length": 55,
     "original": "Crunchy and nutritious.                     Heals 40HP.",
-    "translation": "Kıtır kıtır ve besleyici. 40CN yeniler."
+    "translation": "Kıtır ve besleyici. 40CN yeniler."
   },
   {
     "id": 6,
@@ -46,7 +46,7 @@
     "offset": 1408,
     "max_length": 56,
     "original": "Condensed herb extract.                     Heals 100HP.",
-    "translation": "Yoğunlaştırılmış bitki özü. 100CN yeniler."
+    "translation": "Bitki özü. 100CN yeniler."
   },
   {
     "id": 8,
@@ -60,7 +60,7 @@
     "offset": 1824,
     "max_length": 57,
     "original": "Condensed herb sprout extract.              Heals all HP.",
-    "translation": "Yoğunlaştırılmış bitki filizi özü. Tüm CANı yeniler."
+    "translation": "Bitki filizi özü. Tüm CANı yeniler."
   },
   {
     "id": 10,
@@ -74,7 +74,7 @@
     "offset": 2240,
     "max_length": 109,
     "original": "Medicine made from dust on a fairy's      wings.                                      Heals 60HP to everyone.",
-    "translation": "Bir perinin kanatlarındaki tozdan yapılan bir ilaç."
+    "translation": "Perinin tozu. Herkese 60CN yeniler."
   },
   {
     "id": 12,
@@ -88,7 +88,7 @@
     "offset": 2656,
     "max_length": 110,
     "original": "Special medicine made from a fairy's      tears.                                      Heals 100HP to everyone.",
-    "translation": "Bir perinin gözyaşlarından yapılan bir ilaç."
+    "translation": "Peri gözyaşı. Herkese 100CN yeniler."
   },
   {
     "id": 14,
@@ -102,7 +102,7 @@
     "offset": 3072,
     "max_length": 112,
     "original": "Medicine made from sacred tree that has   the divine protection of Silvaridae.        Heals all HP for everyone.",
-    "translation": "Silvaridae tarafından ilahi korumaya sahip kutsal ağaçtan yapılan bir ilaç."
+    "translation": "Herkesin tüm CANını yeniler."
   },
   {
     "id": 16,
@@ -116,7 +116,7 @@
     "offset": 3488,
     "max_length": 57,
     "original": "Neutralizes poison, but very bitter...      Cures Poison.",
-    "translation": "Zehri yok eder, fakat çok acıdır... Zehri yok eder."
+    "translation": "Zehri yok eder ama çok acıdır."
   },
   {
     "id": 18,
@@ -130,7 +130,7 @@
     "offset": 3904,
     "max_length": 99,
     "original": "Causes the body to become raging hot when eaten, thawing a frozen body instantly.     Cures Frozen.",
-    "translation": "Yenildiğinde bedeni aşırı sıcak yapar ve donmayı çözer. Donmayı yok eder."
+    "translation": "Aşırı sıcak. Donmayı yok eder."
   },
   {
     "id": 20,
@@ -144,7 +144,7 @@
     "offset": 4320,
     "max_length": 97,
     "original": "A great herb that can heal burns          instantly.                                  Cures Burn.",
-    "translation": "Yanmaları aniden iyileştirebilen mükemmel bir bitki. Yanmayı iyileştirir."
+    "translation": "Yanmayı aniden iyileştirir."
   },
   {
     "id": 22,
@@ -158,7 +158,7 @@
     "offset": 4736,
     "max_length": 60,
     "original": "Confusion goes away when hit by this.       Cures Confusion.",
-    "translation": "Kullanıldığında kafa karışıklığı gider. Kafa Karışıklığını iyileştirir."
+    "translation": "Kafa karışıklığını iyileştirir."
   },
   {
     "id": 24,
@@ -172,7 +172,7 @@
     "offset": 5152,
     "max_length": 100,
     "original": "Shouting cannot be resisted while holding this.                                       Cures Silence.",
-    "translation": "Bunu tutarken bağırmamak imkansızdır. Sessizliği iyileştirir."
+    "translation": "Sessizliği iyileştirir."
   },
   {
     "id": 26,
@@ -186,7 +186,7 @@
     "offset": 5568,
     "max_length": 56,
     "original": "Powder that wakes anybody up.               Cures Sleep.",
-    "translation": "Herkesi uyandıran bir toz. Uykuyu iyileştirir."
+    "translation": "Uyandıran toz. Uykuyu iyileştirir."
   },
   {
     "id": 28,
@@ -200,7 +200,7 @@
     "offset": 5984,
     "max_length": 100,
     "original": "A charm with a spell to cure petrificationwritten on it.                              Cures Petrify.",
-    "translation": "Üzerine taşlaşmayı yok eden bir büyü yazılmış tılsım."
+    "translation": "Taşlaşmayı yok eden tılsım."
   },
   {
     "id": 30,
@@ -221,7 +221,7 @@
     "offset": 6816,
     "max_length": 126,
     "original": "A flower that heals all HP and cures any  status ailments.                            Cures all status ailments: heals all HP.",
-    "translation": "Tüm CANı yenileyen ve durum rahatsızlıklarını iyileştiren bir çiçek."
+    "translation": "Tüm CANı ve durumları iyileştirir."
   },
   {
     "id": 33,
@@ -235,7 +235,7 @@
     "offset": 7232,
     "max_length": 112,
     "original": "Extracts all toxins when the petals are   boiled and drank.                           Cures all status ailments.",
-    "translation": "Taç yaprakları kaynatılıp içildiği zaman tüm toksinleri çıkarır."
+    "translation": "Tüm durumları iyileştirir."
   },
   {
     "id": 35,
@@ -249,7 +249,7 @@
     "offset": 7648,
     "max_length": 118,
     "original": "Medicine that mainly consists of purified ammonia.                                    Cures unconsciousness with 1 HP.",
-    "translation": "Çoğunlukla saflaştırılmış amonyaktan oluşan bir ilaç."
+    "translation": "Baygınlığı 1 CANla iyileştirir."
   },
   {
     "id": 37,
@@ -263,7 +263,7 @@
     "offset": 8064,
     "max_length": 81,
     "original": "Feathers that fell from an angel's wing.  Cures unconsciousness and heals all HP.",
-    "translation": "Bir meleğin kanadından düşen bir tüy. Baygınlığı iyileştirir ve tüm CANları yükseltir."
+    "translation": "Baygınlığı ve tüm CANı iyileştirir."
   },
   {
     "id": 39,
@@ -354,7 +354,7 @@
     "offset": 13056,
     "max_length": 60,
     "original": "A wooden flask to keep water in.            Gain 10 blue EP.",
-    "translation": "İçinde su tutmak için yapılmış bir tahta şişe. 10 mavi EP kazan."
+    "translation": "Tahta şişe. 10 mavi EP kazan."
   },
   {
     "id": 52,
@@ -368,7 +368,7 @@
     "offset": 13472,
     "max_length": 59,
     "original": "A wooden bottle with oil in it.             Gain 10 Red EP.",
-    "translation": "İçinde yağ bulunan bir tahta şişe. 10 kırmızı EP kazan."
+    "translation": "Tahta şişe. 10 kırmızı EP kazan."
   },
   {
     "id": 54,
@@ -382,7 +382,7 @@
     "offset": 13888,
     "max_length": 104,
     "original": "A whistle made of sand that breaks after  one blow.                                   Gain 10 Yellow EP.",
-    "translation": "Bir üflemeden sonra kırılan kumdan yapılmış bir düdük. 10 sarı EP kazan."
+    "translation": "Kum düdük. 10 sarı EP kazan."
   },
   {
     "id": 56,
@@ -396,7 +396,7 @@
     "offset": 14304,
     "max_length": 61,
     "original": "A parasite that dwells in a sacred tree.    Gain 10 Green EP.",
-    "translation": "Kutsal bir ağaçta yaşayan bir parazit. 10 yeşil EP kazan."
+    "translation": "Parazit. 10 yeşil EP kazan."
   },
   {
     "id": 58,
@@ -410,7 +410,7 @@
     "offset": 14720,
     "max_length": 59,
     "original": "A jewel with red essence.                   Gain 30 Red EP.",
-    "translation": "Kırmızı özü olan bir mücevher. 30 kırmızı EP kazan."
+    "translation": "Mücevher. 30 kırmızı EP kazan."
   },
   {
     "id": 60,
@@ -424,7 +424,7 @@
     "offset": 15136,
     "max_length": 60,
     "original": "A jewel with blue essence.                  Gain 30 Blue EP.",
-    "translation": "Mavi özü olan bir mücevher. 30 mavi EP kazan."
+    "translation": "Mücevher. 30 mavi EP kazan."
   },
   {
     "id": 62,
@@ -438,7 +438,7 @@
     "offset": 15552,
     "max_length": 62,
     "original": "A jewel with yellow essence.                Gain 30 Yellow EP.",
-    "translation": "Sarı özü olan bir mücevher. 30 sarı EP kazan."
+    "translation": "Mücevher. 30 sarı EP kazan."
   },
   {
     "id": 64,
@@ -452,7 +452,7 @@
     "offset": 15968,
     "max_length": 61,
     "original": "A jewel with green essence.                 Gain 30 Green EP.",
-    "translation": "Yeşil özü olan bir mücevher. 30 yeşil EP kazan."
+    "translation": "Mücevher. 30 yeşil EP kazan."
   },
   {
     "id": 66,
@@ -466,7 +466,7 @@
     "offset": 16384,
     "max_length": 72,
     "original": "A jewel with all essences.                  Gain 30 EP for all essences.",
-    "translation": "Tüm özlere sahip bir mücevher. Tüm özler için 30 EP kazan."
+    "translation": "Tüm özler için 30 EP kazan."
   },
   {
     "id": 68,
@@ -697,7 +697,7 @@
     "offset": 27616,
     "max_length": 84,
     "original": "Can be wielded one or two-handed. A sword preferred by soldiers for its ease of use.",
-    "translation": "Bir veya iki elle tutulabilir. Kullanım kolaylığından dolayı askerler tarafından tercih edilen bir kılıç."
+    "translation": "Bir veya iki elle kullanılır."
   },
   {
     "id": 101,
@@ -739,7 +739,7 @@
     "offset": 28864,
     "max_length": 63,
     "original": "Engraved with lightning patterns. A sword that increases speed.",
-    "translation": "Yıldırım desenleriyle işlenmiş. Hızı artıran bir kılıç."
+    "translation": "Hızı artıran bir kılıç."
   },
   {
     "id": 107,
@@ -753,7 +753,7 @@
     "offset": 29280,
     "max_length": 57,
     "original": "A sword with a wing ornament on it. Gives increased move.",
-    "translation": "Üzerinde kanat süsü olan bir kılıç. Hareketi artırır."
+    "translation": "Hareketi artıran bir kılıç."
   },
   {
     "id": 109,
@@ -767,7 +767,7 @@
     "offset": 29696,
     "max_length": 60,
     "original": "A sword created from quality steel. Gives increased defense.",
-    "translation": "Kaliteli çelikten yapılmış bir kılıç. Savunmayı artırır."
+    "translation": "Savunmayı artıran bir kılıç."
   },
   {
     "id": 111,
@@ -781,7 +781,7 @@
     "offset": 30112,
     "max_length": 36,
     "original": "A sword with a blue, ice-like blade.",
-    "translation": "Mavi, buz gibi bir bıçağa sahip kılıç."
+    "translation": "Buz mavisi bıçaklı kılıç."
   },
   {
     "id": 113,
@@ -795,7 +795,7 @@
     "offset": 30528,
     "max_length": 66,
     "original": "A legendary soldier is said to have owned this black-bladed sword.",
-    "translation": "Efsanevi bir askerin bu siyah bıçaklı kılıca sahip olduğu söylenir."
+    "translation": "Siyah bıçaklı efsanevi kılıç."
   },
   {
     "id": 115,
@@ -809,7 +809,7 @@
     "offset": 30944,
     "max_length": 58,
     "original": "A mysterious sword that possesses a blade made of crystal.",
-    "translation": "Bıçağı kristalden yapılmış gizemli bir kılıç."
+    "translation": "Kristal bıçaklı gizemli kılıç."
   },
   {
     "id": 117,
@@ -823,7 +823,7 @@
     "offset": 31360,
     "max_length": 77,
     "original": "A golden sword rumored to have been found in a dragon's lair. Increases luck.",
-    "translation": "Ejderha yuvasında bulunduğu söylenen altın bir kılıç. Şansı artırır."
+    "translation": "Şansı artıran altın kılıç."
   },
   {
     "id": 119,
@@ -851,7 +851,7 @@
     "offset": 32192,
     "max_length": 92,
     "original": "A cursed sword which brings ruin to those who possess it. Raises attack and reduces defense.",
-    "translation": "Sahip olanlara felaket getiren lanetli bir kılıç. Saldırıyı artırır ve savunmayı azaltır."
+    "translation": "Saldırı artar, savunma azalır."
   },
   {
     "id": 123,
@@ -865,7 +865,7 @@
     "offset": 32608,
     "max_length": 78,
     "original": "The crystallization of all Essences aside from black produced this holy sword.",
-    "translation": "Siyah dışındaki tüm Özlerin kristalleşmesiyle oluşan bu kutsal kılıç."
+    "translation": "Kristalleşmiş kutsal kılıç."
   },
   {
     "id": 125,
@@ -893,7 +893,7 @@
     "offset": 33856,
     "max_length": 28,
     "original": "Given as a sign of maturity.",
-    "translation": "Olgunluğun bir işareti olarak verilir."
+    "translation": "Olgunluğun işareti olarak verilir."
   },
   {
     "id": 129,
@@ -907,7 +907,7 @@
     "offset": 34272,
     "max_length": 56,
     "original": "Contains green essence and enhances green magic effects.",
-    "translation": "Yeşil öz içerir ve yeşil büyü etkilerini artırır."
+    "translation": "Yeşil büyü etkilerini artırır."
   },
   {
     "id": 131,
@@ -935,7 +935,7 @@
     "offset": 35104,
     "max_length": 42,
     "original": "Uses heavy ebony to increase attack power.",
-    "translation": "Saldırı gücünü artırmak için ağır abanoz kullanır."
+    "translation": "Abanozla saldırı gücü artar."
   },
   {
     "id": 135,
@@ -977,7 +977,7 @@
     "offset": 36352,
     "max_length": 34,
     "original": "Can make plants grow a bit faster.",
-    "translation": "Bitkilerin biraz daha hızlı büyümesini sağlar."
+    "translation": "Bitkileri hızlı büyütür."
   },
   {
     "id": 141,
@@ -1005,7 +1005,7 @@
     "offset": 37184,
     "max_length": 52,
     "original": "Can be wielded as a mace due to its hard, heavy tip.",
-    "translation": "Sert ve ağır ucundan dolayı topuz olarak da kullanılabilir."
+    "translation": "Topuz olarak da kullanılabilir."
   },
   {
     "id": 145,
@@ -1019,7 +1019,7 @@
     "offset": 37600,
     "max_length": 66,
     "original": "Has high attack power. A staff said to be able to split the earth.",
-    "translation": "Yüksek saldırı gücüne sahiptir. Yeri yarabileceği söylenen bir asa."
+    "translation": "Yüksek saldırı gücü. Yeri yarar."
   },
   {
     "id": 147,
@@ -1061,7 +1061,7 @@
     "offset": 38848,
     "max_length": 60,
     "original": "Ancient letters are carved into it. Gives increased defense.",
-    "translation": "Üzerine eski harfler kazınmıştır. Savunmayı artırır."
+    "translation": "Eski harfler kazılı. Savunma artar."
   },
   {
     "id": 153,
@@ -1075,7 +1075,7 @@
     "offset": 39264,
     "max_length": 57,
     "original": "A sage's staff. Increases the magic power of the wielder.",
-    "translation": "Bir bilgenin asası. Kullanıcının büyü gücünü artırır."
+    "translation": "Bilge asası. Büyü gücünü artırır."
   },
   {
     "id": 155,
@@ -1089,7 +1089,7 @@
     "offset": 39680,
     "max_length": 122,
     "original": "Made from Silvaridae's sacred tree. Gives the user increased resistance against all essences plus increases magical power.",
-    "translation": "Silvaridae'nin kutsal ağacından yapılmıştır. Kullanıcıya tüm özlere karşı artan direnç ve büyü gücü sağlar."
+    "translation": "Tüm özlere direnç, büyü gücü artar."
   },
   {
     "id": 157,
@@ -1138,7 +1138,7 @@
     "offset": 42176,
     "max_length": 36,
     "original": "Used to cut down weeds and branches.",
-    "translation": "Yabani otları ve dalları kesmek için kullanılır."
+    "translation": "Ot ve dal kesmek için kullanılır."
   },
   {
     "id": 164,
@@ -1166,7 +1166,7 @@
     "offset": 43008,
     "max_length": 34,
     "original": "A well-balanced, double-edged axe.",
-    "translation": "İyi dengelenmiş, çift taraflı bir balta."
+    "translation": "İyi dengeli, çift taraflı balta."
   },
   {
     "id": 168,
@@ -1208,7 +1208,7 @@
     "offset": 44256,
     "max_length": 42,
     "original": "Said to generate blades of air when swung.",
-    "translation": "Savrulduğunda hava bıçakları ürettiği söylenir."
+    "translation": "Savrulunca hava bıçakları üretir."
   },
   {
     "id": 174,
@@ -1236,7 +1236,7 @@
     "offset": 45088,
     "max_length": 71,
     "original": "Easy to handle even during a melee. Has a long handle. Increases speed.",
-    "translation": "Yakın dövüş sırasında bile kullanımı kolay. Uzun saplıdır. Hızı artırır."
+    "translation": "Uzun saplı, kolay. Hızı artırır."
   },
   {
     "id": 178,
@@ -1250,7 +1250,7 @@
     "offset": 45504,
     "max_length": 84,
     "original": "An axe with the power of the earth. Gives a small increase in yellow EB and defense.",
-    "translation": "Dünyanın gücüne sahip bir balta. Sarı EB ve savunmada küçük bir artış sağlar."
+    "translation": "Sarı EP ve savunmayı biraz artırır."
   },
   {
     "id": 180,
@@ -1278,7 +1278,7 @@
     "offset": 46336,
     "max_length": 51,
     "original": "A functional pole axe complete with spear and claw.",
-    "translation": "Mızrak ve pençe ile tamamlanmış işlevsel bir mızrak baltası."
+    "translation": "İşlevsel bir mızrak baltası."
   },
   {
     "id": 184,
@@ -1292,7 +1292,7 @@
     "offset": 46752,
     "max_length": 61,
     "original": "An axe powerful enough to crush the skull even with a helmet.",
-    "translation": "Kask takılı olsa bile kafatasını ezebilecek kadar güçlü bir balta."
+    "translation": "Kaskı bile ezecek güçte bir balta."
   },
   {
     "id": 186,
@@ -1306,7 +1306,7 @@
     "offset": 47168,
     "max_length": 68,
     "original": "Able to be swung around like a whirlwind. Blessed by the god Terrae.",
-    "translation": "Kasırga gibi savrulabilir. Terrae tanrısı tarafından kutsanmıştır."
+    "translation": "Kasırga gibi savrulur. Terrae."
   },
   {
     "id": 188,
@@ -1320,7 +1320,7 @@
     "offset": 47584,
     "max_length": 42,
     "original": "An axe that has a slender, crescent blade.",
-    "translation": "İnce, hilal şeklinde bir bıçağa sahip bir balta."
+    "translation": "İnce, hilal bıçaklı bir balta."
   },
   {
     "id": 190,
@@ -1334,7 +1334,7 @@
     "offset": 48000,
     "max_length": 57,
     "original": "An axe that has a unique blade that looks like two moons.",
-    "translation": "İki ay gibi görünen benzersiz bir bıçağa sahip bir balta."
+    "translation": "İki ay görünümlü bıçaklı balta."
   },
   {
     "id": 192,
@@ -1348,7 +1348,7 @@
     "offset": 48416,
     "max_length": 80,
     "original": "An evil axe which was sealed due to being too powerful. Used by Mo when younger.",
-    "translation": "Çok güçlü olduğu için mühürlenen kötü bir balta. Mo gençken kullanmıştır."
+    "translation": "Mühürlenen kötü balta. Mo kullandı."
   },
   {
     "id": 194,
@@ -1390,7 +1390,7 @@
     "offset": 50496,
     "max_length": 35,
     "original": "A special wand Aisha made for Labi.",
-    "translation": "Aisha'nın Labi için yaptığı özel bir değnek."
+    "translation": "Aisha'nın Labi için yaptığı değnek."
   },
   {
     "id": 200,
@@ -1404,7 +1404,7 @@
     "offset": 50912,
     "max_length": 68,
     "original": "A wand which is presented to novice magi. Blessed by the god Terrae.",
-    "translation": "Acemi büyücülere sunulan bir değnek. Terrae tanrısı tarafından kutsanmıştır."
+    "translation": "Acemi değneği. Terrae kutsaması."
   },
   {
     "id": 202,
@@ -1418,7 +1418,7 @@
     "offset": 51328,
     "max_length": 57,
     "original": "A wand affixed with a rabbit's paw. Gives increased luck.",
-    "translation": "Tavşan patisi takılı bir değnek. Şansı artırır."
+    "translation": "Tavşan patili değnek. Şansı artırır."
   },
   {
     "id": 204,
@@ -1432,7 +1432,7 @@
     "offset": 51744,
     "max_length": 67,
     "original": "A wand which is presented to novice magi. Blessed by the god Aquae.",
-    "translation": "Acemi büyücülere sunulan bir değnek. Aquae tanrısı tarafından kutsanmıştır."
+    "translation": "Acemi değneği. Aquae kutsaması."
   },
   {
     "id": 206,
@@ -1446,7 +1446,7 @@
     "offset": 52160,
     "max_length": 72,
     "original": "A wand which is presented to novice magi. Blessed by the god Silvaridae.",
-    "translation": "Acemi büyücülere sunulan bir değnek. Silvaridae tanrısı tarafından kutsanmıştır."
+    "translation": "Acemi değneği. Silvaridae kutsaması."
   },
   {
     "id": 208,
@@ -1460,7 +1460,7 @@
     "offset": 52576,
     "max_length": 58,
     "original": "A wand attached to a panther's paw. Gives increased speed.",
-    "translation": "Panter patisi takılı bir değnek. Hızı artırır."
+    "translation": "Panter patili değnek. Hızı artırır."
   },
   {
     "id": 210,
@@ -1474,7 +1474,7 @@
     "offset": 52992,
     "max_length": 66,
     "original": "A wand that is presented to average magi. Blessed by the god Igni.",
-    "translation": "Orta düzey büyücülere sunulan bir değnek. Igni tanrısı tarafından kutsanmıştır."
+    "translation": "Orta düzey değnek. İgni kutsaması."
   },
   {
     "id": 212,
@@ -1488,7 +1488,7 @@
     "offset": 53408,
     "max_length": 58,
     "original": "A wand with an affixed tiger's paw. Gives increased speed.",
-    "translation": "Kaplan patisi takılı bir değnek. Hızı artırır."
+    "translation": "Kaplan patili değnek. Hızı artırır."
   },
   {
     "id": 214,
@@ -1502,7 +1502,7 @@
     "offset": 53824,
     "max_length": 83,
     "original": "A wand that is bestowed to advanced magi. Blessed by both the gods Igni and Terrae.",
-    "translation": "İleri düzey büyücülere sunulan bir değnek. Igni ve Terrae tanrıları tarafından kutsanmıştır."
+    "translation": "İleri değnek. İgni, Terrae kutsadı."
   },
   {
     "id": 216,
@@ -1516,7 +1516,7 @@
     "offset": 54240,
     "max_length": 79,
     "original": "A wand that is bestowed to advanced magi. Increases magical power, luck and EP.",
-    "translation": "İleri düzey büyücülere sunulan bir değnek. Büyü gücünü, şansı ve EP'yi artırır."
+    "translation": "Büyü gücünü, şansı ve EP'yi artırır."
   },
   {
     "id": 218,
@@ -1530,7 +1530,7 @@
     "offset": 54656,
     "max_length": 66,
     "original": "A wand attached to a chimera's paw. Gives increased magical power.",
-    "translation": "Kimera patisi takılı bir değnek. Büyü gücünü artırır."
+    "translation": "Kimera patili. Büyü gücünü artırır."
   },
   {
     "id": 220,
@@ -1544,7 +1544,7 @@
     "offset": 55072,
     "max_length": 66,
     "original": "A wand which is presented to expert magi. Blessed by all the gods.",
-    "translation": "Uzman büyücülere sunulan bir değnek. Tüm tanrılar tarafından kutsanmıştır."
+    "translation": "Uzman değneği. Tüm tanrılar kutsadı."
   },
   {
     "id": 222,
@@ -1558,7 +1558,7 @@
     "offset": 55488,
     "max_length": 80,
     "original": "A wand attached to a dragon's claw. Power of the dragon gives increased defense.",
-    "translation": "Ejderha pençesi takılı bir değnek. Ejderhanın gücü savunmayı artırır."
+    "translation": "Ejderha pençeli. Savunmayı artırır."
   },
   {
     "id": 224,
@@ -1649,7 +1649,7 @@
     "offset": 59648,
     "max_length": 51,
     "original": "A long bow made for shooting over a great distance.",
-    "translation": "Uzun mesafeden atış yapmak için yapılmış uzun bir yay."
+    "translation": "Uzak mesafe atışı için uzun yay."
   },
   {
     "id": 237,
@@ -1663,7 +1663,7 @@
     "offset": 60064,
     "max_length": 33,
     "original": "A middle bow made for rapid-fire.",
-    "translation": "Hızlı atış için yapılmış orta düzey bir yay."
+    "translation": "Hızlı atış için orta düzey yay."
   },
   {
     "id": 239,
@@ -1691,7 +1691,7 @@
     "offset": 60896,
     "max_length": 61,
     "original": "Blessed by the god Igni. A bow that has a deep crimson color.",
-    "translation": "Tanrı İgni tarafından kutsanmıştır. Derin kırmızı renge sahip bir yay."
+    "translation": "İgni kutsaması. Derin kırmızı yay."
   },
   {
     "id": 243,
@@ -1719,7 +1719,7 @@
     "offset": 61728,
     "max_length": 82,
     "original": "Blessed by both the gods Terrae and Igni. Said to shoot arrows shrouded in flames.",
-    "translation": "Tanrılar Terrae ve Igni tarafından kutsanmıştır. Alevlerle örtülü oklar fırlattığı söylenir."
+    "translation": "Terrae-İgni kutsaması. Alevli oklar."
   },
   {
     "id": 247,
@@ -1747,7 +1747,7 @@
     "offset": 62560,
     "max_length": 99,
     "original": "An accurate bow that is produced in small volume in the yellow village. An eagle is carved into it.",
-    "translation": "Sarı köyde az sayıda üretilen hassas bir yay. Üzerine bir kartal oyulmuştur."
+    "translation": "Sarı köyün hassas yayı. Kartal işli."
   },
   {
     "id": 251,
@@ -1761,7 +1761,7 @@
     "offset": 62976,
     "max_length": 67,
     "original": "Arrows shot from this bow cannot be seen, leaving a tornado behind.",
-    "translation": "Bu yaydan atılan oklar görünmez, geride bir kasırga bırakır."
+    "translation": "Oklar görünmez, kasırga bırakır."
   },
   {
     "id": 253,
@@ -1775,7 +1775,7 @@
     "offset": 63392,
     "max_length": 102,
     "original": "A elegant bow shaped like a cresent moon. In contrast to being elegant, it contains devastating power.",
-    "translation": "Hilal şeklinde zarif bir yay. Zarif olmasına karşın yıkıcı bir güce sahiptir."
+    "translation": "Zarif hilal yayı. Yıkıcı güçte."
   },
   {
     "id": 255,
@@ -1789,7 +1789,7 @@
     "offset": 63808,
     "max_length": 103,
     "original": "A bow that is said was once used by Gene, the legendary archer. Has the blessing of the god Silvaridae.",
-    "translation": "Zamanında efsanevi okçu Gene tarafından kullanıldığı söylenen bir yay. Tanrı Silvaridae'nin kutsamasına sahiptir."
+    "translation": "Okçu Gene'in yayı. Silvaridae."
   },
   {
     "id": 257,
@@ -1803,7 +1803,7 @@
     "offset": 64224,
     "max_length": 65,
     "original": "Shoots arrows veiled in holy light. A bow said to repel all evil.",
-    "translation": "Kutsal ışıkla örtülü oklar fırlatır. Tüm kötülükleri uzaklaştırdığı söylenen bir yay."
+    "translation": "Kutsal ışıklı oklar. Kötülüğü kovar."
   },
   {
     "id": 259,
@@ -1859,7 +1859,7 @@
     "offset": 67136,
     "max_length": 57,
     "original": "A typical three-pronged spear found among the blue tribe.",
-    "translation": "Mavi kabile arasında bulunan tipik üç dişli mızrak."
+    "translation": "Mavi kabilenin üç dişli mızrağı."
   },
   {
     "id": 267,
@@ -1873,7 +1873,7 @@
     "offset": 67552,
     "max_length": 36,
     "original": "A spear that prioritizes on defense.",
-    "translation": "Savunmayı önceliklendiren bir mızrak."
+    "translation": "Savunma öncelikli mızrak."
   },
   {
     "id": 269,
@@ -1887,7 +1887,7 @@
     "offset": 67968,
     "max_length": 50,
     "original": "Has a long shaft. Suitable for long-range attacks.",
-    "translation": "Uzun bir sapa sahiptir. Uzun menzilli saldırılar için uygundur."
+    "translation": "Uzun saplı. Uzak saldırılara uygun."
   },
   {
     "id": 271,
@@ -1929,7 +1929,7 @@
     "offset": 69216,
     "max_length": 79,
     "original": "A heavy, metallic spear knights use while on horseback. Comes with hand guards.",
-    "translation": "Atlı şövalyelerin kullandığı ağır, metalik mızrak. El korumaları ile birlikte gelir."
+    "translation": "Atlı şövalyelerin ağır mızrağı."
   },
   {
     "id": 277,
@@ -1943,7 +1943,7 @@
     "offset": 69632,
     "max_length": 81,
     "original": "A magical spear. Its tip imitates a flame that flickers. Blessed by the god Igni.",
-    "translation": "Büyülü bir mızrak. Ucu, titreyen bir alevi taklit eder. Tanrı İgni tarafından kutsanmıştır."
+    "translation": "Alev uçlu büyülü mızrak. İgni."
   },
   {
     "id": 279,
@@ -1957,7 +1957,7 @@
     "offset": 70048,
     "max_length": 70,
     "original": "Mainly used for mowing down foes. A spear forged in a distant country.",
-    "translation": "Düşmanları biçmek için kullanılır. Uzak bir ülkede dövülmüş bir mızrak."
+    "translation": "Uzak ülkede dövülmüş biçici mızrak."
   },
   {
     "id": 281,
@@ -1971,7 +1971,7 @@
     "offset": 70464,
     "max_length": 119,
     "original": "Gives the user the ability to stand their ground using the power of the earth. This pike was blessed by the god Terrae.",
-    "translation": "Kullanıcısına, yerin gücünü kullanarak direnmeyi sağlayan bir yetenek verir. Bu mızrak, Tanrı Terrae tarafından kutsanmıştır."
+    "translation": "Direnç verir. Terrae kutsaması."
   },
   {
     "id": 283,
@@ -1985,7 +1985,7 @@
     "offset": 70880,
     "max_length": 106,
     "original": "An evil spear that is said to cause havoc to all who relate to it. Born from malice drifting in the ocean.",
-    "translation": "İlgilenen herkese zarar verdiği söylenen kötü bir mızrak. Okyanusta sürüklenen kötülükten doğmuştur."
+    "translation": "Okyanus kötülüğünden doğan mızrak."
   },
   {
     "id": 285,
@@ -1999,7 +1999,7 @@
     "offset": 71296,
     "max_length": 70,
     "original": "A gorgeous, exclusive spear that is quite popular in the Blue Village.",
-    "translation": "Mavi Köy'de oldukça popüler olan gösterişli, özel bir mızrak."
+    "translation": "Mavi Köy'ün gösterişli mızrağı."
   },
   {
     "id": 287,
@@ -2013,7 +2013,7 @@
     "offset": 71712,
     "max_length": 66,
     "original": "A sturdy spear which can even smash rocks like a raging whirlpool.",
-    "translation": "Hırçın bir girdap gibi kayaları bile parçalayabilen sağlam bir mızrak."
+    "translation": "Kayaları parçalayan sağlam mızrak."
   },
   {
     "id": 289,
@@ -2027,7 +2027,7 @@
     "offset": 72128,
     "max_length": 84,
     "original": "Possesses a spearhead made from the fangs of various marine animals and sea dragons.",
-    "translation": "Uç kısmı çeşitli deniz hayvanları ve deniz ejderhalarının dişlerinden yapılmış bir mızrağa sahiptir."
+    "translation": "Deniz canlısı dişinden uçlu mızrak."
   },
   {
     "id": 291,
@@ -2041,7 +2041,7 @@
     "offset": 72544,
     "max_length": 67,
     "original": "Can carry out strikes in a flash. A spear blessed by the god Aquae.",
-    "translation": "Sahiplerine hızla saldırılar gerçekleştirme yeteneği verir. Tanrı Aquae tarafından kutsanmış bir mızrak."
+    "translation": "Hızlı saldırı sağlar. Aquae."
   },
   {
     "id": 293,
@@ -2055,7 +2055,7 @@
     "offset": 72960,
     "max_length": 97,
     "original": "A holy spear that was made from the fangs of a dragon god. Received the blessing of all the gods.",
-    "translation": "Bir ejderha tanrısının dişlerinden yapılmış kutsal bir mızrak. Tüm tanrıların kutsamasını almıştır."
+    "translation": "Ejderha tanrısı dişli kutsal mızrak."
   },
   {
     "id": 295,
@@ -2104,7 +2104,7 @@
     "offset": 75456,
     "max_length": 70,
     "original": "Calls forth danger to those who own it. A very powerful cursed dagger.",
-    "translation": "Sahiplerine tehlike çağırır. Çok güçlü bir lanetli hançer."
+    "translation": "Tehlike çağıran lanetli hançer."
   },
   {
     "id": 302,
@@ -2118,7 +2118,7 @@
     "offset": 75872,
     "max_length": 76,
     "original": "A very light and easy to use dagger which assassins from a foreign land use.",
-    "translation": "Yabancı bir ülkeden gelen suikastçılar tarafından kullanılan çok hafif ve kullanımı kolay bir hançer."
+    "translation": "Suikastçıların hafif, kolay hançeri."
   },
   {
     "id": 304,
@@ -2132,7 +2132,7 @@
     "offset": 76288,
     "max_length": 66,
     "original": "A dagger made from enchanted steel. Gives increased magical power.",
-    "translation": "Büyülü çelikten yapılmış bir hançer. Artan sihir gücü verir."
+    "translation": "Büyülü çelik hançer. Sihir artar."
   },
   {
     "id": 306,
@@ -2146,7 +2146,7 @@
     "offset": 76704,
     "max_length": 78,
     "original": "The tip has a red jewel that leaves dance-like traces behind. Increases speed.",
-    "translation": "Ucu, dans benzeri izler bırakan kırmızı bir mücevhere sahiptir. Hızı artırır."
+    "translation": "Kırmızı mücevherli. Hızı artırır."
   },
   {
     "id": 308,
@@ -2160,7 +2160,7 @@
     "offset": 77120,
     "max_length": 94,
     "original": "A beautiful crimson dagger that was given the blessing of the god Igni. Strengthens all stats.",
-    "translation": "Tanrı İgni'nin kutsamasını almış güzel bir kızıl hançer. Tüm istatistikleri güçlendirir."
+    "translation": "İgni'nin kızıl hançeri. Tümü artar."
   },
   {
     "id": 310,
@@ -2174,7 +2174,7 @@
     "offset": 77536,
     "max_length": 62,
     "original": "A dagger made of godly steel forged using the god Igni's fire.",
-    "translation": "Tanrı İgni'nin ateşi kullanılarak dövülmüş tanrısal çelikten yapılmış bir hançer."
+    "translation": "İgni ateşiyle dövülmüş hançer."
   },
   {
     "id": 312,
@@ -2216,7 +2216,7 @@
     "offset": 79616,
     "max_length": 48,
     "original": "Normal people cannot even lift this giant sword.",
-    "translation": "Sıradan insanlar bu dev kılıcı bile kaldıramaz."
+    "translation": "Sıradan insan bu kılıcı kaldıramaz."
   },
   {
     "id": 318,
@@ -2230,7 +2230,7 @@
     "offset": 80032,
     "max_length": 55,
     "original": "Even souls can be destroyed by this evil, cursed sword.",
-    "translation": "Bu kötü, lanetli kılıçla ruhlar bile yok edilebilir."
+    "translation": "Lanetli kılıç ruhları bile yok eder."
   },
   {
     "id": 320,
@@ -2244,7 +2244,7 @@
     "offset": 80448,
     "max_length": 53,
     "original": "A renowned sword that was used by a famed iai master.",
-    "translation": "Ünlü bir iai ustası tarafından kullanılan tanınmış bir kılıç."
+    "translation": "Ünlü bir iai ustasının kılıcı."
   },
   {
     "id": 322,
@@ -2258,7 +2258,7 @@
     "offset": 80864,
     "max_length": 59,
     "original": "A scythe that makes a ghastly shriek-like sound when swung.",
-    "translation": "Savrulduğunda korkunç bir çığlık sesi çıkaran bir orak."
+    "translation": "Savrulunca korkunç çığlık atan orak."
   },
   {
     "id": 324,
@@ -2272,7 +2272,7 @@
     "offset": 81280,
     "max_length": 63,
     "original": "A tin staff that was blessed by the devil to obtain dark power.",
-    "translation": "Karanlık güç elde etmek için şeytan tarafından kutsanmış bir kalay asa."
+    "translation": "Şeytanın kutsadığı kalay asa."
   },
   {
     "id": 326,
@@ -2321,7 +2321,7 @@
     "offset": 83776,
     "max_length": 19,
     "original": "A quilt-made shirt.",
-    "translation": "Yorganlı kumaştan yapılmış bir gömlek."
+    "translation": "Yorganlı kumaştan gömlek."
   },
   {
     "id": 333,
@@ -2335,7 +2335,7 @@
     "offset": 84192,
     "max_length": 30,
     "original": "Made of quilt and mogpon hair.",
-    "translation": "Yorgan ve mogpon tüyünden yapılmıştır."
+    "translation": "Yorgan ve mogpon tüyünden yapılmış."
   },
   {
     "id": 335,
@@ -2349,7 +2349,7 @@
     "offset": 84608,
     "max_length": 35,
     "original": "Armor made of thickly padded cloth.",
-    "translation": "Kalın yastıklı kumaştan yapılmış zırh."
+    "translation": "Kalın yastıklı kumaş zırh."
   },
   {
     "id": 337,
@@ -2363,7 +2363,7 @@
     "offset": 85024,
     "max_length": 40,
     "original": "Very hot and stuffy. Made from bear fur.",
-    "translation": "Çok sıcak ve bunaltıcı. Ayı kürkünden yapılmıştır."
+    "translation": "Sıcak, bunaltıcı. Ayı kürkünden."
   },
   {
     "id": 339,
@@ -2405,7 +2405,7 @@
     "offset": 86272,
     "max_length": 59,
     "original": "Hard leather armor containing studs which increase defense.",
-    "translation": "Savunmayı artıran çiviler içeren sert deri zırh."
+    "translation": "Çivili deri zırh. Savunmayı artırır."
   },
   {
     "id": 345,
@@ -2419,7 +2419,7 @@
     "offset": 86688,
     "max_length": 65,
     "original": "Armor that was created from leather which is prefered by bandits.",
-    "translation": "Haydutların tercih ettiği deriden yapılmış zırh."
+    "translation": "Haydutların tercih ettiği deri zırh."
   },
   {
     "id": 347,
@@ -2433,7 +2433,7 @@
     "offset": 87104,
     "max_length": 68,
     "original": "Armor which was created from whitish-gray leather of unknown origin.",
-    "translation": "Bilinmeyen kökenli beyazımsı gri deriden yapılmış zırh."
+    "translation": "Bilinmeyen kökenli gri deri zırh."
   },
   {
     "id": 349,
@@ -2447,7 +2447,7 @@
     "offset": 87520,
     "max_length": 66,
     "original": "Made from the skin of a chimera. An armor which is light and hard.",
-    "translation": "Kimera derisinden yapılmıştır. Hafif ve sert bir zırh."
+    "translation": "Kimera derisinden hafif, sert zırh."
   },
   {
     "id": 351,
@@ -2461,7 +2461,7 @@
     "offset": 87936,
     "max_length": 41,
     "original": "Holy armor which angels are said to wear.",
-    "translation": "Meleklerin giydiği söylenen kutsal zırh."
+    "translation": "Meleklerin giydiği kutsal zırh."
   },
   {
     "id": 353,
@@ -2489,7 +2489,7 @@
     "offset": 88768,
     "max_length": 59,
     "original": "Fills up fighting spirit when worn. Gives increased attack.",
-    "translation": "Takıldığında savaş ruhunu doldurur. Saldırıyı artırır."
+    "translation": "Savaş ruhunu doldurur. Saldırı artar"
   },
   {
     "id": 357,
@@ -2503,7 +2503,7 @@
     "offset": 89184,
     "max_length": 95,
     "original": "Made in a way which does not hinder using bow and arrows. Increases the accuracy of the wearer.",
-    "translation": "Ok ve yay kullanımını engellemeyecek şekilde yapılmıştır. Takana isabet oranı artışı sağlar."
+    "translation": "Okçuya uygun. İsabeti artırır."
   },
   {
     "id": 359,
@@ -2517,7 +2517,7 @@
     "offset": 89600,
     "max_length": 35,
     "original": "Blessed by the wind spirit Sylphid.",
-    "translation": "Rüzgar ruhu Sylphid tarafından kutsanmıştır."
+    "translation": "Rüzgar ruhu Sylphid'in kutsaması."
   },
   {
     "id": 361,
@@ -2531,7 +2531,7 @@
     "offset": 90016,
     "max_length": 72,
     "original": "Blessed by the god Aquae. A leotard which shrine maiden princesses wear.",
-    "translation": "Tanrı Aquae tarafından kutsanmıştır. Tapınak rahibesi prenseslerin giydiği bir leotard."
+    "translation": "Aquae kutsaması. Rahibe leotardı."
   },
   {
     "id": 363,
@@ -2545,7 +2545,7 @@
     "offset": 90432,
     "max_length": 80,
     "original": "Worn by dancers. The wearer gains a speed increase due to being easy to move in.",
-    "translation": "Dansçılar tarafından giyiliyor. Hareket etmekte kolaylık sağladığı için kullanan kişi hız kazanır."
+    "translation": "Dansçı kıyafeti. Hızı artırır."
   },
   {
     "id": 365,
@@ -2559,7 +2559,7 @@
     "offset": 90848,
     "max_length": 31,
     "original": "Armor worn by mermaid warriors.",
-    "translation": "Denizkızı savaşçıları tarafından giyilen zırh."
+    "translation": "Denizkızı savaşçılarının zırhı."
   },
   {
     "id": 367,
@@ -2615,7 +2615,7 @@
     "offset": 92512,
     "max_length": 41,
     "original": "A cloak that lets you move like the wind.",
-    "translation": "Rüzgar gibi hareket etmenizi sağlayan bir pelerin."
+    "translation": "Rüzgar gibi hareket ettiren pelerin."
   },
   {
     "id": 375,
@@ -2629,7 +2629,7 @@
     "offset": 92928,
     "max_length": 69,
     "original": "A cloak that weighs as light as the wings of a fairy. Increases move.",
-    "translation": "Peri kanatları kadar hafif bir pelerin. Hareketi artırır."
+    "translation": "Peri kanadı kadar hafif. Hız artar."
   },
   {
     "id": 377,
@@ -2643,7 +2643,7 @@
     "offset": 93344,
     "max_length": 68,
     "original": "A cloak which makes the wearer seem a bit sideways. Increases dodge.",
-    "translation": "Kullanan kişiyi dışarıdan biraz eğik gösteren bir pelerin. Saldırılardan kaçınmayı artırır."
+    "translation": "Eğik gösteren pelerin. Kaçınma+."
   },
   {
     "id": 379,
@@ -2657,7 +2657,7 @@
     "offset": 93760,
     "max_length": 66,
     "original": "A cloak made specifically for mages which increases magical power.",
-    "translation": "Özellikle büyücüler için yapılmış, büyü gücünü artıran bir pelerin."
+    "translation": "Büyücü pelerini. Büyü gücü artar."
   },
   {
     "id": 381,
@@ -2671,7 +2671,7 @@
     "offset": 94176,
     "max_length": 33,
     "original": "A dark robe blessed by the devil.",
-    "translation": "Şeytan tarafından kutsanan kara cübbe."
+    "translation": "Şeytanın kutsadığı kara cübbe."
   },
   {
     "id": 383,
@@ -2685,7 +2685,7 @@
     "offset": 94592,
     "max_length": 49,
     "original": "A pure white wedding dress that all girls admire.",
-    "translation": "Tüm kızların beğendiği saf, beyaz gelinlik."
+    "translation": "Her kızın beğendiği beyaz gelinlik."
   },
   {
     "id": 385,
@@ -2699,7 +2699,7 @@
     "offset": 95008,
     "max_length": 94,
     "original": "Combat attire worn by shinobi which exist in a distant foreign country. Raises move and dodge.",
-    "translation": "Uzak bir yabancı ülkede var olan ve shinobiler tarafından giyilen savaş kıyafeti. Hareket ve kaçınmayı artırır."
+    "translation": "Shinobi kıyafeti. Hareket/kaçınma+."
   },
   {
     "id": 387,
@@ -2727,7 +2727,7 @@
     "offset": 95840,
     "max_length": 33,
     "original": "Armor made of joint steel chains.",
-    "translation": "Birbirine bağlı çelik zincirlerden yapılmış zırh."
+    "translation": "Bağlı çelik zincirlerden zırh."
   },
   {
     "id": 391,
@@ -2741,7 +2741,7 @@
     "offset": 96256,
     "max_length": 48,
     "original": "Armor constructed using a series of metal rings.",
-    "translation": "Bir dizi metal halkadan yapılmış zırh."
+    "translation": "Metal halkalardan yapılmış zırh."
   },
   {
     "id": 393,
@@ -2755,7 +2755,7 @@
     "offset": 96672,
     "max_length": 42,
     "original": "Armor that has affixed scale-shaped steel.",
-    "translation": "Pul şeklinde çelik ile yapılmış zırh."
+    "translation": "Pul biçimli çelikten zırh."
   },
   {
     "id": 395,
@@ -2769,7 +2769,7 @@
     "offset": 97088,
     "max_length": 66,
     "original": "Armor granted during official knighthood. Lighter than it appears.",
-    "translation": "Resmi şövalyelikte verilen zırh. Göründüğünden daha hafiftir."
+    "translation": "Şövalye zırhı. Göründüğünden hafif."
   },
   {
     "id": 397,
@@ -2797,7 +2797,7 @@
     "offset": 97920,
     "max_length": 57,
     "original": "Armor possessed due to the splashed blood of its enemies.",
-    "translation": "Düşmanlarının sıçrayan kanından elde edilen zırh."
+    "translation": "Düşman kanından elde edilen zırh."
   },
   {
     "id": 401,
@@ -2811,7 +2811,7 @@
     "offset": 98336,
     "max_length": 68,
     "original": "Armor which was forged from special steel and has very high defense.",
-    "translation": "Özel çelikten dövülmüş ve çok yüksek savunmaya sahip zırh."
+    "translation": "Özel çelik zırh. Çok yüksek savunma."
   },
   {
     "id": 403,
@@ -2825,7 +2825,7 @@
     "offset": 98752,
     "max_length": 68,
     "original": "Blessed by all the gods. Holy armor which increases magical defense.",
-    "translation": "Tüm tanrılar tarafından kutsanmış. Büyüsel savunmayı artıran kutsal zırh."
+    "translation": "Kutsal zırh. Büyü savunması artar."
   },
   {
     "id": 405,
@@ -2853,7 +2853,7 @@
     "offset": 99584,
     "max_length": 61,
     "original": "Full body armor built with mobility taken into consideration.",
-    "translation": "Hareket kabiliyeti göz önünde bulundurularak yapılmış tam vücut zırhı."
+    "translation": "Hareket için yapılmış tam zırh."
   },
   {
     "id": 409,
@@ -2881,7 +2881,7 @@
     "offset": 100416,
     "max_length": 68,
     "original": "Armor said to have been worn by the giant warrior Minos. Very heavy.",
-    "translation": "Dev savaşçı Minos'un giydiği söylenen zırh. Çok ağır."
+    "translation": "Minos'un zırhı. Çok ağır."
   },
   {
     "id": 413,
@@ -2986,7 +2986,7 @@
     "offset": 106240,
     "max_length": 28,
     "original": "A hat often worn by artists.",
-    "translation": "Genellikle sanatçıların giydiği bir şapka."
+    "translation": "Sanatçıların giydiği bir şapka."
   },
   {
     "id": 428,
@@ -3000,7 +3000,7 @@
     "offset": 106656,
     "max_length": 31,
     "original": "A beret worn by a special army.",
-    "translation": "Özel kuvvetler tarafından giyilen bir beret."
+    "translation": "Özel kuvvetlerin beresi."
   },
   {
     "id": 430,
@@ -3042,7 +3042,7 @@
     "offset": 107904,
     "max_length": 59,
     "original": "A steel helmet with exposure to the lower half of the face.",
-    "translation": "Yüzün alt kısmı açık olan çelik bir miğfer."
+    "translation": "Yüzü açıkta bırakan çelik miğfer."
   },
   {
     "id": 436,
@@ -3070,7 +3070,7 @@
     "offset": 108736,
     "max_length": 29,
     "original": "A helmet blessed by an angel.",
-    "translation": "Bir melek tarafından kutsanmış bir miğfer."
+    "translation": "Melek kutsamalı miğfer."
   },
   {
     "id": 440,
@@ -3098,7 +3098,7 @@
     "offset": 109568,
     "max_length": 35,
     "original": "Once used by a legendary holy king.",
-    "translation": "Zamanında efsanevi bir yüce kral tarafından kullanılmış."
+        "translation": "Efsanevi yüce kralın eşyası."
   },
   {
     "id": 444,
@@ -3140,7 +3140,7 @@
     "offset": 110816,
     "max_length": 63,
     "original": "A gorgeous crown that is covered in mixed jewels. Only for men.",
-    "translation": "Karışık mücevherlerle kaplı gösterişli bir taç. Sadece erkekler için."
+    "translation": "Gösterişli mücevherli taç. Erkekler."
   },
   {
     "id": 450,
@@ -3154,7 +3154,7 @@
     "offset": 111232,
     "max_length": 68,
     "original": "A headband containing a steel plate sewed onto the forehead section.",
-    "translation": "Alnın bulunduğu bölüme dikilmiş çelik plakalı bir baş bandı."
+    "translation": "Çelik plakalı bir baş bandı."
   },
   {
     "id": 452,
@@ -3182,7 +3182,7 @@
     "offset": 112064,
     "max_length": 33,
     "original": "A circlet used by shrine maidens.",
-    "translation": "Tapınak rahibeleri tarafından kullanılan bir taç."
+    "translation": "Tapınak rahibelerinin tacı."
   },
   {
     "id": 456,
@@ -3224,7 +3224,7 @@
     "offset": 113312,
     "max_length": 104,
     "original": "A devil mask from a distant foreign land. Dramatically increases attack in exchange for religious piety.",
-    "translation": "Uzak bir diyardan gelen şeytan maskesi. Dini bağlılık karşılığında saldırıyı aşırı derecede artırır."
+    "translation": "Şeytan maskesi. Saldırı çok artar."
   },
   {
     "id": 462,
@@ -3238,7 +3238,7 @@
     "offset": 113728,
     "max_length": 28,
     "original": "A cheek guard made of steel.",
-    "translation": "Çelikten yapılmış bir yanak koruyucu."
+    "translation": "Çelik yanak koruyucu."
   },
   {
     "id": 464,
@@ -3252,7 +3252,7 @@
     "offset": 114144,
     "max_length": 58,
     "original": "A pendant granted divine protection given by the god Igni.",
-    "translation": "Tanrı İgni tarafından verilen ilahi koruma sağlayan bir kolye."
+    "translation": "İgni'nin ilahi korumalı kolyesi."
   },
   {
     "id": 466,
@@ -3266,7 +3266,7 @@
     "offset": 114560,
     "max_length": 77,
     "original": "A pendant granted divine protection given by the god Terrae, increasing move.",
-    "translation": "Tanrı Terrae tarafından kutsal koruma bahşedilen bir kolye. Hareketi artırır."
+    "translation": "Terrae'nin kolyesi. Hız artar."
   },
   {
     "id": 468,
@@ -3280,7 +3280,7 @@
     "offset": 114976,
     "max_length": 59,
     "original": "The wearer gets a surge of courage. Gives increased attack.",
-    "translation": "Takana cesaret verir. Saldırıyı artırır."
+    "translation": "Cesaret verir. Saldırıyı artırır."
   },
   {
     "id": 470,
@@ -3294,7 +3294,7 @@
     "offset": 115392,
     "max_length": 26,
     "original": "A necklace made of pearls.",
-    "translation": "İnci tanelerinden yapılmış bir kolye."
+    "translation": "İnci tanelerinden kolye."
   },
   {
     "id": 472,
@@ -3308,7 +3308,7 @@
     "offset": 115808,
     "max_length": 36,
     "original": "A holy charm. Raises all attributes.",
-    "translation": "Kutsal bir tılsım. Tüm özellikleri artırır."
+    "translation": "Kutsal tılsım. Tümünü artırır."
   },
   {
     "id": 474,
@@ -3322,7 +3322,7 @@
     "offset": 116224,
     "max_length": 34,
     "original": "A good-luck charm. Increases luck.",
-    "translation": "Uğur getiren bir tılsım. Şansı artırır."
+    "translation": "Uğur tılsımı. Şansı artırır."
   },
   {
     "id": 476,
@@ -3336,7 +3336,7 @@
     "offset": 116640,
     "max_length": 58,
     "original": "Produces an illusion of the wearer. Gives increased dodge.",
-    "translation": "Kullanıcıya bir ilüzyon yaratır. Saldırılardan kaçınmayı artırır."
+    "translation": "İlüzyon yaratır. Kaçınmayı artırır."
   },
   {
     "id": 478,
@@ -3378,7 +3378,7 @@
     "offset": 117888,
     "max_length": 67,
     "original": "A coat made for protecting from the blaze of the sun. Only for men.",
-    "translation": "Güneşin kavurucu ışınlarından korumak için yapılmış bir ceket. Sadece erkekler için."
+    "translation": "Güneşten koruyan ceket. Erkekler."
   },
   {
     "id": 484,
@@ -3462,7 +3462,7 @@
     "offset": 120384,
     "max_length": 36,
     "original": "Gauntlets with emeralds on the back.",
-    "translation": "Sırtında zümrütler olan zırh eldivenleri."
+    "translation": "Sırtı zümrütlü zırh eldivenleri."
   },
   {
     "id": 496,
@@ -3476,7 +3476,7 @@
     "offset": 120800,
     "max_length": 35,
     "original": "Once used by a legendary holy king.",
-    "translation": "Zamanında efsanevi bir yüce kral tarafından kullanılmış."
+    "translation": "Efsanevi yüce kralın eşyası."
   },
   {
     "id": 498,
@@ -3518,7 +3518,7 @@
     "offset": 122048,
     "max_length": 41,
     "original": "Shoes favored by shinobi. Increases move.",
-    "translation": "Shinobi tarafından tercih edilen ayakkabılar. Hareketi artırır."
+    "translation": "Shinobi ayakkabısı. Hızı artırır."
   },
   {
     "id": 504,
@@ -3532,7 +3532,7 @@
     "offset": 122464,
     "max_length": 58,
     "original": "Boots that have wings on them which allow faster movement.",
-    "translation": "Daha da hızlı hareket etmeyi sağlayan kanatlı botlar."
+    "translation": "Daha hızlı hareket ettiren botlar."
   },
   {
     "id": 506,
@@ -3546,7 +3546,7 @@
     "offset": 122880,
     "max_length": 57,
     "original": "A stone that was blessed by the god Igni. Increases EPBR.",
-    "translation": "Tanrı İgni tarafından kutsanmış bir taş. EPBR'ı artırır."
+    "translation": "İgni kutsaması. EPBR'ı artırır."
   },
   {
     "id": 508,
@@ -3560,7 +3560,7 @@
     "offset": 123296,
     "max_length": 41,
     "original": "Blessed by the god Aquae. Increases EPBB.",
-    "translation": "Tanrı Aquae tarafından kutsanmış bir taş. EPBB'yi artırır."
+    "translation": "Aquae kutsaması. EPBB'yi artırır."
   },
   {
     "id": 510,
@@ -3574,7 +3574,7 @@
     "offset": 123712,
     "max_length": 57,
     "original": "Blessed by the god Terrae. The user gains increased EPBY.",
-    "translation": "Tanrı Terrae tarafından kutsanmış bir taş. Kullanıcının EPBY'si artar."
+    "translation": "Terrae kutsaması. EPBY'yi artırır."
   },
   {
     "id": 512,
@@ -3588,7 +3588,7 @@
     "offset": 124128,
     "max_length": 57,
     "original": "Blessed by the god Silvaridae. This stone increases EPBG.",
-    "translation": "Tanrı Silvaridae tarafından kutsanmış bir taş. Bu taş EPBG'yi artırır."
+    "translation": "Silvaridae kutsaması. EPBG artar."
   },
   {
     "id": 514,
@@ -3602,7 +3602,7 @@
     "offset": 124544,
     "max_length": 49,
     "original": "Just carrying it purifies the body. Nulls poison.",
-    "translation": "Sadece taşımak bile bedeni arındırır. Zehir durumunu önler."
+    "translation": "Bedeni arındırır. Zehri önler."
   },
   {
     "id": 516,
@@ -3616,7 +3616,7 @@
     "offset": 124960,
     "max_length": 52,
     "original": "Gives protection against paralysis. Nulls paralysis.",
-    "translation": "Felce karşı koruma sağlar. Felç durumunu önler."
+    "translation": "Felce karşı koruma. Felci önler."
   },
   {
     "id": 518,
@@ -3630,7 +3630,7 @@
     "offset": 125376,
     "max_length": 50,
     "original": "A scarf weaved with silver threads. Nulls silence.",
-    "translation": "Gümüş ipliklerle dokunmuş bir fular. Sessizlik durumunu önler."
+    "translation": "Gümüş iplikli fular. Sessizlik yok."
   },
   {
     "id": 520,
@@ -3644,7 +3644,7 @@
     "offset": 125792,
     "max_length": 77,
     "original": "A bracelet that sends forth a chill which protects against burns. Nulls burn.",
-    "translation": "Soğuk bir esinti yayan bir bilezik. Yanma durumunu önler."
+    "translation": "Soğuk esintili bilezik. Yanma önler."
   },
   {
     "id": 522,
@@ -3658,7 +3658,7 @@
     "offset": 126208,
     "max_length": 30,
     "original": "A toy hammer. Nulls confusion.",
-    "translation": "Oyuncak bir çekiç. Kafa karışıklığı durumunu önler."
+    "translation": "Oyuncak çekiç. Karışıklığı önler."
   },
   {
     "id": 524,
@@ -3672,7 +3672,7 @@
     "offset": 126624,
     "max_length": 61,
     "original": "Drowsiness is blown away with Mom's angry voice. Nulls sleep.",
-    "translation": "Annenin bağırışları sayesinde uykuluk durumu giderilir. Uyku durumunu önler."
+    "translation": "Annenin bağırışı. Uykuyu önler."
   },
   {
     "id": 526,
@@ -3686,7 +3686,7 @@
     "offset": 127040,
     "max_length": 42,
     "original": "A mirror which repels curses. Nulls stone.",
-    "translation": "Lanetleri geri püskürten bir ayna. Taşlaşma durumunu önler."
+    "translation": "Lanet yansıtan ayna. Taşlaşma önler."
   },
   {
     "id": 528,
@@ -3700,7 +3700,7 @@
     "offset": 127456,
     "max_length": 48,
     "original": "Becomes warm after crumpling. Nulls       freeze",
-    "translation": "Buruşturulduktan sonra ısınır. Donma durumunu önler."
+    "translation": "Buruşunca ısınır. Donmayı önler."
   },
   {
     "id": 530,
@@ -3714,7 +3714,7 @@
     "offset": 127872,
     "max_length": 58,
     "original": "Takes an unreasonable blow for you. Nulls unconsciousness.",
-    "translation": "Kullanan kişinin yerine darbe alır. Bayılma durumunu önler."
+    "translation": "Darbeyi üstlenir. Baygınlığı önler."
   },
   {
     "id": 532,
@@ -3728,7 +3728,7 @@
     "offset": 128288,
     "max_length": 56,
     "original": "A jewel which contains holy powers. Nulls status change.",
-    "translation": "Kutsal güçleri içeren bir mücevher. Durum değişikliğini önler."
+    "translation": "Kutsal mücevher. Durumları önler."
   },
   {
     "id": 534,
@@ -3742,7 +3742,7 @@
     "offset": 128704,
     "max_length": 57,
     "original": "Perfume that is made of holy water. Stops random battles.",
-    "translation": "Kutsal sudan yapılan parfüm. Rastgele savaşları durdurur."
+    "translation": "Kutsal sulu parfüm. Savaşı önler."
   },
   {
     "id": 536,
@@ -3756,7 +3756,7 @@
     "offset": 129120,
     "max_length": 67,
     "original": "A monster-summoning flute that will cause a random battle to occur.",
-    "translation": "Rastgele bir savaşın gerçekleşmesine neden olan canavar çağırma flütü."
+    "translation": "Canavar çağıran flüt. Savaş açar."
   },
   {
     "id": 538,
@@ -3840,7 +3840,7 @@
     "offset": 133280,
     "max_length": 40,
     "original": "An old, wooden doll without any clothes.",
-    "translation": "Üzerinde hiç kıyafet olmayan eski, tahtadan yapılmış bir bebek."
+    "translation": "Giysisiz eski ahşap bir bebek."
   },
   {
     "id": 550,
@@ -3854,7 +3854,7 @@
     "offset": 133696,
     "max_length": 115,
     "original": "A typical instrument in the Yellow        Village.                                  Even the tone-deaf can play it.",
-    "translation": "Sarı Köy'de tipik bir enstrüman. Müzik kulağı olmayanlar bile çalabilir."
+    "translation": "Sarı Köy enstrümanı. Herkes çalar."
   },
   {
     "id": 552,
@@ -3868,7 +3868,7 @@
     "offset": 134112,
     "max_length": 92,
     "original": "A Yellow Village souvenir.                But, there are no totem poles in the      village.",
-    "translation": "Sarı Köy hatırası. Ama köyde hiç totem direği yok."
+    "translation": "Sarı Köy hatırası. Totem direği yok."
   },
   {
     "id": 554,
@@ -3882,7 +3882,7 @@
     "offset": 134528,
     "max_length": 63,
     "original": "A typical accessory in the Blue Village.  There are many forms.",
-    "translation": "Mavi Köy'de tipik bir aksesuar. Birçok formu vardır."
+    "translation": "Mavi Köy aksesuarı. Çok formu var."
   },
   {
     "id": 556,
@@ -3896,7 +3896,7 @@
     "offset": 134944,
     "max_length": 106,
     "original": "Used in the Blue Village.                 Each one is hand-made,                    showing craftsmanship.",
-    "translation": "Mavi Köy'de kullanılır. Her biri el yapımıdır ve ustalığı gösterir."
+    "translation": "Mavi Köy'de el yapımı ustalık işi."
   },
   {
     "id": 558,
@@ -3938,7 +3938,7 @@
     "offset": 136192,
     "max_length": 28,
     "original": "Silvaridae's No. 1 souvenir.",
-    "translation": "Silvaridae'nin bir numaralı hatırası."
+    "translation": "Silvaridae'nin bir numaralı hatırası"
   },
   {
     "id": 564,
@@ -3952,7 +3952,7 @@
     "offset": 136608,
     "max_length": 65,
     "original": "A rare accessory within Cailun.           Stabbing is prohibited.",
-    "translation": "Cailun'da nadir bir aksesuar. Saplamak yasaktır."
+    "translation": "Cailun'un nadir aksesuarı. Saplama."
   },
   {
     "id": 566,
@@ -3966,7 +3966,7 @@
     "offset": 137024,
     "max_length": 56,
     "original": "Cailun fishermen pray for safety and a bigcatch on this.",
-    "translation": "Cailun balıkçıları bunun üzerinde güvenlik ve bol av için dua eder."
+    "translation": "Balıkçılar güvenlik, bol av diler."
   },
   {
     "id": 568,
@@ -3980,7 +3980,7 @@
     "offset": 137440,
     "max_length": 62,
     "original": "A large plate shaped like a fish made out of light, hard wood.",
-    "translation": "Işıktan yapılan, sert ahşaptan yapılmış balık şeklinde büyük bir tabak."
+    "translation": "Balık biçimli büyük ahşap tabak."
   },
   {
     "id": 570,
@@ -4008,7 +4008,7 @@
     "offset": 138272,
     "max_length": 49,
     "original": "A stuffed animal toy of Barnia's symbol,  Mogpon.",
-    "translation": "Barnia'nın sembolü Mogpon'un doldurulmuş hayvan oyuncağı."
+    "translation": "Barnia'nın sembolü Mogpon peluşu."
   },
   {
     "id": 574,
@@ -4022,7 +4022,7 @@
     "offset": 138688,
     "max_length": 121,
     "original": "A miniature of Selria's water fountain    plaza.                                    An elaborate item, but breaks easily.",
-    "translation": "Selria'nın su fıskiyeli meydanının minyatürü. Ayrıntılı bir eşya, ancak kolayca kırılır."
+    "translation": "Selria meydanının kırılgan maketi."
   },
   {
     "id": 576,
@@ -4036,7 +4036,7 @@
     "offset": 139104,
     "max_length": 24,
     "original": "Selria's major souvenir.",
-    "translation": "Selria'nın önemli bir hediyelik eşyası."
+    "translation": "Selria'nın önemli hediyelik eşyası."
   },
   {
     "id": 578,
@@ -4050,7 +4050,7 @@
     "offset": 139520,
     "max_length": 34,
     "original": "A small, triangle-shaped tapestry.",
-    "translation": "Küçük, üçgen şeklinde bir duvar halısı."
+    "translation": "Küçük, üçgen bir duvar halısı."
   },
   {
     "id": 580,
@@ -4064,7 +4064,7 @@
     "offset": 139936,
     "max_length": 71,
     "original": "A plate possessed by a legendary rabbit   that lives at the hot spring.",
-    "translation": "Kaplıca'da yaşayan efsanevi bir tavşanın sahip olduğu tabak."
+    "translation": "Kaplıca'daki efsanevi tavşan tabağı."
   },
   {
     "id": 582,
@@ -4078,7 +4078,7 @@
     "offset": 140352,
     "max_length": 83,
     "original": "A doll of the store owner.                It is actually a doll to take your place.",
-    "translation": "Dükkan sahibinin bebeği. Aslında yerinizi almak için bir bebek."
+    "translation": "Dükkan sahibinin bebeği."
   },
   {
     "id": 584,
@@ -4092,7 +4092,7 @@
     "offset": 140768,
     "max_length": 125,
     "original": "A black box with a cheap-looking jewel in the center.                               It seems to have come from another world.",
-    "translation": "Ortasında ucuz görünen bir mücevhere sahip siyah bir kutu."
+    "translation": "Ucuz görünen mücevherli siyah kutu."
   },
   {
     "id": 586,
@@ -4120,7 +4120,7 @@
     "offset": 141600,
     "max_length": 52,
     "original": "A glass statue of Shifa.                  1.5x size.",
-    "translation": "Shifa'nın cam heykeli. 1,5x boyutunda."
+    "translation": "Shifa'nın cam heykeli. 1,5x boy."
   },
   {
     "id": 590,
@@ -4134,7 +4134,7 @@
     "offset": 142016,
     "max_length": 40,
     "original": "A stone golem doll that Lady Aisha made.",
-    "translation": "Leydi Aisha'nın yaptığı taş golem bebeği."
+    "translation": "Aisha'nın yaptığı taş golem bebeği."
   },
   {
     "id": 592,
@@ -4148,7 +4148,7 @@
     "offset": 142432,
     "max_length": 38,
     "original": "A mud golem doll that Lady Aisha made.",
-    "translation": "Leydi Aisha'nın yaptığı çamur golem bebeği."
+    "translation": "Aisha'nın çamur golem bebeği."
   },
   {
     "id": 594,
@@ -4162,7 +4162,7 @@
     "offset": 142848,
     "max_length": 39,
     "original": "A wood golem doll that Lady Aisha made.",
-    "translation": "Leydi Aisha'nın yaptığı tahta golem bebeği."
+    "translation": "Aisha'nın tahta golem bebeği."
   },
   {
     "id": 596,
@@ -4176,7 +4176,7 @@
     "offset": 143264,
     "max_length": 39,
     "original": "A lava golem doll that Lady Aisha made.",
-    "translation": "Leydi Aisha'nın yaptığı lav golem bebeği."
+    "translation": "Aisha'nın yaptığı lav golem bebeği."
   },
   {
     "id": 598,
@@ -4190,7 +4190,7 @@
     "offset": 143680,
     "max_length": 60,
     "original": "The owner of the First Manpukudou Store.  A doll of Shikata.",
-    "translation": "İlk Manpukudou Mağazası'nın sahibi. Shikata'nın bebeği."
+    "translation": "1. Manpukudou sahibi Shikata bebeği."
   },
   {
     "id": 600,
@@ -4204,7 +4204,7 @@
     "offset": 144096,
     "max_length": 67,
     "original": "The owner of the Second Manpukudou Store. A doll of Battler Banzai.",
-    "translation": "İkinci Manpukudou Mağazası'nın sahibi. Battler Banzai'nin bebeği."
+    "translation": "2. Manpukudou: Banzai bebeği."
   },
   {
     "id": 602,
@@ -4218,7 +4218,7 @@
     "offset": 144512,
     "max_length": 61,
     "original": "The owner of the Third Manpukudou Store.  A doll of Takanobu.",
-    "translation": "Üçüncü Manpukudou Mağazası'nın sahibi. Takanobu'nun bebeği."
+    "translation": "3. Manpukudou: Takanobu bebeği."
   },
   {
     "id": 604,
@@ -4232,7 +4232,7 @@
     "offset": 144928,
     "max_length": 56,
     "original": "The owner of the Fourth Manpukudou Store. A doll of Dom.",
-    "translation": "Dördüncü Manpukudou Mağazası'nın sahibi. Dom'un bebeği."
+    "translation": "4. Manpukudou sahibi Dom bebeği."
   },
   {
     "id": 606,
@@ -4246,7 +4246,7 @@
     "offset": 145344,
     "max_length": 61,
     "original": "The clerks of the Fifth Manpukudou Store. Dolls of the Afros.",
-    "translation": "Beşinci Manpukudou Mağazası'nın görevlileri. Afros'un bebekleri."
+    "translation": "5. Manpukudou: Afros bebekleri."
   },
   {
     "id": 608,

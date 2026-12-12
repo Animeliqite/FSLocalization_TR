@@ -47,6 +47,7 @@ DAT_TEXT_FIELDS = {
 }
 DAT_DESCRIPTION_FIELDS = {("item.dat", 160), ("magic.dat", 44), ("tech.dat", 0)}
 TEXT_LINE_WIDTH = 42
+DAT_DESCRIPTION_WIDTHS = {("item.dat", 160): 36}
 SCR_SPEAKER_MAX_BYTES = 15
 
 
@@ -64,9 +65,9 @@ def encode_game_text(value, encoding="cp932"):
     return bytes(encoded)
 
 
-def wrap_game_text(value, encoding, separator):
+def wrap_game_text(value, encoding, separator, width=TEXT_LINE_WIDTH):
     encoded = encode_game_text(value, encoding)
-    if len(encoded) <= TEXT_LINE_WIDTH:
+    if len(encoded) <= width:
         return encoded
     lines = []
     line = bytearray()
@@ -75,20 +76,20 @@ def wrap_game_text(value, encoding, separator):
             continue
         characters = [encode_game_text(character, encoding) for character in word]
         word_length = sum(map(len, characters))
-        if line and len(line) + 1 + word_length > TEXT_LINE_WIDTH:
+        if line and len(line) + 1 + word_length > width:
             lines.append(bytes(line))
             line.clear()
         elif line:
             line.extend(b" ")
         for character in characters:
-            if len(line) + len(character) > TEXT_LINE_WIDTH:
+            if len(line) + len(character) > width:
                 lines.append(bytes(line))
                 line.clear()
             line.extend(character)
     if line:
         lines.append(bytes(line))
     if separator is None:
-        return b"".join(line.ljust(TEXT_LINE_WIDTH, b" ") for line in lines[:-1]) + (
+        return b"".join(line.ljust(width, b" ") for line in lines[:-1]) + (
             lines[-1] if lines else b""
         )
     return separator.join(lines)
@@ -437,8 +438,8 @@ def is_item_marker(value):
     return value == b"None" or value.startswith(b"Reser")
 
 
-def item_description_lines(encoded):
-    return sum(max(1, (len(line) + TEXT_LINE_WIDTH - 1) // TEXT_LINE_WIDTH)
+def item_description_lines(encoded, width=TEXT_LINE_WIDTH):
+    return sum(max(1, (len(line) + width - 1) // width)
                for line in encoded.split(b"\\n"))
 
 
@@ -478,7 +479,8 @@ def dat_compile(src, json_dir, out, item_field_capacities=False, dat_field_capac
                 and (name, offset % layout[0]) in DAT_DESCRIPTION_FIELDS
             )
             if is_description and b"\\n" not in encoded and b"\n" not in encoded and b"\r" not in encoded:
-                encoded = wrap_game_text(translation, "cp1254", None)
+                width = DAT_DESCRIPTION_WIDTHS.get((name, offset % layout[0]), TEXT_LINE_WIDTH)
+                encoded = wrap_game_text(translation, "cp1254", None, width)
             if field_layout:
                 try:
                     record_size, fields = field_layout
@@ -487,9 +489,9 @@ def dat_compile(src, json_dir, out, item_field_capacities=False, dat_field_capac
                         raise ValueError("translation contains a NUL byte")
                     if b"\n" in encoded or b"\r" in encoded:
                         raise ValueError("use the literal sequence \\n for line breaks")
-                    if item_fields and not dat_field_capacities and is_description and item_description_lines(encoded) > 3:
+                    if item_fields and not dat_field_capacities and is_description and item_description_lines(encoded, DAT_DESCRIPTION_WIDTHS.get((name, offset % record_size), TEXT_LINE_WIDTH)) > 3:
                         raise ValueError("description exceeds the three-line display")
-                    if dat_field_capacities and is_description and item_description_lines(encoded) > 3:
+                    if dat_field_capacities and is_description and item_description_lines(encoded, DAT_DESCRIPTION_WIDTHS.get((name, offset % record_size), TEXT_LINE_WIDTH)) > 3:
                         clipped_descriptions += 1
                     if item_fields and offset % record_size == 0:
                         original_bytes = bytes(raw[offset:offset + e["max_length"]])

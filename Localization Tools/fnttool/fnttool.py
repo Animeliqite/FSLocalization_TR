@@ -1,20 +1,33 @@
+import struct
 import sys
 from pathlib import Path
 from PIL import Image
 
+# Offset None = start of the font's glyph data, read from the file header.
 BANKS = (
-    ("Fnt12x12", "narrow", 0x6BFD, 6, 12, 1, 12, 108),
+    ("Fnt12x12", "narrow", None, 6, 12, 1, 12, 108),
     ("Fnt12x12", "fullwidth", 0x74FE, 12, 12, 2, 24, 496),
-    ("Fnt16x16", "narrow", 0x8FF7, 8, 16, 1, 16, 108),
+    ("Fnt16x16", "narrow", None, 8, 16, 1, 16, 108),
     ("Fnt16x16", "fullwidth", 0xD90B, 16, 16, 2, 32, 496),
-    ("Fnt18x18", "narrow", 0xF396, 9, 18, 2, 36, 108),
+    ("Fnt18x18", "narrow", None, 9, 18, 2, 36, 108),
     ("Fnt18x18", "fullwidth", 0x10DE1, 18, 18, 3, 54, 496),
-    ("Fnt20x20", "narrow", 0x10EA5, 10, 20, 2, 40, 108),
+    ("Fnt20x20", "narrow", None, 10, 20, 2, 40, 108),
     ("Fnt20x20", "fullwidth", 0x12B67, 20, 20, 3, 60, 496),
 )
 
+def font_data_start(font_bytes):
+    # Layout: "FNT", width, height, size, token count, flag bits, data size, data.
+    if font_bytes[:3] != b"FNT":
+        raise ValueError("not an FNT font file")
+    (token_count,) = struct.unpack_from("<I", font_bytes, 11)
+    return 15 + ((token_count + 7) >> 3) + 4
+
+def bank_offset(offset, font_bytes):
+    return font_data_start(font_bytes) if offset is None else offset
+
 def dump_bank(font_path, atlas_path, offset, width, height, bytes_per_row, bytes_per_glyph, glyph_count):
     data = font_path.read_bytes()
+    offset = bank_offset(offset, data)
     columns = 16
     rows = (glyph_count + columns - 1) // columns
     image = Image.new("1", (columns * width, rows * height), 0)
@@ -45,6 +58,7 @@ def dump_fonts(font_dir, atlas_dir):
             dump_bank(font_path, atlas_dir / f"{name}_{bank}.bmp", offset, width, height, bytes_per_row, bytes_per_glyph, count)
 
 def encode_bank(font_bytes, atlas_path, offset, width, height, bytes_per_row, bytes_per_glyph, glyph_count):
+    offset = bank_offset(offset, font_bytes)
     # Görseli RGB modunda okuyup doğrudan piksel parlaklığına bakıyoruz.
     # Bu sayede Pillow'un Otomatik Dithering filtresi tamamen devre dışı kalır.
     image = Image.open(atlas_path).convert("RGB")
@@ -105,7 +119,7 @@ if __name__ == "__main__":
     mode = sys.argv[1].lower()
     project_dir = Path(__file__).resolve().parents[2]
     font_dir = project_dir / "Farland Symphony" / "Data"
-    atlas_dir = project_dir / "Fonts_Work"
+    atlas_dir = project_dir / "Exported Data" / "Fonts"
 
     if mode == "dump":
         dump_fonts(font_dir, atlas_dir)
