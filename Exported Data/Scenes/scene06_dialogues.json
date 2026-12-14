@@ -52,7 +52,7 @@
     "speaker": "Saia",
     "speaker_translation": "",
     "original": "Geez,\\nit's because you keep on drinking it.",
-    "translation": "Tanrım,\\nçünkü sen de gidip sürekli o şeyi içiyorsun."
+    "translation": "Tanrım, çünkü sen de gidip sürekli o şeyi içiyorsun."
   },
   {
     "id": 6,
@@ -74,7 +74,7 @@
     "speaker": "Saia",
     "speaker_translation": "",
     "original": "I'll go get some more.\\nI think there was a spring just a bit\\nback.",
-    "translation": "Gidip biraz daha alacağım.\\nSanırım az geride bir ırmak\\nvardı."
+    "translation": "Gidip biraz daha alacağım. Sanırım az geride bir ırmak vardı."
   },
   {
     "id": 8,
@@ -217,7 +217,7 @@
     "speaker": "Luke",
     "speaker_translation": "",
     "original": "It doesn't matter.\\nDon't let your guard down.",
-    "translation": "Önemli değil.\\nDikkatli ol."
+    "translation": "Önemli değil. Dikkatli ol."
   },
   {
     "id": 21,
@@ -272,7 +272,7 @@
     "speaker": "Luke",
     "speaker_translation": "",
     "original": "... There are a lot of monsters around\\nhere. Be careful.",
-    "translation": "... Burada çok canavar var.\\nDikkatli ol."
+    "translation": "... Burada çok canavar var. Dikkatli ol."
   },
   {
     "id": 128,
@@ -558,7 +558,7 @@
     "speaker": "Labi",
     "speaker_translation": "",
     "original": "Heehee!\\nWhat you say brings on trouble!",
-    "translation": "Heehee!\\nSöylediklerin başına bela açıyor!"
+    "translation": "Heehee! Söylediklerin başına bela açıyor!"
   },
   {
     "id": 48,
@@ -668,7 +668,7 @@
     "speaker": "Firrus",
     "speaker_translation": "",
     "original": "You...\\nI'll have you give me back the Artifact\\nyou stole!",
-    "translation": "Sen...\\nÇaldığın Yadigarı bana geri vereceksin!"
+    "translation": "Sen... Çaldığın Yadigarı bana geri vereceksin!"
   },
   {
     "id": 58,
@@ -690,7 +690,7 @@
     "speaker": "JP",
     "speaker_translation": "",
     "original": "I don't have business with you,\\nwinged man.",
-    "translation": "Seninle bir işim yok,\\nkanatlı adam."
+    "translation": "Seninle bir işim yok, kanatlı adam."
   },
   {
     "id": 60,
@@ -734,7 +734,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "No way!\\nWho would go see the master of bandits!?",
-    "translation": "Asla!\\nHaydutların efendisiyle kim görüşmek ister ki!?"
+    "translation": "Asla! Haydutların efendisiyle kim görüşmek ister ki!?"
   },
   {
     "id": 64,
@@ -789,7 +789,7 @@
     "speaker": "JP",
     "speaker_translation": "",
     "original": "It appears you're very experienced in\\nbattle.",
-    "translation": "Görünüşe göre savaşta çok\\ndeneyimlisin."
+    "translation": "Görünüşe göre savaşta çok deneyimlisin."
   },
   {
     "id": 69,
@@ -800,7 +800,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "Is that it?\\nThen it's my turn now!",
-    "translation": "Bu kadar mı?\\nO zaman sıra bende!"
+    "translation": "Bu kadar mı? O zaman sıra bende!"
   },
   {
     "id": 70,
@@ -899,7 +899,7 @@
     "speaker": "Luke",
     "speaker_translation": "",
     "original": "You and I are the opposite sides of the\\nsame coin. If one of us is true,\\nthen the other must be a lie.",
-    "translation": "Sen ve ben aynı paranın zıt yüzleriyiz.\\nBiri doğruysa, diğeri yalan olmalı."
+    "translation": "Sen ve ben aynı paranın zıt yüzleriyiz. Biri doğruysa, diğeri yalan olmalı."
   },
   {
     "id": 77,
@@ -921,7 +921,7 @@
     "speaker": "Luke",
     "speaker_translation": "",
     "original": "My name is Luke.\\nI've come to take your life.",
-    "translation": "Benim adım Luke.\\nHayatını almaya geldim."
+    "translation": "Benim adım Luke. Hayatını almaya geldim."
   },
   {
     "id": 79,
@@ -976,7 +976,7 @@
     "speaker": "Luke",
     "speaker_translation": "",
     "original": "You can't fight unless you're protected by\\na girl, Adi?",
-    "translation": "Bir kız tarafından korunmadıkça savaşamıyor\\nmusun, Adi?"
+    "translation": "Bir kız tarafından korunmadıkça savaşamıyor musun, Adi?"
   },
   {
     "id": 84,
@@ -1042,7 +1042,7 @@
     "speaker": "Luke",
     "speaker_translation": "",
     "original": "If we continue, we'll both die.\\nWe shall do this some other time.",
-    "translation": "Devam edersek ikimiz de ölürüz.\\nBunu başka bir zaman yaparız."
+    "translation": "Devam edersek ikimiz de ölürüz. Bunu başka bir zaman yaparız."
   },
   {
     "id": 90,
@@ -1064,7 +1064,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "He said his name was Luke...\\nWhat was that about?",
-    "translation": "Adının Luke olduğunu söyledi...\\nBu neyin nesi?"
+    "translation": "Adının Luke olduğunu söyledi... Bu neyin nesi?"
   },
   {
     "id": 92,
@@ -1328,7 +1328,7 @@
     "speaker": "Ulras",
     "speaker_translation": "",
     "original": "It will be interesting.\\nWould that boy be able to stay like that\\nafter he finds out everything?",
-    "translation": "İlginç olacak.\\nO çocuk her şeyi öğrendikten sonra böyle kalabilecek mi?"
+    "translation": "İlginç olacak. O çocuk her şeyi öğrendikten sonra böyle kalabilecek mi?"
   },
   {
     "id": 114,
@@ -1350,7 +1350,7 @@
     "speaker": "Luke",
     "speaker_translation": "",
     "original": "And then, I'll have you return it.\\nThose were the terms.",
-    "translation": "Ve sonra, onu geri getirmeni\\nsağlayacağım. Şartlar bunlardı."
+    "translation": "Ve sonra, onu geri getirmeni sağlayacağım. Şartlar bunlardı."
   },
   {
     "id": 116,
@@ -1405,7 +1405,7 @@
     "speaker": "Luke",
     "speaker_translation": "",
     "original": "Hah,\\nso it means those guys are heading there,\\nright?",
-    "translation": "Hah,\\nyani o adamlar oraya gidiyor demek,\\ndeğil mi?"
+    "translation": "Hah, yani o adamlar oraya gidiyor demek, değil mi?"
   },
   {
     "id": 121,
@@ -1438,7 +1438,7 @@
     "speaker": "Ulras",
     "speaker_translation": "",
     "original": "What a connection...\\nOpposite sides of the same coin, huh.",
-    "translation": "Nasıl bir bağlantı bu...\\nAynı madalyonun zıt yüzleri resmen, ha?"
+    "translation": "Nasıl bir bağlantı bu... Aynı madalyonun zıt yüzleri resmen, ha?"
   },
   {
     "id": 124,
@@ -1460,7 +1460,7 @@
     "speaker": "Ulras",
     "speaker_translation": "",
     "original": "... No! This is my will!\\n... It has nothing to do with you!",
-    "translation": "... Hayır! Bu benim iradem!\\n... Seninle hiçbir ilgisi yok!"
+    "translation": "... Hayır! Bu benim iradem! ... Seninle hiçbir ilgisi yok!"
   },
   {
     "id": 126,
@@ -1471,7 +1471,7 @@
     "speaker": "Ulras",
     "speaker_translation": "",
     "original": "... Get out!\\nGet out of me!!",
-    "translation": "... Defol!\\nBenden defol!!"
+    "translation": "... Defol! Benden defol!!"
   },
   {
     "id": 127,

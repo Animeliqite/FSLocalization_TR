@@ -41,7 +41,7 @@
     "speaker": "????",
     "speaker_translation": "",
     "original": "Hwa~\\nI've come a long way!",
-    "translation": "Hvah~\\nBayağı mesafe kat ettim!"
+    "translation": "Hvah~ Bayağı mesafe kat ettim!"
   },
   {
     "id": 5,
@@ -52,7 +52,7 @@
     "speaker": "????",
     "speaker_translation": "",
     "original": "I should arrive at the house Lady Aisha\\nwas talking about soon, but...",
-    "translation": "Bayan Aisha'nın tarif ettiği eve\\nyakında varmalıyım, ama..."
+    "translation": "Bayan Aisha'nın tarif ettiği eve yakında varmalıyım, ama..."
   },
   {
     "id": 6,
@@ -118,7 +118,7 @@
     "speaker": "Labi",
     "speaker_translation": "",
     "original": "Calm down, be quiet,\\nand look at the map~",
-    "translation": "Sakinleş, sessiz ol.\\nBir de haritaya bak~"
+    "translation": "Sakinleş, sessiz ol. Bir de haritaya bak~"
   },
   {
     "id": 12,
@@ -228,7 +228,7 @@
     "speaker": "Labi",
     "speaker_translation": "",
     "original": "Well, I guess it can't be helped.\\nI'll go where my senses tell me to.",
-    "translation": "Neyse, o zaman yapacak bir şey yok.\\nHislerimin söylediği yere gideceğim."
+    "translation": "Neyse, o zaman yapacak bir şey yok. Hislerimin söylediği yere gideceğim."
   },
   {
     "id": 22,
@@ -239,7 +239,7 @@
     "speaker": "Labi",
     "speaker_translation": "",
     "original": "Ohh~, I feel like I'm lost.\\nLabi's in a pinch!",
-    "translation": "Ohh~ Sanırım kayboldum.\\nLabi çok zor durumda!!"
+    "translation": "Ohh~ Sanırım kayboldum. Labi çok zor durumda!!"
   },
   {
     "id": 23,
@@ -261,7 +261,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "I'm going to see Mo.\\nDidn't I tell you so yesterday?",
-    "translation": "Mo ile görüşeceğim.\\nSana dün söylememiş miydim?"
+    "translation": "Mo ile görüşeceğim. Sana dün söylememiş miydim?"
   },
   {
     "id": 25,
@@ -338,7 +338,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "Oh, good!\\nI was just going to your house.",
-    "translation": "Oh, iyi.\\nBen de senin eve gidiyordum."
+    "translation": "Oh, iyi. Ben de senin eve gidiyordum."
   },
   {
     "id": 32,
@@ -404,7 +404,7 @@
     "speaker": "Mo",
     "speaker_translation": "",
     "original": "Monsters?\\nWhy are they in this forest?",
-    "translation": "Canavarlar mı?\\nNeden ormandalar?"
+    "translation": "Canavarlar mı? Neden ormandalar?"
   },
   {
     "id": 38,
@@ -459,7 +459,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "But that's strange,\\nseeing monsters in this forest.",
-    "translation": "Ama bu çok garip,\\normanda canavarlar dolaşıyor."
+    "translation": "Ama bu çok garip, ormanda canavarlar dolaşıyor."
   },
   {
     "id": 43,
@@ -470,7 +470,7 @@
     "speaker": "Saia",
     "speaker_translation": "",
     "original": "Yes, and that thing before,\\nit's getting dangerous.",
-    "translation": "Evet, bir de o önceki şey,\\ndaha da tehlikeli hale geliyor."
+    "translation": "Evet, bir de o önceki şey, daha da tehlikeli hale geliyor."
   },
   {
     "id": 115,
@@ -481,7 +481,7 @@
     "speaker": "Mo",
     "speaker_translation": "",
     "original": "Talis, it seems what you thought would\\nhappen is coming true now...",
-    "translation": "Talis, düşündüğün şey şimdi\\ngerçekleşiyor gibi..."
+    "translation": "Talis, düşündüğün şey şimdi gerçekleşiyor gibi..."
   },
   {
     "id": 44,
@@ -525,7 +525,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "From the city?\\nWhy'd you come to this forest?",
-    "translation": "Bir de şehirdensin...\\nNeden ormana geldin ki?"
+    "translation": "Bir de şehirdensin... Neden ormana geldin ki?"
   },
   {
     "id": 48,
@@ -536,7 +536,7 @@
     "speaker": "Labi",
     "speaker_translation": "",
     "original": "I came to bring a letter to a magus called\\nTalis!",
-    "translation": "Talis adlı büyücüye bir mektup getirmek\\niçin geldim!"
+    "translation": "Talis adlı büyücüye bir mektup getirmek için geldim!"
   },
   {
     "id": 49,
@@ -569,7 +569,7 @@
     "speaker": "Labi",
     "speaker_translation": "",
     "original": "Is this Talis's house?\\nLucky!",
-    "translation": "Bu Talis'in evi mi?\\nÇok güzel!"
+    "translation": "Bu Talis'in evi mi? Çok güzel!"
   },
   {
     "id": 52,
@@ -910,7 +910,7 @@
     "speaker": "Labi",
     "speaker_translation": "",
     "original": "Lady Aisha is amazing.\\nShe knows everything.",
-    "translation": "Leydi Aisha muhteşemdir.\\nO her şeyi bilir."
+    "translation": "Leydi Aisha muhteşemdir. O her şeyi bilir."
   },
   {
     "id": 83,
@@ -1031,7 +1031,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "I said it last night too,\\nbut I want to go!",
-    "translation": "Dün gece de söyledim,\\nama gitmek istiyorum!"
+    "translation": "Dün gece de söyledim, ama gitmek istiyorum!"
   },
   {
     "id": 94,
@@ -1042,7 +1042,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "I'm worried about Master.\\nBesides, we can't let her go back alone.",
-    "translation": "Usta hakkında endişeleniyorum.\\nBir de Labi tek başına geri dönmemeli."
+    "translation": "Usta hakkında endişeleniyorum. Bir de Labi tek başına geri dönmemeli."
   },
   {
     "id": 95,
@@ -1097,7 +1097,7 @@
     "speaker": "Saia",
     "speaker_translation": "",
     "original": "... Well, you're right.\\nThere's no way we can let her go home by\\nherself.",
-    "translation": "... Şey, haklısın.\\nTek başına eve geri dönmesine izin veremeyiz."
+    "translation": "... Şey, haklısın. Tek başına eve geri dönmesine izin veremeyiz."
   },
   {
     "id": 100,
@@ -1108,7 +1108,7 @@
     "speaker": "Mo",
     "speaker_translation": "",
     "original": "... Man.\\nI guess I'll have to come along too.",
-    "translation": "... Adamım.\\nSanırım benim de gelmem gerekecek."
+    "translation": "... Adamım. Sanırım benim de gelmem gerekecek."
   },
   {
     "id": 101,
@@ -1130,7 +1130,7 @@
     "speaker": "Mo",
     "speaker_translation": "",
     "original": "I can't let you guys go out of the forest\\nby yourselves.",
-    "translation": "Sizin kendi başınıza ormandan çıkmanıza\\nizin veremem."
+    "translation": "Sizin kendi başınıza ormandan çıkmanıza izin veremem."
   },
   {
     "id": 103,
@@ -1174,7 +1174,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "The city, huh.\\nI wonder if they have good food there.",
-    "translation": "Şehir, ha?\\nOrada güzel yemekler var mıdır merak ediyorum."
+    "translation": "Şehir, ha? Orada güzel yemekler var mıdır merak ediyorum."
   },
   {
     "id": 107,
@@ -1251,7 +1251,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "You might get angry,\\nbut I don't want to be the only one in a\\nsafe place.",
-    "translation": "Sinirlenebilirsin,\\nama güvenli bir yerde kalan bir tek ben\\nolmak istemiyorum."
+    "translation": "Sinirlenebilirsin, ama güvenli bir yerde kalan bir tek ben olmak istemiyorum."
   },
   {
     "id": 114,

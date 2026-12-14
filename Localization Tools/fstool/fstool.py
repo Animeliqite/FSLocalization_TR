@@ -434,10 +434,6 @@ def dat_translation_limit(raw, entry, seen_offsets, record_size, fields):
     return limit
 
 
-def is_item_marker(value):
-    return value == b"None" or value.startswith(b"Reser")
-
-
 def item_description_lines(encoded, width=TEXT_LINE_WIDTH):
     return sum(max(1, (len(line) + width - 1) // width)
                for line in encoded.split(b"\\n"))
@@ -464,7 +460,6 @@ def dat_compile(src, json_dir, out, item_field_capacities=False, dat_field_capac
         if item_fields and not dat_field_capacities:
             field_layout = (ITEM_RECORD_SIZE, ITEM_TEXT_LIMITS)
         seen_offsets = set()
-        skipped_markers = 0
         clipped_descriptions = 0
 
         for e in entries:
@@ -493,13 +488,6 @@ def dat_compile(src, json_dir, out, item_field_capacities=False, dat_field_capac
                         raise ValueError("description exceeds the three-line display")
                     if dat_field_capacities and is_description and item_description_lines(encoded, DAT_DESCRIPTION_WIDTHS.get((name, offset % record_size), TEXT_LINE_WIDTH)) > 3:
                         clipped_descriptions += 1
-                    if item_fields and offset % record_size == 0:
-                        original_bytes = bytes(raw[offset:offset + e["max_length"]])
-                        if is_item_marker(original_bytes) and encoded != original_bytes:
-                            skipped_markers += 1
-                            continue
-                        if not is_item_marker(original_bytes) and is_item_marker(encoded):
-                            raise ValueError("translation would create a reserved item marker")
                     if len(encoded) <= limit and len(encoded) > e["max_length"] and any(
                         raw[offset + e["max_length"]:offset + len(encoded) + 1]
                     ):
@@ -517,9 +505,6 @@ def dat_compile(src, json_dir, out, item_field_capacities=False, dat_field_capac
             raw[offset:offset + write_length] = encoded.ljust(write_length, b"\x00")
 
         errors += file_errors
-        if skipped_markers:
-            print(f"[DAT RESERVED] {jp.name}: preserved {skipped_markers} special item "
-                  "name(s); their translations were not applied")
         if clipped_descriptions:
             print(f"[DAT CLIPPED] {jp.name}: {clipped_descriptions} description(s) may "
                   "exceed the three-line display")

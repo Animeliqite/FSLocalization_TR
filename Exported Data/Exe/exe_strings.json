@@ -262,7 +262,7 @@
  {
   "offset": 396576,
   "maxBytes": 31,
-  "text": "Birinci Manpukudou Store"
+  "text": "Birinci Manpukudou Dükkanı"
  },
  {
   "offset": 396816,
@@ -317,7 +317,7 @@
  {
   "offset": 397656,
   "maxBytes": 31,
-  "text": "Selria (Ateş) "
+  "text": "Selria (Alevler İçinde) "
  },
  {
   "offset": 397692,
@@ -342,7 +342,7 @@
  {
   "offset": 397884,
   "maxBytes": 31,
-  "text": "Manpukudou Store Head Office"
+  "text": "Manpukudou Dükkanı Merkez Ofisi"
  },
  {
   "offset": 398176,
@@ -647,7 +647,7 @@
  {
   "offset": 403504,
   "maxBytes": 19,
-  "text": "...is complete.\n"
+  "text": "...bitti.\n"
  },
  {
   "offset": 403532,
@@ -757,17 +757,17 @@
  {
   "offset": 419616,
   "maxBytes": 7,
-  "text": "Reserve"
+  "text": "Boşta"
  },
  {
   "offset": 419624,
   "maxBytes": 7,
-  "text": "None"
+  "text": "Hiçbiri"
  },
  {
   "offset": 421472,
   "maxBytes": 23,
-  "text": "No target\n"
+  "text": "Hedef yok\n"
  },
  {
   "offset": 422920,
@@ -1697,7 +1697,7 @@
  {
   "offset": 579096,
   "maxBytes": 31,
-  "text": "Barheit Volkano "
+  "text": "Barheit Volkanı "
  },
  {
   "offset": 579128,

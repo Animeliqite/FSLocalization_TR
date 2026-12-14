@@ -43,6 +43,26 @@ Translated speaker names are limited to 15 encoded bytes. Longer names are
 left in their original form during compilation and reported as warnings;
 dialogue text translations are still compiled.
 
+## Executable map labels
+
+The EXE compiler pads odd-byte selected-location labels on the world map with
+a trailing space. The original executable's labels all have even byte lengths;
+odd lengths can cause skewed rendering. These fixed 32-byte fields must fit the
+padding and NUL terminator, so labels can use at most 30 encoded bytes.
+Compile from the original English executable, then verify the result in game:
+
+```powershell
+python "Localization Tools\exetool\exetool.py" encode "Farland Symphony\Fsym-e - Original Backup.exe" "Exported Data\Exe\exe_strings.json" "Farland Symphony\Fsym-tr-test.exe"
+```
+
+Only the selected-location label table is padded; other EXE strings are unchanged.
+
+The item-add routine also compares the EXE's `None` and `Reserve` constants
+against item names. The EXE compiler preserves those constants for the
+comparison while allowing the displayed `None` text to be translated.
+`Reserve` has no separate display reference in the original executable, so
+its EXE translation is reported and skipped.
+
 ## Save editing (experimental)
 
 The save tool lists party members and edits a **new copy** of a save. Close the
@@ -83,11 +103,9 @@ by the game UI. The opt-in mode rejects descriptions that exceed three lines
 under the same line width, as well as embedded NUL or actual
 newline characters.
 
-The game also uses the exact name `None` and names beginning with `Reser` as
-special markers. In this mode, the compiler preserves those source names and
-reports translations it skipped. It rejects translations that would turn a
-normal name into a marker. It also checks the source text and unused space
-before extending a field.
+The compiler checks the source text and unused space before extending a field.
+`None` and `Reserve` names are translated like other item names; changing them
+may affect the item-add comparisons described above.
 
 Use an unchanged original `item.dat` as the source, not a previously compiled
 translation. For example, from the repository root, build a **separate test
@@ -117,8 +135,7 @@ NUL terminator:
 | tech.dat | description | 255 |
 
 This mode allows descriptions longer than the three-line display and warns
-when text may be hidden. It preserves the `item.dat` special marker names as
-described above. It is not unlimited text support or an executable patch.
+when text may be hidden. It is not unlimited text support or an executable patch.
 
 Compile to a separate folder using unchanged original DAT files:
 

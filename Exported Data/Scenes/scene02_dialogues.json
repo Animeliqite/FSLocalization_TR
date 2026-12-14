@@ -96,7 +96,7 @@
     "speaker": "Talis",
     "speaker_translation": "",
     "original": "There is no training in this world that is\\nnot strict.",
-    "translation": "Katı olmayan antrenmanlar bu dünyada\\nyoktur."
+    "translation": "Katı olmayan antrenmanlar bu dünyada yoktur."
   },
   {
     "id": 10,
@@ -162,7 +162,7 @@
     "speaker": "Talis",
     "speaker_translation": "",
     "original": "I have things to do.\\nDon't slack, okay?",
-    "translation": "Yapacak işlerim var.\\nTembellik yapayım deme, tamam mı?"
+    "translation": "Yapacak işlerim var. Tembellik yapayım deme, tamam mı?"
   },
   {
     "id": 16,
@@ -206,7 +206,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "But why do I have to train so hard?",
-    "translation": "Ama neden bu kadar katı bir şekilde\\nantrenman yapmam lazım?"
+    "translation": "Ama neden bu kadar katı bir şekilde antrenman yapmam lazım?"
   },
   {
     "id": 20,
@@ -283,7 +283,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "... Sorry Master,\\nbut I'm going to take a little break.",
-    "translation": "... Özür dilerim Usta,\\nama biraz dinleneceğim."
+    "translation": "... Özür dilerim Usta, ama biraz dinleneceğim."
   },
   {
     "id": 27,
@@ -327,7 +327,7 @@
     "speaker": "Mo",
     "speaker_translation": "",
     "original": "Hahaha, you're always hungry. Here.",
-    "translation": "Hahaha, senin de hep karnın aç.\\nİşte burada."
+    "translation": "Hahaha, senin de hep karnın aç. İşte burada."
   },
   {
     "id": 31,
@@ -404,7 +404,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "And I'm already strong enough to defend\\nmyself.",
-    "translation": "Ve zaten kendimi koruyabilecek kadar\\ngüçlüyüm."
+    "translation": "Ve zaten kendimi koruyabilecek kadar güçlüyüm."
   },
   {
     "id": 38,
@@ -415,7 +415,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "Master is always telling me to become\\nstronger.",
-    "translation": "Usta da hep bana daha da güçlenmemi\\nsöylüyor."
+    "translation": "Usta da hep bana daha da güçlenmemi söylüyor."
   },
   {
     "id": 39,
@@ -470,7 +470,7 @@
     "speaker": "Mo",
     "speaker_translation": "",
     "original": "When Talis takes away your meal,\\nhe doesn't eat either.",
-    "translation": "Talis senin yemeğini aldığında\\no da yemek yemiyor."
+    "translation": "Talis senin yemeğini aldığında o da yemek yemiyor."
   },
   {
     "id": 44,
@@ -525,7 +525,7 @@
     "speaker": "Mo",
     "speaker_translation": "",
     "original": "Talis wouldn't make anyone do anything\\nunnecessary.",
-    "translation": "Talis hiç kimseyi boş işler için\\nuğraştırmaz."
+    "translation": "Talis hiç kimseyi boş işler için uğraştırmaz."
   },
   {
     "id": 49,
@@ -536,7 +536,7 @@
     "speaker": "Mo",
     "speaker_translation": "",
     "original": "If Talis tells you to do something,\\nthere's always a meaning behind it.",
-    "translation": "Eğer Talis senden bir şey yapmanı\\nistiyorsa, bunun her zaman bir\\nanlamı vardır."
+    "translation": "Eğer Talis senden bir şey yapmanı istiyorsa, bunun her zaman bir anlamı vardır."
   },
   {
     "id": 50,
@@ -602,7 +602,7 @@
     "speaker": "Saia",
     "speaker_translation": "",
     "original": "Why are you here?\\nWhat about your training?",
-    "translation": "Neden buradasın?\\nAntrenmanına ne oldu?"
+    "translation": "Neden buradasın? Antrenmanına ne oldu?"
   },
   {
     "id": 56,
@@ -635,7 +635,7 @@
     "speaker": "Saia",
     "speaker_translation": "",
     "original": "Geez, you can't slack off just because\\nBrother isn't here.",
-    "translation": "Tanrım, abim burada olmadığı için\\ntembellik yapabileceğin anlamına gelmiyor."
+    "translation": "Tanrım, abim burada olmadığı için tembellik yapabileceğin anlamına gelmiyor."
   },
   {
     "id": 59,
@@ -712,7 +712,7 @@
     "speaker": "Saia",
     "speaker_translation": "",
     "original": "I've never been to town,\\nbut I've heard it's huge.",
-    "translation": "Hiç kasabaya uğramadım, ama duyduğuma göre\\nkocaman bir yermiş."
+    "translation": "Hiç kasabaya uğramadım, ama duyduğuma göre kocaman bir yermiş."
   },
   {
     "id": 66,
@@ -789,7 +789,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "Something's burning...\\nIs that a brushfire?",
-    "translation": "Bir şey yanıyor...\\nÇalılar mı yanıyor yoksa?"
+    "translation": "Bir şey yanıyor... Çalılar mı yanıyor yoksa?"
   },
   {
     "id": 73,
@@ -899,7 +899,7 @@
     "speaker": "????",
     "speaker_translation": "",
     "original": "Hmph, it's just kids. We're working.\\nShut up and get out of our way.",
-    "translation": "Hım, çocuklarmış. Çalışıyoruz.\\nÇenenizi kapayın ve yolumuzdan çekilin."
+    "translation": "Hım, çocuklarmış. Çalışıyoruz. Çenenizi kapayın ve yolumuzdan çekilin."
   },
   {
     "id": 83,
@@ -910,7 +910,7 @@
     "speaker": "Saia",
     "speaker_translation": "",
     "original": "Working?\\nYour work is to set forests on fire!?",
-    "translation": "Çalışmak mı?\\nİşiniz ormanları yakmak mı!?"
+    "translation": "Çalışmak mı? İşiniz ormanları yakmak mı!?"
   },
   {
     "id": 84,
@@ -932,7 +932,7 @@
     "speaker": "Mo",
     "speaker_translation": "",
     "original": "Hey, you guys.\\nI don't know why you guys are doing this,\\nbut can you stop now and go home?",
-    "translation": "Hey, sizler. Bunu neden yapıyorsunuz\\nbilmiyorum, ama buna bir son verip\\neve gidebilir misiniz?"
+    "translation": "Hey, sizler. Bunu neden yapıyorsunuz bilmiyorum, ama buna bir son verip eve gidebilir misiniz?"
   },
   {
     "id": 86,
@@ -987,7 +987,7 @@
     "speaker": "Mo",
     "speaker_translation": "",
     "original": "Adi, don't get so enraged.\\nI don't like violence.",
-    "translation": "Adi, sinirlenmene gerek yok.\\nŞiddet sevmem."
+    "translation": "Adi, sinirlenmene gerek yok. Şiddet sevmem."
   },
   {
     "id": 91,
@@ -1053,7 +1053,7 @@
     "speaker": "Myuo",
     "speaker_translation": "",
     "original": "Oh, interesting.\\nI like strong people.",
-    "translation": "Oh, ilginç.\\nGüçlü adamları severim."
+    "translation": "Oh, ilginç. Güçlü adamları severim."
   },
   {
     "id": 97,
@@ -1130,7 +1130,7 @@
     "speaker": "??",
     "speaker_translation": "",
     "original": "Those children... There's a response...\\nCould it be?",
-    "translation": "O çocuklar... Bir tepki var...\\nAcaba...?"
+    "translation": "O çocuklar... Bir tepki var... Acaba...?"
   },
   {
     "id": 103,
@@ -1141,7 +1141,7 @@
     "speaker": "??",
     "speaker_translation": "",
     "original": "I'm withdrawing.\\nThis is a pointless fight.",
-    "translation": "Ben çekiliyorum.\\nBoşuna kavga ediyoruz."
+    "translation": "Ben çekiliyorum. Boşuna kavga ediyoruz."
   },
   {
     "id": 104,
@@ -1152,7 +1152,7 @@
     "speaker": "Myuo",
     "speaker_translation": "",
     "original": "... I guess now is a good time.\\nThe person we seek is not here either.",
-    "translation": "... O zaman şimdi tam zamanı.\\nAradığımız kişi zaten burada da yok."
+    "translation": "... O zaman şimdi tam zamanı. Aradığımız kişi zaten burada da yok."
   },
   {
     "id": 105,
@@ -1163,7 +1163,7 @@
     "speaker": "Myuo",
     "speaker_translation": "",
     "original": "Hey!\\nTell the magus Talis that he won't be\\ngetting away!",
-    "translation": "Hey!\\nŞu Talis denen büyücüye söyle,\\nbizden kaçamayacak!"
+    "translation": "Hey! Şu Talis denen büyücüye söyle, bizden kaçamayacak!"
   },
   {
     "id": 106,
@@ -1174,7 +1174,7 @@
     "speaker": "Myuo",
     "speaker_translation": "",
     "original": "Dumb ox...\\nWe'll settle this later!",
-    "translation": "Salak öküz...\\nBir daha ben görüşeceğim seninle!"
+    "translation": "Salak öküz... Bir daha ben görüşeceğim seninle!"
   },
   {
     "id": 107,
@@ -1240,7 +1240,7 @@
     "speaker": "Saia",
     "speaker_translation": "",
     "original": "... It's all right.\\nIt wasn't our fault.",
-    "translation": "... Sıkıntı yok.\\nBizim suçumuz değildi."
+    "translation": "... Sıkıntı yok. Bizim suçumuz değildi."
   },
   {
     "id": 113,
@@ -1251,7 +1251,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "... I hope so.\\nBut what if he tells me to skip dinner?",
-    "translation": "... Umarım öyledir.\\nAma akşam yemeğime el koyarsa ne olacak?"
+    "translation": "... Umarım öyledir. Ama akşam yemeğime el koyarsa ne olacak?"
   },
   {
     "id": 114,
@@ -1339,7 +1339,7 @@
     "speaker": "Talis",
     "speaker_translation": "",
     "original": "I see...\\nSo those men were searching for me?",
-    "translation": "Anladım...\\nO adamlar beni mi arıyorlardı?"
+    "translation": "Anladım... O adamlar beni mi arıyorlardı?"
   },
   {
     "id": 122,
@@ -1383,7 +1383,7 @@
     "speaker": "Talis",
     "speaker_translation": "",
     "original": "... Nothing.\\nI'm sure you're tired. Get some sleep.",
-    "translation": "... Hiçbir şey.\\nEminim ki yorulmuşsunuzdur. Biraz uyuyun."
+    "translation": "... Hiçbir şey. Eminim ki yorulmuşsunuzdur. Biraz uyuyun."
   },
   {
     "id": 126,
@@ -1570,7 +1570,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "It's so unfair for him to go on an\\nadventure by himself!!",
-    "translation": "Kendi başına bir maceraya çıkması\\nhiç adi değil!!"
+    "translation": "Kendi başına bir maceraya çıkması hiç adi değil!!"
   },
   {
     "id": 143,
@@ -1636,7 +1636,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "Then, let's go find out!\\nI'm sure we can help Master out.",
-    "translation": "O zaman, nerede olduğunu öğrenelim.\\nEminim ki Usta'ya yardım edebiliriz."
+    "translation": "O zaman, nerede olduğunu öğrenelim. Eminim ki Usta'ya yardım edebiliriz."
   },
   {
     "id": 149,
@@ -1691,7 +1691,7 @@
     "speaker": "Saia",
     "speaker_translation": "",
     "original": "... Well, of course I'm worried, but...",
-    "translation": "... Yani, tabii ki de endişeleniyorum,\\nama..."
+    "translation": "... Yani, tabii ki de endişeleniyorum, ama..."
   },
   {
     "id": 154,
@@ -1812,7 +1812,7 @@
     "speaker": "Adi",
     "speaker_translation": "",
     "original": "... All right.\\nDefinitely. It's a promise, okay?",
-    "translation": "... Tamam.\\nKesinlikle. Söz veriyorum, tamam mı?"
+    "translation": "... Tamam. Kesinlikle. Söz veriyorum, tamam mı?"
   },
   {
     "id": 165,
@@ -1856,7 +1856,7 @@
     "speaker": "?????",
     "speaker_translation": "",
     "original": "The shrewd Green Guardian was hiding him\\nfrom us.",
-    "translation": "O kurnaz Yeşil Gardiyan onu bizden\\nsaklıyordu."
+    "translation": "O kurnaz Yeşil Gardiyan onu bizden saklıyordu."
   },
   {
     "id": 169,
@@ -1878,7 +1878,7 @@
     "speaker": "?????",
     "speaker_translation": "",
     "original": "What's wrong? You're shaking.\\nAre you scared?",
-    "translation": "Ne oldu? Titriyorsun.\\nKorkuyor musun?"
+    "translation": "Ne oldu? Titriyorsun. Korkuyor musun?"
   },
   {
     "id": 171,
@@ -1889,7 +1889,7 @@
     "speaker": "Luke",
     "speaker_translation": "",
     "original": "Shaking? Scared?\\nI do not have such feelings.\\nThat is the way you guys made me.",
-    "translation": "Titremek mi? Korkmak mı?\\nBende böyle hisler yok.\\nBeni siz böyle yaptınız."
+    "translation": "Titremek mi? Korkmak mı? Bende böyle hisler yok. Beni siz böyle yaptınız."
   },
   {
     "id": 172,
@@ -1911,7 +1911,7 @@
     "speaker": "Luke",
     "speaker_translation": "",
     "original": "... I have dreams.\\nWhere I am loved and protected.",
-    "translation": "... Hayallerim var.\\nSevildiğim ve korunduğum hayaller."
+    "translation": "... Hayallerim var. Sevildiğim ve korunduğum hayaller."
   },
   {
     "id": 174,
@@ -1955,7 +1955,7 @@
     "speaker": "Luke",
     "speaker_translation": "",
     "original": "... Don't order me around.\\nI'll do what I want.",
-    "translation": "... Bana emir verme.\\nBen ne istiyorsam onu yapacağım."
+    "translation": "... Bana emir verme. Ben ne istiyorsam onu yapacağım."
   },
   {
     "id": 178,
@@ -1966,7 +1966,7 @@
     "speaker": "?????",
     "speaker_translation": "",
     "original": "... Fine, do what you want then, Luke.",
-    "translation": "... Peki, ne yapmak istiyorsan onu yap\\no zaman, Luke."
+    "translation": "... Peki, ne yapmak istiyorsan onu yap o zaman, Luke."
   },
   {
     "id": 179,
@@ -1988,7 +1988,7 @@
     "speaker": "Luke",
     "speaker_translation": "",
     "original": "... Tia,\\nI don't have the emotion of sadness.",
-    "translation": "... Tia,\\nbende üzgünlük gibi bir duygu yok."
+    "translation": "... Tia, bende üzgünlük gibi bir duygu yok."
   },
   {
     "id": 181,

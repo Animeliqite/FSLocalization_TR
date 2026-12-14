@@ -16,6 +16,15 @@ FILE_NAME_PATTERN = re.compile(r"^(?:[\w%.]+[\\/])*[\w%]+\.(wav|ass|bmp|dat|pac|
 SECTION_NAME = b".trk\x00\x00\x00\x00"
 # Characters the game stores as Shift-JIS two-byte sequences.
 SJIS_CHARACTERS = "\u201c\u201d\u2018\u2019"
+# Fixed-size labels used for the selected location at the bottom of the map.
+MAP_LABEL_START = 0x8D458
+MAP_LABEL_END = 0x8D658
+MAP_LABEL_SIZE = 32
+# The item-add routine compares these strings; None is also displayed elsewhere.
+ITEM_MARKERS = {
+    # 0x66720: (b"Reserve", 0x129D1),
+    0x66728: (b"None", 0x129BF),
+}
 
 
 def print_usage() -> None:
@@ -131,6 +140,32 @@ def encode(exe_path: Path, json_path: Path, output_exe: Path) -> int:
     for row in rows:
         offset, limit = row["offset"], row["maxBytes"]
         raw = encode_text(row["text"])
+        if offset in ITEM_MARKERS:
+            marker, comparison_ref = ITEM_MARKERS[offset]
+            va = pe.offset_to_va(offset)
+            if (original[offset:offset + len(marker) + 1] != marker + b"\x00"
+                    or original[comparison_ref - 1] != 0xBE
+                    or original[comparison_ref:comparison_ref + 4] != struct.pack("<I", va)):
+                print(f"item marker source mismatch: 0x{offset:X}; use the original English executable")
+                errors += 1
+                continue
+            if raw != marker:
+                references = [ref for ref in find_references(original, va) if ref != comparison_ref]
+                if references:
+                    moved.append((offset, limit, raw, references))
+                elif marker == b"None":
+                    print("item marker source mismatch: None display references not found")
+                    errors += 1
+                else:
+                    print(f"preserved item marker without display references: 0x{offset:X} {marker.decode()}")
+            continue
+        if MAP_LABEL_START <= offset < MAP_LABEL_END and (offset - MAP_LABEL_START) % MAP_LABEL_SIZE == 0:
+            if len(raw) % 2:
+                raw += b" "
+            if len(raw) > min(limit, MAP_LABEL_SIZE - 1):
+                print(f"map label too long after padding: 0x{offset:X} {len(raw)}/{min(limit, MAP_LABEL_SIZE - 1)} bytes: {row['text']}")
+                errors += 1
+                continue
         if len(raw) <= limit:
             in_place.append((offset, limit, raw))
             continue
@@ -141,7 +176,7 @@ def encode(exe_path: Path, json_path: Path, output_exe: Path) -> int:
             continue
         moved.append((offset, limit, raw, references))
     if errors:
-        print(f"{errors} string(s) cannot be relocated; nothing written")
+        print(f"{errors} string(s) cannot be patched; nothing written")
         return 1
     for offset, limit, raw in in_place:
         data[offset:offset + limit + 1] = raw + b"\x00" * (limit + 1 - len(raw))

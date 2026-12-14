@@ -283,12 +283,13 @@ class ItemFieldCapacityTests(unittest.TestCase):
         self.record[32:36] = b"\x08\0\0\0"
         self.record[160:165] = b"Heal\0"
 
-    def compile(self, entries, enabled=True):
+    def compile(self, entries, enabled=True, dat_enabled=False):
         (self.src / "item.dat").write_bytes(self.record)
         (self.json_dir / "item.json").write_text(json.dumps(entries), encoding="utf-8")
         with contextlib.redirect_stdout(io.StringIO()):
             errors = fstool.dat_compile(
-                self.src, self.json_dir, self.out, item_field_capacities=enabled
+                self.src, self.json_dir, self.out, item_field_capacities=enabled,
+                dat_field_capacities=dat_enabled,
             )
         output = self.out / "item.dat"
         return errors, output.read_bytes() if output.exists() else None
@@ -390,30 +391,26 @@ class ItemFieldCapacityTests(unittest.TestCase):
         self.assertEqual(errors, 1)
         self.assertFalse((self.out / "magic.dat").exists())
 
-    def test_preserves_reserved_names_and_reports_skipped_translations(self):
-        for original in ("None", "Reserve", "Reserved placeholder"):
-            with self.subTest(original=original):
-                self.record[:32] = b"\0" * 32
-                self.record[:len(original)] = original.encode("ascii")
-                (self.src / "item.dat").write_bytes(self.record)
-                (self.json_dir / "item.json").write_text(
-                    json.dumps([self.entry(0, original, "Other")]), encoding="utf-8"
-                )
-                output = io.StringIO()
-                with contextlib.redirect_stdout(output):
-                    errors = fstool.dat_compile(
-                        self.src, self.json_dir, self.out, item_field_capacities=True
+    def test_compiles_none_and_reserve_names_like_other_names(self):
+        examples = [
+            ("None", "Hiçbiri"),
+            ("Reserve", "Boşta"),
+            ("Herb", "None"),
+            ("Herb", "Reserve"),
+        ]
+        for dat_enabled in (False, True):
+            for original, translation in examples:
+                with self.subTest(dat_enabled=dat_enabled, original=original, translation=translation):
+                    self.record[:32] = b"\0" * 32
+                    self.record[:len(original)] = original.encode("ascii")
+                    errors, output = self.compile(
+                        [self.entry(0, original, translation)],
+                        enabled=not dat_enabled, dat_enabled=dat_enabled,
                     )
-                self.assertEqual(errors, 0)
-                self.assertEqual((self.out / "item.dat").read_bytes(), self.record)
-                self.assertIn("[DAT RESERVED]", output.getvalue())
-
-    def test_rejects_creating_reserved_names(self):
-        for translation in ("None", "Reserve", "Reserved"):
-            with self.subTest(translation=translation):
-                errors, output = self.compile([self.entry(0, "Herb", translation)])
-                self.assertEqual(errors, 1)
-                self.assertIsNone(output)
+                    self.assertEqual(errors, 0)
+                    encoded = fstool.encode_game_text(translation, "cp1254")
+                    self.assertEqual(output[:32], encoded.ljust(32, b"\0"))
+                    self.assertEqual(output[32:], self.record[32:])
 
     def test_description_line_breaks_respect_three_line_display(self):
         examples = [

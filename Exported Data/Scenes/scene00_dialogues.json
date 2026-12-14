@@ -41,7 +41,7 @@
     "speaker": "Demon",
     "speaker_translation": "Şeytan",
     "original": "It's useless, magus.",
-    "translation": "Bunlar boşuna, büyücü."
+    "translation": "Bunlar boşuna, büyücüler."
   },
   {
     "id": 5,
@@ -52,7 +52,7 @@
     "speaker": "Cleric",
     "speaker_translation": "Rahip",
     "original": "Ugh, there is too much difference in our\\nmagic powers.\\nAre the Artifacts ready yet?",
-    "translation": "Ağh, büyü güçlerimiz arasında çok\\nfark var. Yadigarlar hazır mı?"
+    "translation": "Ağh, büyü güçlerimiz arasında çok fark var. Yadigarlar hazır mı?"
   },
   {
     "id": 6,
@@ -173,7 +173,7 @@
     "speaker": "Green#Guardian",
     "speaker_translation": "Yeşil#Gardiyan",
     "original": "Yeah,\\nit seems the preparations are complete!",
-    "translation": "Evet, görünüşe göre hazırlıklar\\ntamam!"
+    "translation": "Evet, görünüşe göre hazırlıklar tamam!"
   },
   {
     "id": 17,
@@ -184,7 +184,7 @@
     "speaker": "Red#Guardian",
     "speaker_translation": "Kırmızı#Gardiyan",
     "original": "Artifact Igni,\\nthe scorching red that burns everything,\\ngrant me the power to repel evil!",
-    "translation": "Yadigar Igni, her şeyi yakan kızıl,\\nbana kötülüğü defetme gücü ver!"
+    "translation": "Yadigar İgni, her şeyi yakan kızıl, bana kötülüğü defetme gücü ver!"
   },
   {
     "id": 18,
@@ -195,7 +195,7 @@
     "speaker": "Yellow#Guardian",
     "speaker_translation": "Sarı#Gardiyan",
     "original": "Artifact Terrae,\\nthe yellow wind of the heavens,\\ngrant me the power to repel evil!",
-    "translation": "Yadigar Terrae, göklerin sarı rüzgarı,\\nbana kötülüğü defetme gücü ver!"
+    "translation": "Yadigar Terrae, göklerin sarı rüzgarı, bana kötülüğü defetme gücü ver!"
   },
   {
     "id": 19,
@@ -206,7 +206,7 @@
     "speaker": "Green#Guardian",
     "speaker_translation": "Yeşil#Gardiyan",
     "original": "Artifact Silvaridae,\\nthe green that grows all life,\\ngrant me the power to repel evil!",
-    "translation": "Yadigar Silvaridae, tüm yaşamı büyüten\\nyeşil, bana kötülüğü defetme gücü ver!"
+    "translation": "Yadigar Silvaridae, tüm yaşamı büyüten yeşil, bana kötülüğü defetme gücü ver!"
   },
   {
     "id": 20,
@@ -217,7 +217,7 @@
     "speaker": "Blue#Guardian",
     "speaker_translation": "Mavi#Gardiyan",
     "original": "Artifact Aquae,\\nthe crashing blue of the sea,\\ngrant me the power to repel evil!",
-    "translation": "Yadigar Aquae, denizin çarpan mavisi,\\nbana kötülüğü defetme gücü ver!"
+    "translation": "Yadigar Aquae, denizin çarpan mavisi, bana kötülüğü defetme gücü ver!"
   },
   {
     "id": 21,
@@ -239,7 +239,7 @@
     "speaker": "Demon",
     "speaker_translation": "Şeytan",
     "original": "Even with the Artifacts,\\nhitting me with each is...",
-    "translation": "Yadigarla birlikte olsa\\nbile bana hepsiyle tek tek\\nvurmak..."
+    "translation": "Yadigarla birlikte olsa bile bana hepsiyle tek tek vurmak..."
   },
   {
     "id": 23,
